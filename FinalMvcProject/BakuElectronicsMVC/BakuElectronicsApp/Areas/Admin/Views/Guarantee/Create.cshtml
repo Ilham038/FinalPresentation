@@ -1,0 +1,24 @@
+﻿@model GuaranteePageCreateVM
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h4 class="fw-bold mb-0">Create Guarantee Page</h4>
+    <a asp-area="Admin" asp-controller="Guarantee" asp-action="Index" class="btn btn-secondary">Back</a>
+</div>
+
+<div class="card shadow-sm border-0" style="border-radius:14px;">
+    <div class="card-body">
+        <form method="post">
+            @Html.AntiForgeryToken()
+
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <div class="mb-3">
+                <label asp-for="Title" class="form-label fw-semibold">Page Title</label>
+                <input asp-for="Title" class="form-control" />
+                <span asp-validation-for="Title" class="text-danger"></span>
+            </div>
+
+            <button class="btn btn-success" type="submit">Save</button>
+        </form>
+    </div>
+</div>

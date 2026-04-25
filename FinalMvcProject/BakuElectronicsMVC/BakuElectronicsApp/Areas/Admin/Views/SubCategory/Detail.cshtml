@@ -1,0 +1,30 @@
+﻿@model SubCategoryDetailVM
+
+<div class="card shadow-sm border-0" style="border-radius:14px;">
+    <div class="card-body p-4">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h4 class="fw-bold mb-0">SubCategory Detail</h4>
+            <a asp-area="Admin" asp-controller="SubCategory" asp-action="Index" class="btn btn-secondary">Back</a>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label fw-semibold">Name</label>
+            <div class="form-control bg-light">@Model.Name</div>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label fw-semibold">Slug</label>
+            <div class="form-control bg-light">@Model.Slug</div>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label fw-semibold">Category</label>
+            <div class="form-control bg-light">@Model.CategoryName</div>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label fw-semibold">Create Date</label>
+            <div class="form-control bg-light">@Model.CreateDate.ToString("dd.MM.yyyy HH:mm")</div>
+        </div>
+    </div>
+</div>

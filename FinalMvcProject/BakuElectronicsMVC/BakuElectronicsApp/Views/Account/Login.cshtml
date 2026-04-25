@@ -1,0 +1,99 @@
+﻿@model LoginVM
+
+<nav class="auth-navbar">
+    <div class="container">
+        <a asp-controller="Home" asp-action="Index" class="home-link">
+            Ana səhifə
+        </a>
+    </div>
+</nav>
+
+<main class="auth-wrapper">
+    <img src="~/client/assets/images/reg-log pic.png" alt="Background" class="auth-bg-image">
+    <div class="auth-overlay"></div>
+
+    <div class="auth-container mt-5">
+        <div class="auth-card">
+
+            <div class="auth-header">
+                <h2>Daxil ol</h2>
+                <p>Hesabınıza daxil olaraq davam edin</p>
+            </div>
+
+            <form method="post"
+                  asp-controller="Account"
+                  asp-action="Login"
+                  asp-route-returnUrl="@ViewBag.ReturnUrl"
+                  class="auth-form"
+                  novalidate
+                  autocomplete="off">
+                @Html.AntiForgeryToken()
+
+                @if (!ViewData.ModelState.IsValid && ViewData.ModelState[string.Empty]?.Errors.Count > 0)
+                {
+                    <div class="alert alert-danger border-0 shadow-sm d-flex align-items-start gap-2 mb-3"
+                         role="alert"
+                         style="border-radius:14px;">
+                        <i class="fa-solid fa-circle-exclamation mt-1"></i>
+                        <div asp-validation-summary="ModelOnly" class="mb-0"></div>
+                    </div>
+                }
+
+                <div class="form-group mb-3">
+                    <input asp-for="UserNameOrEmail"
+                           class="form-control"
+                           placeholder=" "
+                           autocomplete="username" />
+                    <label asp-for="UserNameOrEmail">E-poçt və ya istifadəçi adı</label>
+                    <i class="fa-regular fa-envelope input-icon"></i>
+
+                    <div class="text-danger small d-flex align-items-center gap-1 mt-1">
+                        <i class="fa-solid fa-circle-exclamation"></i>
+                        <span asp-validation-for="UserNameOrEmail"></span>
+                    </div>
+                </div>
+
+                <div class="form-group mb-2">
+                    <input asp-for="Password"
+                           type="password"
+                           id="password"
+                           class="form-control"
+                           placeholder=" "
+                           autocomplete="current-password" />
+                    <label asp-for="Password">Şifrə</label>
+                    <i class="fa-regular fa-eye-slash input-icon toggle-password" id="togglePassword"></i>
+
+                    <div class="text-danger small d-flex align-items-center gap-1 mt-1">
+                        <i class="fa-solid fa-circle-exclamation"></i>
+                        <span asp-validation-for="Password"></span>
+                    </div>
+                </div>
+
+                <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+                    <div class="form-check m-0">
+                        <input asp-for="RememberMe" class="form-check-input" type="checkbox" id="rememberMe" />
+                        <label asp-for="RememberMe" class="form-check-label" for="rememberMe">
+                            Məni xatırla
+                        </label>
+                    </div>
+
+                    <a asp-controller="Account" asp-action="ForgotPassword" class="forgot-link text-decoration-none" style="color:red">
+                        Şifrəni unutmusunuz?
+                    </a>
+                </div>
+
+                <button type="submit" class="btn-submit w-100">
+                    Daxil ol
+                </button>
+
+                <div class="auth-footer mt-4">
+                    <span>
+                        Hesabınız yoxdur?
+                        <a asp-controller="Account" asp-action="Register">Qeydiyyatdan keçin</a>
+                    </span>
+                </div>
+            </form>
+
+        </div>
+    </div>
+</main>

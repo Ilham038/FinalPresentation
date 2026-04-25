@@ -1,0 +1,89 @@
+﻿@model InstallmentUIVM?
+
+<main>
+    <section id="installment-section">
+        <div class="installment-container">
+
+            <nav class="breadcrumb-nav">
+                <a asp-controller="Home" asp-action="Index">Ana səhifə</a>
+                <span>»</span>
+                <p>Nisyə alış</p>
+            </nav>
+
+            <h1 class="page-title">Nisyə alış</h1>
+
+            @if (Model is null)
+            {
+                <div class="py-4 py-md-5">
+                    <div class="row justify-content-center">
+                        <div class="col-12 col-md-10 col-lg-8">
+                            <div class="text-center py-5 px-4 px-md-5">
+
+                                <div class="mb-4">
+                                    <div class="d-inline-flex align-items-center justify-content-center rounded-circle"
+                                         style="
+                                                width: 96px;
+                                                height: 96px;
+                                                background-color: rgba(227, 30, 36, 0.10);
+                                                border: 1px solid rgba(227, 30, 36, 0.18);
+                                             ">
+                                        <i class="fa-solid fa-circle-exclamation text-danger fs-1"></i>
+                                    </div>
+                                </div>
+
+                                <h2 class="h3 fw-bold mb-3" style="color: var(--text-primary);">
+                                    Məzmun hələ əlavə edilməyib
+                                </h2>
+
+                                <p class="mb-4" style="color: var(--text-secondary);">
+                                    Bu səhifə üçün məlumat hazırda sistemə daxil edilməyib.
+                                    Məzmun əlavə edildikdən sonra burada göstəriləcək.
+                                </p>
+
+                                <div class="d-flex justify-content-center flex-wrap gap-2">
+                                    <a asp-controller="Home" asp-action="Index" class="btn btn-danger px-4">
+                                        Ana səhifə
+                                    </a>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+            else
+            {
+                <div class="installment-card">
+                    <div class="row g-5 align-items-stretch">
+
+                        <div class="col-lg-7 col-md-12 order-2 order-lg-1">
+                            <div class="card-text-side">
+                                <h2 class="card-title">@Model.Title</h2>
+
+                                <div class="text-collapse-wrapper" id="installmentTextWrapper" data-collapsed-height="280">
+                                    <div class="rich-text-body installment-plain-text">
+                                        @Model.Description
+                                    </div>
+                                </div>
+
+                                <button class="read-more-btn" id="installmentReadMoreBtn" type="button">
+                                    Daha çox oxu
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-5 col-md-12 order-1 order-lg-2">
+                            <div class="card-image-side">
+                                <img src="~/@Model.ImagePath"
+                                     alt="@Model.Title"
+                                     loading="lazy">
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            }
+
+        </div>
+    </section>
+</main>

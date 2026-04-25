@@ -1,0 +1,32 @@
+﻿@model IReadOnlyList<NewsCardVM>
+
+@if (Model is not null && Model.Any())
+{
+    <section id="news-blog">
+        <div class="nb-container">
+
+            <div class="blog-header d-flex justify-content-between align-items-end">
+                <div class="header-left">
+                    <p class="subtitle">Bloq və xəbərlər</p>
+                    <h2 class="title">Ən son yeniliklərdən xəbərdar ol!</h2>
+                </div>
+                <a asp-controller="News" asp-action="Index" class="btn-all-news">Xəbərlərə keçid et</a>
+            </div>
+
+            <div class="row g-4 mt-2">
+                @foreach (var item in Model)
+                {
+                    <div class="col-12 col-md-6">
+                        <a asp-controller="NewsDetail" asp-action="Index" asp-route-slug="@item.Slug" class="blog-card">
+                            <div class="card-img">
+                                <img src="~/@item.CoverImage" alt="@item.Title">
+                                <div class="badge-overlay">Ətraflı</div>
+                            </div>
+                            <h5 class="blog-title">@item.Title</h5>
+                        </a>
+                    </div>
+                }
+            </div>
+        </div>
+    </section>
+}

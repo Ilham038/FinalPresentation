@@ -1,0 +1,29 @@
+﻿@model CorporateSalesEmailEditVM
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h4 class="fw-bold mb-0">Edit Email</h4>
+    <a asp-area="Admin" asp-controller="CorporateSales" asp-action="Detail" asp-route-id="@Model.CorporateSalesId" class="btn btn-secondary">
+        Back
+    </a>
+</div>
+
+<div class="card shadow-sm border-0" style="border-radius:14px;">
+    <div class="card-body">
+        <form method="post">
+            @Html.AntiForgeryToken()
+
+            <input type="hidden" asp-for="Id" />
+            <input type="hidden" asp-for="CorporateSalesId" />
+
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <div class="mb-3">
+                <label asp-for="Email" class="form-label fw-semibold">Email</label>
+                <input asp-for="Email" class="form-control" type="text" />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+
+            <button class="btn btn-warning" type="submit">Update</button>
+        </form>
+    </div>
+</div>

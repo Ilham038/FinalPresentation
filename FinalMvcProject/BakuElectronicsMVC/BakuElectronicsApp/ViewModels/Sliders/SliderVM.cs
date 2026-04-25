@@ -1,0 +1,8 @@
+﻿namespace BakuElectronicsApp.ViewModels.Sliders
+{
+    public class SliderVM
+    {
+        public int Id { get; set; }
+        public string Img { get; set; }
+    }
+}

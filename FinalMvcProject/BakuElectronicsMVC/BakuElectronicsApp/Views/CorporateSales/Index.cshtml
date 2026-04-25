@@ -1,0 +1,141 @@
+﻿@model CorporateSalesUIVM
+
+<main>
+    <section id="corporate-sales-section">
+        <div class="c-container">
+
+            <nav class="breadcrumb-nav">
+                <a asp-controller="Home" asp-action="Index">Ana səhifə</a>
+                <span>»</span>
+                <p>Korporativ satışlar</p>
+            </nav>
+
+            @if (!string.IsNullOrWhiteSpace(Model?.Title))
+            {
+                <div class="corporate-banner">
+                    <img src="~/@Model.BannerImage" alt="@Model.Title">
+                </div>
+
+                <h1 class="page-title">@Model.Title</h1>
+
+                <div class="corporate-content">
+                    <p class="fw-bold mb-4">@Model.MainHighlightText</p>
+
+                    <p>@Model.FirstDescription</p>
+
+                    @if (!string.IsNullOrWhiteSpace(Model.AdvantagesTitle))
+                    {
+                        <p class="mt-4 mb-2">@Model.AdvantagesTitle</p>
+                    }
+
+                    @if (!string.IsNullOrWhiteSpace(Model.FirstAdvantage) ||
+                                    !string.IsNullOrWhiteSpace(Model.SecondAdvantage) ||
+                                    !string.IsNullOrWhiteSpace(Model.ThirdAdvantage))
+                    {
+                        <ul class="corporate-list">
+                            @if (!string.IsNullOrWhiteSpace(Model.FirstAdvantage))
+                            {
+                                <li>@Model.FirstAdvantage</li>
+                            }
+
+                            @if (!string.IsNullOrWhiteSpace(Model.SecondAdvantage))
+                            {
+                                <li>@Model.SecondAdvantage</li>
+                            }
+
+                            @if (!string.IsNullOrWhiteSpace(Model.ThirdAdvantage))
+                            {
+                                <li>@Model.ThirdAdvantage</li>
+                            }
+                        </ul>
+                    }
+
+                    @if (!string.IsNullOrWhiteSpace(Model.BottomDescription))
+                    {
+                        <p class="mt-4">
+                            @Model.BottomDescription
+                        </p>
+                    }
+
+                    <div class="contact-info mt-5">
+                        @if (!string.IsNullOrWhiteSpace(Model.ContactTitle))
+                        {
+                            <p class="mb-3">@Model.ContactTitle</p>
+                        }
+
+                        @if (Model.Phones is not null && Model.Phones.Any())
+                        {
+                            <ul class="contact-list list-unstyled">
+                                @foreach (var phone in Model.Phones)
+                                {
+                                    <li>
+                                        <i class="fa-solid fa-phone phone-icon"></i>
+                                        <a>@phone</a>
+                                    </li>
+                                }
+                            </ul>
+                        }
+
+                        @if (Model.Emails is not null && Model.Emails.Any())
+                        {
+                            <div class="email-info mt-4">
+                                @foreach (var email in Model.Emails)
+                                {
+                                    <div class="mb-2">
+                                        <i class="fa-solid fa-envelope email-icon"></i>
+                                        <a>@email</a>
+                                    </div>
+                                }
+                            </div>
+                        }
+
+                        @if (!string.IsNullOrWhiteSpace(Model.FooterHighlightText))
+                        {
+                            <p class="mt-4 fw-bold">@Model.FooterHighlightText</p>
+                        }
+                    </div>
+                </div>
+            }
+            else
+            {
+                <div class="py-4 py-md-5">
+                    <div class="row justify-content-center">
+                        <div class="col-12 col-md-10 col-lg-8">
+                            <div class="text-center py-5 px-4 px-md-5">
+
+                                <div class="mb-4">
+                                    <div class="d-inline-flex align-items-center justify-content-center rounded-circle"
+                                         style="
+                                                    width: 96px;
+                                                    height: 96px;
+                                                    background-color: rgba(227, 30, 36, 0.10);
+                                                    border: 1px solid rgba(227, 30, 36, 0.18);
+                                                 ">
+                                        <i class="fa-solid fa-circle-exclamation text-danger fs-1"></i>
+                                    </div>
+                                </div>
+
+                                <h1 class="h3 fw-bold mb-3" style="color: var(--text-primary);">
+                                    Məzmun hələ əlavə edilməyib
+                                </h1>
+
+                                <p class="mb-4" style="color: var(--text-secondary);">
+                                    Bu səhifə üçün məlumat hazırda sistemə daxil edilməyib.
+                                    Məzmun əlavə edildikdən sonra burada göstəriləcək.
+                                </p>
+
+                                <div class="d-flex justify-content-center flex-wrap gap-2">
+                                    <a asp-controller="Home" asp-action="Index" class="btn btn-danger px-4">
+                                        Ana səhifə
+                                    </a>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+
+        </div>
+    </section>
+</main>

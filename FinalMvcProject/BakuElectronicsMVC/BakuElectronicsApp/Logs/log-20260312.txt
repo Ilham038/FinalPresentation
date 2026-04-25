@@ -1,0 +1,460 @@
+2026-03-12 01:15:26 [INF] Entered the Index page
+2026-03-12 01:15:27 [INF] HTTP GET / responded 200 in 1522.3950 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/css/shop-map.css responded 304 in 1.1323 ms
+2026-03-12 01:15:27 [INF] HTTP GET /common/css/bootstrap.min.css responded 304 in 3.3610 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/css/byr-protection.css responded 304 in 1.4107 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/css/guarantee.css responded 304 in 0.8268 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/css/corporate.css responded 304 in 3.3477 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/css/customerCard.css responded 304 in 0.9677 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/css/style.css responded 304 in 3.4457 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/css/partners.css responded 304 in 1.7444 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/css/shops.css responded 304 in 1.8201 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/css/news.css responded 304 in 0.1372 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/css/about.css responded 304 in 0.1408 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/css/campaigns.css responded 304 in 3.5038 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/css/delivery-payment.css responded 304 in 0.1876 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/css/installment.css responded 304 in 0.1376 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/css/basket.css responded 304 in 0.1776 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/css/news-detail.css responded 304 in 0.1555 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/css/wish.css responded 304 in 0.1865 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/css/product-details.css responded 304 in 0.1175 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/css/product-pages.css responded 304 in 0.1949 ms
+2026-03-12 01:15:27 [INF] HTTP GET /common/logo/baku-electronics-logo_QJeQcxF.svg responded 304 in 0.2257 ms
+2026-03-12 01:15:27 [INF] HTTP GET /uploads/sliders/192dbbbb-21cf-4f86-b2f2-2d09302a70d8-iphone-air-923x520.jpg responded 304 in 0.2792 ms
+2026-03-12 01:15:27 [INF] HTTP GET /uploads/sliders/55a15f7f-3707-4e62-ba1a-3b57d778207a-dark-flash-923x520.jpg responded 304 in 0.2249 ms
+2026-03-12 01:15:27 [INF] HTTP GET /uploads/sliders/42084065-7248-4f8b-9802-4d557358f8df-Samsung_Galaxy_Buds4_pro.jfif responded 304 in 0.2124 ms
+2026-03-12 01:15:27 [INF] HTTP GET /uploads/sliders/0d130d9d-a44a-415c-a32e-c04d921b47cb-whatsapp-channel-923x520.jpg responded 304 in 0.1499 ms
+2026-03-12 01:15:27 [INF] HTTP GET /uploads/sliders/113c9341-2aca-49d8-a391-9d538720d31a-DellNoutbuk-923_x_520.jpg responded 304 in 0.1391 ms
+2026-03-12 01:15:27 [INF] HTTP GET /uploads/campaigns/d9d936e1-05a9-4623-814f-c35b1c93ea18-ss-orucluq-923x520_1.jpg responded 304 in 0.1389 ms
+2026-03-12 01:15:27 [INF] HTTP GET /uploads/campaigns/f0c27e84-3b40-4cb3-85d1-3ac9d416706a-923-x-5201 outlet.png responded 304 in 0.1653 ms
+2026-03-12 01:15:27 [INF] HTTP GET /uploads/campaigns/3977d2d4-728d-4578-b999-7077413298f4-923_x_5201asus.jpg responded 304 in 0.1605 ms
+2026-03-12 01:15:27 [INF] HTTP GET /uploads/infocards/abf13137-f0d8-4a0f-9ec0-df5b2aca2b3f-arxayin-al.svg responded 304 in 0.1971 ms
+2026-03-12 01:15:27 [INF] HTTP GET /uploads/infocards/cf57106a-d0fd-430a-95ec-20fc47151463-endirimli-qiymeti-6ay.svg responded 304 in 0.1593 ms
+2026-03-12 01:15:27 [INF] HTTP GET /uploads/infocards/e704a41f-ac6a-4fa3-867d-7b8ab62af038-suretli-catdirilma.svg responded 304 in 0.1743 ms
+2026-03-12 01:15:27 [INF] HTTP GET /uploads/youtube/1fdc66f3-acfc-4ed6-bc3a-c11f79d91ab9-TV_Samsung_OLED_S95F.jpg responded 304 in 0.1351 ms
+2026-03-12 01:15:27 [INF] HTTP GET /uploads/infocards/51d7ee5d-ca71-44f6-83db-d796377c5611-odenis-rahatligi.svg responded 304 in 0.1340 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp responded 304 in 0.1769 ms
+2026-03-12 01:15:27 [INF] HTTP GET /uploads/youtube/b9fb36d4-6f2d-4f68-bd23-d11dba0f3e6d-Soyuducu_Samsung_Bespoke_AI.jpg responded 304 in 0.1440 ms
+2026-03-12 01:15:27 [INF] HTTP GET /uploads/youtube/4467209b-a9a1-40b8-98ea-da44646e55d9-Notbuk_Asus_ROG_STRIX_G16.jpg responded 304 in 0.2054 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/images/inhalyator/inhalyator-main.webp responded 304 in 0.1730 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/images/Sony_PlayStation_5_Slim_Blue-Ray_with_FC26_PS5SLIMFC26.webp responded 304 in 0.1525 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/images/blogs/televizorlar-2026.png responded 304 in 0.1626 ms
+2026-03-12 01:15:27 [INF] HTTP GET /uploads/brands/269bb205-2427-4b7d-9895-bccbca9ec152-TTEC.jpg responded 304 in 0.1257 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/images/blogs/ipad-modelleri-ve-qiymetleri.png responded 304 in 0.1535 ms
+2026-03-12 01:15:27 [INF] HTTP GET /uploads/brands/58397432-fd6c-4749-a824-21ac7b15e615-Sony.jpg responded 304 in 0.1096 ms
+2026-03-12 01:15:27 [INF] HTTP GET /uploads/brands/489842e8-14e6-4c5f-ac61-38f82269f6c2-Samsung-Symbol.png responded 304 in 0.0971 ms
+2026-03-12 01:15:27 [INF] HTTP GET /uploads/brands/baacd69d-68a9-40a8-b616-b21785d25d57-Moulinex.jpg responded 304 in 0.1581 ms
+2026-03-12 01:15:27 [INF] HTTP GET /uploads/brands/f92d04ce-4452-4b96-999f-0bee460dbf28-midea.jpg responded 304 in 0.1420 ms
+2026-03-12 01:15:27 [INF] HTTP GET /uploads/brands/dbc58499-6781-4127-a076-f44c32ad5bd0-Karcher-Logo.png responded 304 in 0.1594 ms
+2026-03-12 01:15:27 [INF] HTTP GET /uploads/brands/8cdd6c9b-00bf-4541-8ad2-c9b4cc488913-delonghi.jpg responded 304 in 0.1907 ms
+2026-03-12 01:15:27 [INF] HTTP GET /common/js/bootstrap.bundle.min.js responded 304 in 0.1701 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/js/script.js responded 304 in 0.1528 ms
+2026-03-12 01:15:27 [INF] HTTP GET /uploads/brands/39f22995-df88-4df0-96fe-789db8565a3d-bosch.jpg responded 304 in 0.1638 ms
+2026-03-12 01:15:27 [INF] HTTP GET /uploads/brands/b3a115fe-270a-4c93-a11e-d260c7dea538-apple.jpg responded 304 in 0.1658 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/js/partners.js responded 304 in 0.1506 ms
+2026-03-12 01:15:27 [INF] HTTP GET /client/assets/js/product-detail.js responded 304 in 0.1441 ms
+2026-03-12 01:16:10 [INF] HTTP GET /Shops responded 200 in 75.3365 ms
+2026-03-12 01:16:14 [INF] HTTP GET /ShopMap/Index/4 responded 200 in 79.7919 ms
+2026-03-12 01:16:16 [INF] HTTP GET /ShopMap/Index/4 responded 200 in 6.3786 ms
+2026-03-12 01:16:17 [INF] HTTP GET /ShopMap/Index/4 responded 200 in 8.6526 ms
+2026-03-12 01:16:19 [INF] HTTP GET /ShopMap/Index/4 responded 200 in 5.0327 ms
+2026-03-12 01:16:20 [INF] HTTP GET /ShopMap/Index/4 responded 200 in 3.9838 ms
+2026-03-12 01:16:23 [INF] HTTP GET /ShopMap/Index/4 responded 200 in 4.6212 ms
+2026-03-12 01:34:26 [INF] HTTP GET /ShopMap/Index/4 responded 200 in 993.8372 ms
+2026-03-12 01:35:59 [INF] HTTP GET /ShopMap/Index/4 responded 200 in 931.0803 ms
+2026-03-12 01:37:34 [INF] Entered the Index page
+2026-03-12 01:37:34 [INF] HTTP GET / responded 200 in 207.1463 ms
+2026-03-12 01:37:35 [INF] HTTP GET /Shops responded 200 in 99.2000 ms
+2026-03-12 01:37:38 [INF] HTTP GET /Shops responded 200 in 17.1687 ms
+2026-03-12 01:37:42 [INF] HTTP GET /Shops responded 200 in 10.6752 ms
+2026-03-12 01:37:45 [INF] HTTP GET /ShopMap/Index/8 responded 200 in 8.7727 ms
+2026-03-12 01:37:48 [INF] HTTP GET /ShopMap responded 200 in 10.7475 ms
+2026-03-12 01:37:51 [INF] HTTP GET /ShopMap responded 200 in 9.3139 ms
+2026-03-12 01:37:56 [INF] HTTP GET /Shops responded 200 in 7.2028 ms
+2026-03-12 01:38:02 [INF] HTTP GET /Shops responded 200 in 6.7690 ms
+2026-03-12 01:38:03 [INF] HTTP GET /ShopMap responded 200 in 7.7023 ms
+2026-03-12 01:38:06 [INF] HTTP GET /Shops responded 200 in 7.3891 ms
+2026-03-12 01:38:07 [INF] HTTP GET /ShopMap responded 200 in 6.4746 ms
+2026-03-12 01:38:09 [INF] HTTP GET /ShopMap responded 200 in 8.3380 ms
+2026-03-12 01:38:11 [INF] HTTP GET /ShopMap responded 200 in 6.1132 ms
+2026-03-12 01:38:12 [INF] HTTP GET /ShopMap responded 200 in 7.5750 ms
+2026-03-12 01:38:13 [INF] HTTP GET /Shops responded 200 in 5.3953 ms
+2026-03-12 01:38:17 [INF] HTTP GET /Shops responded 200 in 6.5068 ms
+2026-03-12 01:38:18 [INF] HTTP GET /ShopMap responded 200 in 3.9231 ms
+2026-03-12 01:38:18 [INF] HTTP GET /Shops responded 200 in 7.5995 ms
+2026-03-12 01:59:57 [INF] Entered the Index page
+2026-03-12 01:59:57 [INF] HTTP GET / responded 200 in 61.2997 ms
+2026-03-12 02:00:02 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-12 02:00:02 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 46.4059 ms
+2026-03-12 02:00:02 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-12 02:00:02 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 5.9579 ms
+2026-03-12 02:00:02 [INF] HTTP GET /client/assets/css/news.css.map responded 304 in 1.9904 ms
+2026-03-12 02:00:02 [INF] HTTP GET /client/assets/css/byr-protection.css.map responded 304 in 0.5173 ms
+2026-03-12 02:00:02 [INF] HTTP GET /client/assets/css/style.css.map responded 304 in 2.0662 ms
+2026-03-12 02:00:02 [INF] HTTP GET /client/assets/css/partners.css.map responded 304 in 2.0644 ms
+2026-03-12 02:00:02 [INF] HTTP GET /client/assets/css/basket.css.map responded 304 in 0.6380 ms
+2026-03-12 02:00:02 [INF] HTTP GET /client/assets/css/corporate.css.map responded 304 in 2.1129 ms
+2026-03-12 02:00:02 [INF] HTTP GET /client/assets/css/about.css.map responded 304 in 0.3174 ms
+2026-03-12 02:00:02 [INF] HTTP GET /client/assets/css/product-details.css.map responded 304 in 0.2235 ms
+2026-03-12 02:00:02 [INF] HTTP GET /client/assets/css/guarantee.css.map responded 304 in 0.1850 ms
+2026-03-12 02:00:02 [INF] HTTP GET /client/assets/css/campaigns.css.map responded 304 in 0.1551 ms
+2026-03-12 02:00:02 [INF] HTTP GET /client/assets/css/customerCard.css.map responded 304 in 0.4380 ms
+2026-03-12 02:00:02 [INF] HTTP GET /client/assets/css/installment.css.map responded 304 in 0.4380 ms
+2026-03-12 02:00:02 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-12 02:00:02 [INF] HTTP GET /client/assets/css/news-detail.css.map responded 304 in 0.2333 ms
+2026-03-12 02:00:02 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 17.6433 ms
+2026-03-12 02:00:02 [INF] HTTP GET /client/assets/css/shop-map.css.map responded 304 in 0.3354 ms
+2026-03-12 02:00:02 [INF] HTTP GET /client/assets/css/product-pages.css.map responded 304 in 0.2922 ms
+2026-03-12 02:00:02 [INF] HTTP GET /client/assets/css/delivery-payment.css.map responded 304 in 0.3345 ms
+2026-03-12 02:00:02 [INF] HTTP GET /client/assets/css/wish.css.map responded 304 in 0.2611 ms
+2026-03-12 02:00:02 [INF] HTTP GET /client/assets/css/shops.css.map responded 304 in 0.3030 ms
+2026-03-12 02:06:15 [WRN] 404 Not Found. Path: /product-page.html
+2026-03-12 02:06:15 [INF] HTTP GET /product-page.html responded 404 in 2.5499 ms
+2026-03-12 02:07:01 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-12 02:07:01 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 2.5778 ms
+2026-03-12 02:07:01 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-12 02:07:01 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 2.5381 ms
+2026-03-12 02:07:01 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-12 02:07:01 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 2.4182 ms
+2026-03-12 02:20:06 [INF] Entered the Index page
+2026-03-12 02:20:07 [INF] HTTP GET / responded 200 in 1046.0241 ms
+2026-03-12 02:20:07 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-12 02:20:07 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 40.0069 ms
+2026-03-12 02:20:07 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-12 02:20:07 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 8.4003 ms
+2026-03-12 02:20:07 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-12 02:20:07 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 2.9898 ms
+2026-03-12 02:20:35 [INF] Entered the Index page
+2026-03-12 02:20:36 [INF] HTTP GET / responded 200 in 1187.8816 ms
+2026-03-12 02:20:36 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-12 02:20:36 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 56.9376 ms
+2026-03-12 02:20:36 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-12 02:20:36 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 11.7302 ms
+2026-03-12 02:20:36 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-12 02:20:36 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 4.5872 ms
+2026-03-12 02:21:06 [INF] Entered the Index page
+2026-03-12 02:21:07 [INF] HTTP GET / responded 200 in 1107.7792 ms
+2026-03-12 02:21:07 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-12 02:21:07 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 47.9054 ms
+2026-03-12 02:21:07 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-12 02:21:07 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-12 02:21:07 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 3.2459 ms
+2026-03-12 02:21:07 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 8.3683 ms
+2026-03-12 02:26:47 [INF] Entered the Index page
+2026-03-12 02:26:48 [INF] HTTP GET / responded 200 in 1048.3032 ms
+2026-03-12 02:26:48 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-12 02:26:48 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 41.2384 ms
+2026-03-12 02:26:48 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-12 02:26:48 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-12 02:26:48 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 9.6214 ms
+2026-03-12 02:26:48 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 4.9924 ms
+2026-03-12 02:28:03 [INF] Entered the Index page
+2026-03-12 02:28:05 [INF] HTTP GET / responded 200 in 1112.1317 ms
+2026-03-12 02:28:05 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-12 02:28:05 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 46.5335 ms
+2026-03-12 02:28:05 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-12 02:28:05 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-12 02:28:05 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 6.1461 ms
+2026-03-12 02:28:05 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 6.7939 ms
+2026-03-12 02:29:53 [INF] Entered the Index page
+2026-03-12 02:29:54 [INF] HTTP GET / responded 200 in 1134.4270 ms
+2026-03-12 02:29:54 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-12 02:29:54 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 46.0821 ms
+2026-03-12 02:29:54 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-12 02:29:54 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-12 02:29:54 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 5.2118 ms
+2026-03-12 02:29:54 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 7.0938 ms
+2026-03-12 02:30:30 [INF] Entered the Index page
+2026-03-12 02:30:32 [INF] HTTP GET / responded 200 in 1156.6656 ms
+2026-03-12 02:30:32 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-12 02:30:32 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 48.1546 ms
+2026-03-12 02:30:32 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-12 02:30:32 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-12 02:30:32 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 9.0648 ms
+2026-03-12 02:30:32 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 7.3860 ms
+2026-03-12 04:10:03 [INF] Entered the Index page
+2026-03-12 04:10:03 [INF] HTTP GET / responded 200 in 370.1653 ms
+2026-03-12 04:10:03 [INF] HTTP GET /client/assets/css/news.css responded 304 in 0.1327 ms
+2026-03-12 04:10:03 [INF] HTTP GET /client/assets/css/customerCard.css responded 304 in 0.3929 ms
+2026-03-12 04:10:03 [INF] HTTP GET /client/assets/css/shop-map.css responded 304 in 2.4307 ms
+2026-03-12 04:10:03 [INF] HTTP GET /client/assets/css/shops.css responded 304 in 2.4579 ms
+2026-03-12 04:10:03 [INF] HTTP GET /client/assets/css/style.css responded 304 in 2.4290 ms
+2026-03-12 04:10:03 [INF] HTTP GET /client/assets/css/guarantee.css responded 304 in 0.4098 ms
+2026-03-12 04:10:03 [INF] HTTP GET /client/assets/css/partners.css responded 304 in 1.8463 ms
+2026-03-12 04:10:03 [INF] HTTP GET /client/assets/css/campaigns.css responded 304 in 2.0757 ms
+2026-03-12 04:10:03 [INF] HTTP GET /client/assets/css/byr-protection.css responded 304 in 1.4158 ms
+2026-03-12 04:10:03 [INF] HTTP GET /client/assets/css/corporate.css responded 304 in 2.5627 ms
+2026-03-12 04:10:03 [INF] HTTP GET /client/assets/css/about.css responded 304 in 0.1054 ms
+2026-03-12 04:10:03 [INF] HTTP GET /client/assets/css/delivery-payment.css responded 304 in 0.1041 ms
+2026-03-12 04:10:03 [INF] HTTP GET /client/assets/css/installment.css responded 304 in 0.0818 ms
+2026-03-12 04:10:03 [INF] HTTP GET /client/assets/css/basket.css responded 304 in 0.5331 ms
+2026-03-12 04:10:03 [INF] HTTP GET /client/assets/css/news-detail.css responded 304 in 0.1462 ms
+2026-03-12 04:10:03 [INF] HTTP GET /client/assets/css/product-details.css responded 304 in 0.1074 ms
+2026-03-12 04:10:03 [INF] HTTP GET /client/assets/css/wish.css responded 304 in 0.0897 ms
+2026-03-12 04:10:03 [INF] HTTP GET /client/assets/css/product-pages.css responded 304 in 0.0777 ms
+2026-03-12 04:10:06 [INF] HTTP GET /Account/Login responded 200 in 45.7525 ms
+2026-03-12 04:10:06 [INF] HTTP GET /client/assets/css/register.css responded 200 in 16.1313 ms
+2026-03-12 04:10:06 [INF] HTTP GET /client/assets/css/login.css responded 200 in 17.1997 ms
+2026-03-12 04:10:06 [INF] HTTP GET /client/assets/js/login-register.js responded 200 in 43.3647 ms
+2026-03-12 04:10:06 [INF] HTTP GET /client/assets/images/reg-log pic.png responded 200 in 117.3598 ms
+2026-03-12 04:10:12 [INF] HTTP GET /Account/Login responded 200 in 13.8976 ms
+2026-03-12 04:10:19 [INF] HTTP GET /Account/ForgotPassword responded 200 in 12.2725 ms
+2026-03-12 04:10:24 [INF] HTTP GET /Account/Login responded 200 in 2.2157 ms
+2026-03-12 04:10:44 [INF] HTTP GET /Account/Register responded 200 in 19.3703 ms
+2026-03-12 04:10:44 [INF] HTTP GET /client/assets/js/login-register.js responded 304 in 0.4081 ms
+2026-03-12 04:13:27 [INF] HTTP GET /Account/Register responded 200 in 101.8555 ms
+2026-03-12 04:13:27 [INF] HTTP GET /client/assets/js/login-register.js responded 304 in 2.5514 ms
+2026-03-12 04:15:02 [INF] HTTP GET /Account/Register responded 200 in 93.4932 ms
+2026-03-12 04:15:02 [INF] HTTP GET /client/assets/js/login-register.js responded 304 in 2.0059 ms
+2026-03-12 04:15:49 [INF] Email To: samedovilham111@gmail.com
+2026-03-12 04:15:49 [INF] Subject: Confirm your email
+2026-03-12 04:15:49 [INF] Body: Please confirm your email by clicking this link: https://localhost:7129/Account/ConfirmEmail?userId=e3a1898b-86fa-4a04-8f90-088a2a9922c1&amp;token=CfDJ8CoXEsGQmGxBhWxym9PGan8BoU9uyv5d%2B9U18a6q05mdzjxMa5p2zLm3PguHjrVCdZQITv3eFe0f9aG5lj7t2DT5Cz8FC0u7qbskbC9t%2B7x0gDFD7qMqXnNPKemAArsqntUCUcP78HHjBB4uCuVLXKA9BiHyi%2FLgc0jecnEbtbA1CtPXXRTxOPsBYceM5uSOq0v1nkEKvCxVmuwAFuKOX55TZAugQ4A7r9vdyNH8lD2oaIHtjfrMJIgvHh0vF3aRVw%3D%3D
+2026-03-12 04:15:49 [INF] HTTP POST /Account/Register responded 302 in 324.5077 ms
+2026-03-12 04:15:49 [INF] HTTP GET /Account/RegisterConfirmation responded 200 in 10.2232 ms
+2026-03-12 04:18:43 [WRN] 400 Bad Request. Path: /Account/ConfirmEmail
+2026-03-12 04:18:43 [INF] HTTP GET /Account/ConfirmEmail responded 400 in 108.0183 ms
+2026-03-12 04:18:43 [INF] HTTP GET /common/css/bootstrap.min.css responded 304 in 0.6015 ms
+2026-03-12 04:18:43 [INF] HTTP GET /client/assets/css/campaigns.css responded 200 in 5.7755 ms
+2026-03-12 04:18:43 [INF] HTTP GET /client/assets/css/news.css responded 200 in 3.1898 ms
+2026-03-12 04:18:43 [INF] HTTP GET /client/assets/css/news-detail.css responded 200 in 5.7182 ms
+2026-03-12 04:18:43 [INF] HTTP GET /client/assets/css/byr-protection.css responded 200 in 5.5959 ms
+2026-03-12 04:18:43 [INF] HTTP GET /client/assets/css/corporate.css responded 200 in 6.8165 ms
+2026-03-12 04:18:43 [INF] HTTP GET /client/assets/css/partners.css responded 200 in 4.9556 ms
+2026-03-12 04:18:43 [INF] HTTP GET /client/assets/css/about.css responded 200 in 3.5244 ms
+2026-03-12 04:18:43 [INF] HTTP GET /client/assets/css/shops.css responded 200 in 6.9888 ms
+2026-03-12 04:18:43 [INF] HTTP GET /client/assets/css/guarantee.css responded 200 in 4.5404 ms
+2026-03-12 04:18:43 [INF] HTTP GET /common/logo/baku-electronics-logo_QJeQcxF.svg responded 304 in 0.1085 ms
+2026-03-12 04:18:43 [INF] HTTP GET /client/assets/css/shop-map.css responded 200 in 5.8468 ms
+2026-03-12 04:18:43 [INF] HTTP GET /client/assets/css/delivery-payment.css responded 200 in 3.9644 ms
+2026-03-12 04:18:43 [INF] HTTP GET /client/assets/css/customerCard.css responded 200 in 3.9327 ms
+2026-03-12 04:18:43 [INF] HTTP GET /client/assets/css/installment.css responded 200 in 5.7951 ms
+2026-03-12 04:18:43 [INF] HTTP GET /client/assets/css/product-pages.css responded 200 in 7.9630 ms
+2026-03-12 04:18:43 [INF] HTTP GET /client/assets/css/wish.css responded 200 in 10.1200 ms
+2026-03-12 04:18:43 [INF] HTTP GET /common/js/bootstrap.bundle.min.js responded 304 in 0.2661 ms
+2026-03-12 04:18:43 [INF] HTTP GET /client/assets/css/basket.css responded 200 in 13.6965 ms
+2026-03-12 04:18:43 [INF] HTTP GET /client/assets/css/product-details.css responded 200 in 16.5428 ms
+2026-03-12 04:18:43 [INF] HTTP GET /client/assets/css/style.css responded 200 in 25.4514 ms
+2026-03-12 04:18:43 [INF] HTTP GET /client/assets/js/product-detail.js responded 304 in 0.2291 ms
+2026-03-12 04:18:43 [INF] HTTP GET /client/assets/js/script.js responded 304 in 0.1479 ms
+2026-03-12 04:18:43 [INF] HTTP GET /client/assets/js/partners.js responded 304 in 0.1803 ms
+2026-03-12 04:18:43 [WRN] 400 Bad Request. Path: /Account/ConfirmEmail
+2026-03-12 04:18:43 [INF] HTTP GET /Account/ConfirmEmail responded 400 in 10.5025 ms
+2026-03-12 04:19:12 [WRN] 400 Bad Request. Path: /Account/ConfirmEmail
+2026-03-12 04:19:12 [INF] HTTP GET /Account/ConfirmEmail responded 400 in 5.7503 ms
+2026-03-12 04:19:36 [INF] Entered the Index page
+2026-03-12 04:19:36 [INF] HTTP GET / responded 200 in 318.8295 ms
+2026-03-12 04:19:39 [INF] HTTP GET /Account/Login responded 200 in 19.1268 ms
+2026-03-12 04:19:39 [INF] HTTP GET /client/assets/js/login-register.js responded 304 in 0.8242 ms
+2026-03-12 04:20:12 [INF] HTTP POST /Account/Login responded 200 in 17.0003 ms
+2026-03-12 04:20:16 [INF] HTTP POST /Account/Login responded 200 in 7.1089 ms
+2026-03-12 04:20:16 [INF] HTTP POST /Account/Login responded 200 in 8.3074 ms
+2026-03-12 04:20:17 [INF] HTTP POST /Account/Login responded 200 in 8.1909 ms
+2026-03-12 04:20:31 [WRN] 400 Bad Request. Path: /Account/ConfirmEmail
+2026-03-12 04:20:31 [INF] HTTP GET /Account/ConfirmEmail responded 400 in 2.8910 ms
+2026-03-12 04:21:17 [WRN] 400 Bad Request. Path: /Account/ConfirmEmail
+2026-03-12 04:21:17 [INF] HTTP GET /Account/ConfirmEmail responded 400 in 3.8863 ms
+2026-03-12 04:21:22 [WRN] 400 Bad Request. Path: /Account/ConfirmEmail
+2026-03-12 04:21:22 [INF] HTTP GET /Account/ConfirmEmail responded 400 in 2.9458 ms
+2026-03-12 06:05:51 [INF] Entered the Index page
+2026-03-12 06:05:52 [INF] HTTP GET / responded 200 in 360.8772 ms
+2026-03-12 06:05:52 [INF] HTTP GET /client/assets/css/partners.css responded 304 in 2.9532 ms
+2026-03-12 06:05:52 [INF] HTTP GET /client/assets/css/corporate.css responded 304 in 3.3612 ms
+2026-03-12 06:05:52 [INF] HTTP GET /client/assets/css/style.css responded 304 in 3.3767 ms
+2026-03-12 06:05:52 [INF] HTTP GET /client/assets/css/shops.css responded 304 in 3.3707 ms
+2026-03-12 06:05:52 [INF] HTTP GET /client/assets/css/news.css responded 304 in 1.5772 ms
+2026-03-12 06:05:52 [INF] HTTP GET /client/assets/css/guarantee.css responded 304 in 1.7798 ms
+2026-03-12 06:05:52 [INF] HTTP GET /client/assets/css/campaigns.css responded 304 in 3.6384 ms
+2026-03-12 06:05:52 [INF] HTTP GET /client/assets/css/byr-protection.css responded 304 in 2.7517 ms
+2026-03-12 06:05:52 [INF] HTTP GET /client/assets/css/shop-map.css responded 304 in 3.6389 ms
+2026-03-12 06:05:52 [INF] HTTP GET /client/assets/css/customerCard.css responded 304 in 2.2809 ms
+2026-03-12 06:05:52 [INF] HTTP GET /client/assets/css/about.css responded 304 in 0.2698 ms
+2026-03-12 06:05:52 [INF] HTTP GET /client/assets/css/delivery-payment.css responded 304 in 0.1826 ms
+2026-03-12 06:05:52 [INF] HTTP GET /client/assets/css/installment.css responded 304 in 0.1309 ms
+2026-03-12 06:05:52 [INF] HTTP GET /client/assets/css/basket.css responded 304 in 0.1089 ms
+2026-03-12 06:05:52 [INF] HTTP GET /client/assets/css/news-detail.css responded 304 in 0.1070 ms
+2026-03-12 06:05:52 [INF] HTTP GET /client/assets/css/wish.css responded 304 in 0.1584 ms
+2026-03-12 06:05:52 [INF] HTTP GET /client/assets/css/product-details.css responded 304 in 0.2034 ms
+2026-03-12 06:05:52 [INF] HTTP GET /client/assets/css/product-pages.css responded 304 in 0.1726 ms
+2026-03-12 06:05:59 [INF] HTTP GET /admin responded 302 in 9.3295 ms
+2026-03-12 06:05:59 [INF] HTTP GET /Account/Login responded 200 in 44.1825 ms
+2026-03-12 06:05:59 [INF] HTTP GET /client/assets/css/login.css responded 304 in 0.8151 ms
+2026-03-12 06:05:59 [INF] HTTP GET /client/assets/css/register.css responded 304 in 0.2121 ms
+2026-03-12 06:05:59 [INF] HTTP GET /client/assets/js/login-register.js responded 304 in 0.2233 ms
+2026-03-12 06:06:14 [INF] HTTP GET /admin responded 302 in 2.1426 ms
+2026-03-12 06:06:14 [INF] HTTP GET /Account/Login responded 200 in 8.8149 ms
+2026-03-12 06:06:20 [INF] HTTP POST /Account/Login responded 200 in 37.2751 ms
+2026-03-12 06:06:32 [INF] HTTP POST /Account/Login responded 200 in 5.3903 ms
+2026-03-12 06:06:44 [INF] HTTP GET /admin responded 302 in 1.8038 ms
+2026-03-12 06:06:44 [INF] HTTP GET /Account/Login responded 200 in 1.6263 ms
+2026-03-12 06:07:02 [INF] HTTP GET /Account/Login responded 200 in 1.7093 ms
+2026-03-12 06:07:12 [INF] Entered the Index page
+2026-03-12 06:07:12 [INF] HTTP GET / responded 200 in 28.9383 ms
+2026-03-12 06:07:20 [INF] HTTP GET /admin responded 302 in 0.3907 ms
+2026-03-12 06:07:20 [INF] HTTP GET /Account/Login responded 200 in 2.0852 ms
+2026-03-12 06:07:25 [INF] HTTP POST /Account/Login responded 200 in 6.4973 ms
+2026-03-12 06:07:30 [INF] HTTP POST /Account/Login responded 200 in 2.0553 ms
+2026-03-12 06:07:32 [INF] HTTP POST /Account/Login responded 200 in 3.5867 ms
+2026-03-12 06:07:42 [INF] Entered the Index page
+2026-03-12 06:07:42 [INF] HTTP GET / responded 200 in 15.1362 ms
+2026-03-12 06:07:44 [INF] HTTP GET /Account/Login responded 200 in 1.3162 ms
+2026-03-12 06:07:55 [INF] Entered the Index page
+2026-03-12 06:07:55 [INF] HTTP GET / responded 200 in 17.6193 ms
+2026-03-12 06:07:55 [INF] Entered the Index page
+2026-03-12 06:07:55 [INF] HTTP GET / responded 200 in 8.1862 ms
+2026-03-12 06:07:55 [INF] Entered the Index page
+2026-03-12 06:07:55 [INF] HTTP GET / responded 200 in 10.1879 ms
+2026-03-12 06:07:55 [INF] Entered the Index page
+2026-03-12 06:07:55 [INF] HTTP GET / responded 200 in 8.6118 ms
+2026-03-12 06:07:55 [INF] Entered the Index page
+2026-03-12 06:07:55 [INF] HTTP GET / responded 200 in 7.2010 ms
+2026-03-12 06:07:56 [INF] Entered the Index page
+2026-03-12 06:07:56 [INF] HTTP GET / responded 200 in 9.1470 ms
+2026-03-12 06:07:56 [INF] Entered the Index page
+2026-03-12 06:07:56 [INF] HTTP GET / responded 200 in 6.9732 ms
+2026-03-12 06:07:56 [INF] Entered the Index page
+2026-03-12 06:07:56 [INF] HTTP GET / responded 200 in 7.0253 ms
+2026-03-12 06:07:56 [INF] Entered the Index page
+2026-03-12 06:07:56 [INF] HTTP GET / responded 200 in 7.9904 ms
+2026-03-12 06:07:56 [INF] Entered the Index page
+2026-03-12 06:07:56 [INF] HTTP GET / responded 200 in 9.3827 ms
+2026-03-12 06:07:57 [INF] Entered the Index page
+2026-03-12 06:07:57 [INF] HTTP GET / responded 200 in 7.3121 ms
+2026-03-12 06:07:57 [INF] Entered the Index page
+2026-03-12 06:07:57 [INF] HTTP GET / responded 200 in 5.8929 ms
+2026-03-12 06:07:57 [INF] Entered the Index page
+2026-03-12 06:07:57 [INF] HTTP GET / responded 200 in 7.1386 ms
+2026-03-12 06:07:57 [INF] Entered the Index page
+2026-03-12 06:07:57 [INF] HTTP GET / responded 200 in 7.9175 ms
+2026-03-12 06:07:57 [INF] Entered the Index page
+2026-03-12 06:07:57 [INF] HTTP GET / responded 200 in 6.2963 ms
+2026-03-12 06:08:03 [INF] HTTP GET /Account/Login responded 200 in 1.0028 ms
+2026-03-12 06:08:13 [INF] Entered the Index page
+2026-03-12 06:08:13 [INF] HTTP GET / responded 200 in 6.4231 ms
+2026-03-12 06:08:18 [INF] HTTP GET /Account/Login responded 200 in 1.8289 ms
+2026-03-12 06:08:46 [INF] HTTP POST /Account/Login responded 200 in 1.2364 ms
+2026-03-12 06:08:47 [INF] HTTP POST /Account/Login responded 200 in 1.4625 ms
+2026-03-12 06:09:01 [INF] Entered the Index page
+2026-03-12 06:09:01 [INF] HTTP GET / responded 200 in 18.8534 ms
+2026-03-12 06:09:06 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-12 06:09:06 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 36.3490 ms
+2026-03-12 06:09:06 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-12 06:09:06 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 3.9508 ms
+2026-03-12 06:09:06 [INF] HTTP GET /client/assets/css/delivery-payment.css.map responded 304 in 0.3342 ms
+2026-03-12 06:09:06 [INF] HTTP GET /client/assets/css/shops.css.map responded 304 in 0.3211 ms
+2026-03-12 06:09:06 [INF] HTTP GET /client/assets/css/about.css.map responded 304 in 0.1010 ms
+2026-03-12 06:09:06 [INF] HTTP GET /client/assets/css/product-pages.css.map responded 304 in 0.1082 ms
+2026-03-12 06:09:06 [INF] HTTP GET /client/assets/css/partners.css.map responded 304 in 0.3638 ms
+2026-03-12 06:09:06 [INF] HTTP GET /client/assets/css/installment.css.map responded 304 in 0.2888 ms
+2026-03-12 06:09:06 [INF] HTTP GET /client/assets/css/campaigns.css.map responded 304 in 0.2126 ms
+2026-03-12 06:09:06 [INF] HTTP GET /client/assets/css/shop-map.css.map responded 304 in 0.2229 ms
+2026-03-12 06:09:06 [INF] HTTP GET /client/assets/css/news-detail.css.map responded 304 in 0.1384 ms
+2026-03-12 06:09:06 [INF] HTTP GET /client/assets/css/news.css.map responded 304 in 0.1076 ms
+2026-03-12 06:09:06 [INF] HTTP GET /client/assets/css/corporate.css.map responded 304 in 0.1011 ms
+2026-03-12 06:09:06 [INF] HTTP GET /client/assets/css/product-details.css.map responded 304 in 0.1121 ms
+2026-03-12 06:09:06 [INF] HTTP GET /client/assets/css/customerCard.css.map responded 304 in 0.1144 ms
+2026-03-12 06:09:06 [INF] HTTP GET /client/assets/css/byr-protection.css.map responded 304 in 0.1254 ms
+2026-03-12 06:09:06 [INF] HTTP GET /client/assets/css/style.css.map responded 304 in 0.3052 ms
+2026-03-12 06:09:06 [INF] HTTP GET /client/assets/css/wish.css.map responded 304 in 0.1739 ms
+2026-03-12 06:09:06 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-12 06:09:06 [INF] HTTP GET /client/assets/css/guarantee.css.map responded 304 in 4.2000 ms
+2026-03-12 06:09:06 [INF] HTTP GET /client/assets/css/basket.css.map responded 304 in 0.1246 ms
+2026-03-12 06:09:06 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 49.9087 ms
+2026-03-12 06:09:14 [INF] HTTP GET /Account/Login responded 200 in 1.5499 ms
+2026-03-12 06:09:14 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-12 06:09:14 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 2.0234 ms
+2026-03-12 06:09:14 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-12 06:09:14 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-12 06:09:14 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 2.4157 ms
+2026-03-12 06:09:14 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 2.0113 ms
+2026-03-12 06:09:14 [INF] HTTP GET /client/assets/css/register.css.map responded 200 in 18.3348 ms
+2026-03-12 06:09:14 [INF] HTTP GET /client/assets/css/login.css.map responded 200 in 19.5254 ms
+2026-03-12 06:09:52 [INF] Entered the Index page
+2026-03-12 06:09:52 [INF] HTTP GET / responded 200 in 5.9864 ms
+2026-03-12 06:10:28 [INF] Entered the Index page
+2026-03-12 06:10:28 [INF] HTTP GET / responded 200 in 17.2428 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/css/news.css responded 200 in 4.0025 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/css/campaigns.css responded 200 in 5.2042 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/css/customerCard.css responded 200 in 4.0066 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/css/byr-protection.css responded 200 in 4.3482 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/css/corporate.css responded 200 in 5.5137 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/css/about.css responded 200 in 3.1566 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/css/shop-map.css responded 200 in 4.7114 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/css/shops.css responded 200 in 4.8033 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/css/delivery-payment.css responded 200 in 3.1659 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/css/guarantee.css responded 200 in 3.9314 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/css/basket.css responded 200 in 1.5479 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/css/installment.css responded 200 in 1.7086 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/css/partners.css responded 200 in 4.5236 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/css/product-details.css responded 200 in 3.9571 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/css/wish.css responded 200 in 4.9653 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/css/news-detail.css responded 200 in 5.6003 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/css/product-pages.css responded 200 in 5.7529 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/css/style.css responded 200 in 11.6715 ms
+2026-03-12 06:10:28 [INF] HTTP GET /common/css/bootstrap.min.css responded 200 in 17.7033 ms
+2026-03-12 06:10:28 [INF] HTTP GET /common/logo/baku-electronics-logo_QJeQcxF.svg responded 200 in 12.2394 ms
+2026-03-12 06:10:28 [INF] HTTP GET /uploads/sliders/192dbbbb-21cf-4f86-b2f2-2d09302a70d8-iphone-air-923x520.jpg responded 200 in 1.7900 ms
+2026-03-12 06:10:28 [INF] HTTP GET /uploads/sliders/42084065-7248-4f8b-9802-4d557358f8df-Samsung_Galaxy_Buds4_pro.jfif responded 200 in 1.5008 ms
+2026-03-12 06:10:28 [INF] HTTP GET /uploads/sliders/55a15f7f-3707-4e62-ba1a-3b57d778207a-dark-flash-923x520.jpg responded 200 in 4.5767 ms
+2026-03-12 06:10:28 [INF] HTTP GET /uploads/sliders/113c9341-2aca-49d8-a391-9d538720d31a-DellNoutbuk-923_x_520.jpg responded 200 in 3.6312 ms
+2026-03-12 06:10:28 [INF] HTTP GET /uploads/sliders/0d130d9d-a44a-415c-a32e-c04d921b47cb-whatsapp-channel-923x520.jpg responded 200 in 5.0306 ms
+2026-03-12 06:10:28 [INF] HTTP GET /uploads/campaigns/f0c27e84-3b40-4cb3-85d1-3ac9d416706a-923-x-5201 outlet.png responded 200 in 3.0928 ms
+2026-03-12 06:10:28 [INF] HTTP GET /uploads/campaigns/d9d936e1-05a9-4623-814f-c35b1c93ea18-ss-orucluq-923x520_1.jpg responded 200 in 6.9309 ms
+2026-03-12 06:10:28 [INF] HTTP GET /uploads/campaigns/3977d2d4-728d-4578-b999-7077413298f4-923_x_5201asus.jpg responded 200 in 8.0685 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/js/partners.js responded 200 in 39.1969 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/js/product-detail.js responded 200 in 38.2910 ms
+2026-03-12 06:10:28 [INF] HTTP GET /uploads/infocards/abf13137-f0d8-4a0f-9ec0-df5b2aca2b3f-arxayin-al.svg responded 200 in 16.4464 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/js/script.js responded 200 in 49.5987 ms
+2026-03-12 06:10:28 [INF] HTTP GET /uploads/infocards/cf57106a-d0fd-430a-95ec-20fc47151463-endirimli-qiymeti-6ay.svg responded 200 in 15.4303 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp responded 200 in 11.8696 ms
+2026-03-12 06:10:28 [INF] HTTP GET /uploads/infocards/e704a41f-ac6a-4fa3-867d-7b8ab62af038-suretli-catdirilma.svg responded 200 in 16.2150 ms
+2026-03-12 06:10:28 [INF] HTTP GET /uploads/infocards/51d7ee5d-ca71-44f6-83db-d796377c5611-odenis-rahatligi.svg responded 200 in 15.1908 ms
+2026-03-12 06:10:28 [INF] HTTP GET /uploads/youtube/b9fb36d4-6f2d-4f68-bd23-d11dba0f3e6d-Soyuducu_Samsung_Bespoke_AI.jpg responded 200 in 6.0069 ms
+2026-03-12 06:10:28 [INF] HTTP GET /uploads/youtube/1fdc66f3-acfc-4ed6-bc3a-c11f79d91ab9-TV_Samsung_OLED_S95F.jpg responded 200 in 8.6667 ms
+2026-03-12 06:10:28 [INF] HTTP GET /uploads/youtube/4467209b-a9a1-40b8-98ea-da44646e55d9-Notbuk_Asus_ROG_STRIX_G16.jpg responded 200 in 3.3607 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/images/blogs/televizorlar-2026.png responded 200 in 3.6902 ms
+2026-03-12 06:10:28 [INF] HTTP GET /uploads/brands/269bb205-2427-4b7d-9895-bccbca9ec152-TTEC.jpg responded 200 in 1.4601 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/images/blogs/ipad-modelleri-ve-qiymetleri.png responded 200 in 2.8172 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/images/inhalyator/inhalyator-main.webp responded 200 in 11.5846 ms
+2026-03-12 06:10:28 [INF] HTTP GET /uploads/brands/58397432-fd6c-4749-a824-21ac7b15e615-Sony.jpg responded 200 in 0.7979 ms
+2026-03-12 06:10:28 [INF] HTTP GET /common/js/bootstrap.bundle.min.js responded 200 in 97.2365 ms
+2026-03-12 06:10:28 [INF] HTTP GET /client/assets/images/Sony_PlayStation_5_Slim_Blue-Ray_with_FC26_PS5SLIMFC26.webp responded 200 in 11.0776 ms
+2026-03-12 06:10:28 [INF] HTTP GET /uploads/brands/489842e8-14e6-4c5f-ac61-38f82269f6c2-Samsung-Symbol.png responded 200 in 0.8769 ms
+2026-03-12 06:10:28 [INF] HTTP GET /uploads/brands/baacd69d-68a9-40a8-b616-b21785d25d57-Moulinex.jpg responded 200 in 1.0384 ms
+2026-03-12 06:10:28 [INF] HTTP GET /uploads/brands/f92d04ce-4452-4b96-999f-0bee460dbf28-midea.jpg responded 200 in 1.1172 ms
+2026-03-12 06:10:28 [INF] HTTP GET /uploads/brands/dbc58499-6781-4127-a076-f44c32ad5bd0-Karcher-Logo.png responded 200 in 1.8719 ms
+2026-03-12 06:10:28 [INF] HTTP GET /uploads/brands/8cdd6c9b-00bf-4541-8ad2-c9b4cc488913-delonghi.jpg responded 200 in 0.9779 ms
+2026-03-12 06:10:28 [INF] HTTP GET /uploads/brands/39f22995-df88-4df0-96fe-789db8565a3d-bosch.jpg responded 200 in 0.7543 ms
+2026-03-12 06:10:28 [INF] HTTP GET /uploads/brands/b3a115fe-270a-4c93-a11e-d260c7dea538-apple.jpg responded 200 in 0.8786 ms
+2026-03-12 06:10:32 [INF] HTTP GET /Account/Login responded 200 in 3.1408 ms
+2026-03-12 06:10:32 [INF] HTTP GET /client/assets/css/login.css responded 200 in 1.0658 ms
+2026-03-12 06:10:32 [INF] HTTP GET /client/assets/css/register.css responded 200 in 0.6294 ms
+2026-03-12 06:10:32 [INF] HTTP GET /client/assets/js/login-register.js responded 200 in 0.5437 ms
+2026-03-12 06:10:32 [INF] HTTP GET /client/assets/images/reg-log pic.png responded 200 in 67.0796 ms
+2026-03-12 06:14:02 [INF] HTTP GET /Account/register responded 200 in 21.5234 ms
+2026-03-12 06:14:05 [INF] HTTP POST /Account/Register responded 200 in 8.9007 ms
+2026-03-12 06:15:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address https://127.0.0.1:7129: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)

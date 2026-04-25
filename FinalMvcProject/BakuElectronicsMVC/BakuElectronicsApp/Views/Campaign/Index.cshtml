@@ -1,0 +1,134 @@
+﻿@model IReadOnlyList<CampaignUIVM>
+
+<main>
+    <section id="campaigns-section">
+        <div class="c-container">
+            <nav class="breadcrumb-nav">
+                <a asp-controller="Home" asp-action="Index">Ana səhifə</a>
+                <span>»</span>
+                <p>Kampaniyalar</p>
+            </nav>
+
+            <h2 class="page-title">Kampaniyalar</h2>
+
+            <div class="campaigns-grid">
+                <div class="row g-4 compaigns-list">
+
+                    @if (Model is not null && Model.Any())
+                    {
+                        foreach (var item in Model)
+                        {
+                            <div class="col-12 col-md-6 campaign-col">
+                                <a class="campaign-card"
+                                   @* href="@(string.IsNullOrWhiteSpace(item.RedirectUrl) ? " " : item.RedirectUrl)" *@>
+                                    <div class="card-img-wrapper">
+                                        <div class="card-img">
+                                            <img src="~/@item.Image"
+                                                 alt="@item.Title"
+                                                 loading="lazy">
+                                        </div>
+
+                                        <div class="card-date countdown-box"
+                                             data-end-date="@item.EndDate.ToString("yyyy-MM-ddTHH:mm:ss")">
+                                            <div class="date-item">
+                                                <span class="value days">00</span><span class="label">gün</span>
+                                            </div>
+                                            <div class="date-item">
+                                                <span class="value hours">00</span><span class="label">saat</span>
+                                            </div>
+                                            <div class="date-item">
+                                                <span class="value minutes">00</span><span class="label">dəqiqə</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <h2 class="card-title">@item.Title</h2>
+                                </a>
+                            </div>
+                        }
+                    }
+                    else
+                    {
+                        <div class="py-4 py-md-5">
+                            <div class="row justify-content-center">
+                                <div class="col-12 col-md-10 col-lg-8">
+                                    <div class="text-center py-5 px-4 px-md-5">
+
+                                        <div class="mb-4">
+                                            <div class="d-inline-flex align-items-center justify-content-center rounded-circle"
+                                                 style="
+                                                        width: 96px;
+                                                        height: 96px;
+                                                        background-color: rgba(227, 30, 36, 0.10);
+                                                        border: 1px solid rgba(227, 30, 36, 0.18);
+                                                     ">
+                                                <i class="fa-solid fa-circle-exclamation text-danger fs-1"></i>
+                                            </div>
+                                        </div>
+
+                                        <h1 class="h3 fw-bold mb-3" style="color: var(--text-primary);">
+                                            Məzmun hələ əlavə edilməyib
+                                        </h1>
+
+                                        <p class="mb-4" style="color: var(--text-secondary);">
+                                            Bu səhifə üçün məlumat hazırda sistemə daxil edilməyib.
+                                            Məzmun əlavə edildikdən sonra burada göstəriləcək.
+                                        </p>
+
+                                        <div class="d-flex justify-content-center flex-wrap gap-2">
+                                            <a asp-controller="Home" asp-action="Index" class="btn btn-danger px-4">
+                                                Ana səhifə
+                                            </a>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    }
+
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+@section Scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const countdownBoxes = document.querySelectorAll(".countdown-box");
+
+            countdownBoxes.forEach(box => {
+                const endDate = new Date(box.dataset.endDate);
+
+                function updateCountdown() {
+                    const now = new Date();
+                    const diff = endDate - now;
+
+                    if (diff <= 0) {
+                        const card = box.closest(".campaign-col");
+                        if (card) {
+                            card.remove();
+                        }
+                        return;
+                    }
+
+                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                    const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+                    const minutes = Math.floor((diff / (1000 * 60)) % 60);
+
+                    const daysEl = box.querySelector(".days");
+                    const hoursEl = box.querySelector(".hours");
+                    const minutesEl = box.querySelector(".minutes");
+
+                    if (daysEl) daysEl.textContent = String(days).padStart(2, '0');
+                    if (hoursEl) hoursEl.textContent = String(hours).padStart(2, '0');
+                    if (minutesEl) minutesEl.textContent = String(minutes).padStart(2, '0');
+                }
+
+                updateCountdown();
+                setInterval(updateCountdown, 60000);
+            });
+        });
+    </script>
+}

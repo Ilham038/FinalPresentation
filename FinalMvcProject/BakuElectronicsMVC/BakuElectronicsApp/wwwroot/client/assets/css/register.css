@@ -1,0 +1,259 @@
+:root {
+  --bg-body: #FFFFFF;
+  --bg-surface: #FFFFFF;
+  --bg-surface-glass: rgba(255, 255, 255, 0.75);
+  --card-border-glass: rgba(255, 255, 255, 0.5);
+  --bg-secondary: #F5F5F5;
+  --border-color: #EEEEEE;
+  --shadow-color: rgba(0, 0, 0, 0.08);
+  --input-focus-shadow: rgba(227, 30, 36, 0.15);
+  --overlay-color: rgba(255, 255, 255, 0.1);
+  --text-primary: #222222;
+  --text-secondary: #888888;
+  --toggle-bg: #222222;
+  --toggle-circle: #FFFFFF;
+  --toggle-icon: #222222;
+  --shadow-color: rgba(0, 0, 0, 0.05);
+  --icon-bg: #EBEBEB;
+  --icon-filter: none;
+  --overlay-color: rgba(255, 255, 255, 0.1);
+  --input-focus-shadow: rgba(227, 30, 36, 0.15);
+}
+
+[data-theme=dark] {
+  --bg-body: #121212;
+  --bg-surface: #1A1A1A;
+  --bg-secondary: #2C2C2C;
+  --border-color: #333333;
+  --text-primary: #E0E0E0;
+  --text-secondary: #A0A0A0;
+  --toggle-bg: black;
+  --toggle-circle: #FFFFFF;
+  --toggle-icon: #000000;
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --icon-bg: #333333;
+  --icon-filter: brightness(0) invert(1);
+  --overlay-color: rgba(0, 0, 0, 0.7);
+  --input-focus-shadow: rgba(227, 30, 36, 0.25);
+  --bg-surface-glass: rgba(26, 26, 26, 0.70);
+  --card-border-glass: rgba(255, 255, 255, 0.08);
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --input-focus-shadow: rgba(227, 30, 36, 0.25);
+  --overlay-color: rgba(0, 0, 0, 0.75);
+}
+
+body {
+  background-color: var(--bg-body);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.auth-navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 25px 0;
+  z-index: 10;
+  text-align: center;
+}
+.auth-navbar .home-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  font-size: 15px;
+}
+.auth-navbar .home-link:hover {
+  color: var(--text-secondary);
+}
+
+.auth-wrapper {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  overflow: hidden;
+}
+.auth-wrapper .auth-bg-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  z-index: -2;
+}
+.auth-wrapper .auth-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--overlay-color);
+  z-index: -1;
+}
+.auth-wrapper .auth-container {
+  position: relative;
+  width: 100%;
+  max-width: 460px;
+  z-index: 2;
+}
+.auth-wrapper .auth-container .auth-card {
+  background-color: var(--bg-surface-glass);
+  backdrop-filter: blur(16px) saturate(120%);
+  -webkit-backdrop-filter: blur(16px) saturate(120%);
+  padding: 45px 80px;
+  border-radius: 24px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12), 0 1px 1px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--card-border-glass);
+  transition: all 0.3s ease;
+}
+.auth-wrapper .auth-container .auth-card .auth-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+.auth-wrapper .auth-container .auth-card .auth-header h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+.auth-wrapper .auth-container .auth-card .auth-header p {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+.auth-wrapper .auth-container .auth-card .auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+.auth-wrapper .auth-container .auth-card .auth-form .form-group {
+  position: relative;
+}
+.auth-wrapper .auth-container .auth-card .auth-form .form-group .form-control {
+  width: 100%;
+  height: 56px;
+  padding: 0 45px 0 20px;
+  background: transparent;
+  border: 1.5px solid var(--border-color);
+  border-radius: 14px;
+  font-size: 15px;
+  color: var(--text-primary);
+  outline: none;
+  transition: all 0.25s ease;
+}
+.auth-wrapper .auth-container .auth-card .auth-form .form-group .form-control::-moz-placeholder {
+  color: transparent;
+}
+.auth-wrapper .auth-container .auth-card .auth-form .form-group .form-control::placeholder {
+  color: transparent;
+}
+.auth-wrapper .auth-container .auth-card .auth-form .form-group .form-control:not(:-moz-placeholder) {
+  border-color: #e31e24;
+  box-shadow: 0 0 0 4px var(--input-focus-shadow);
+}
+.auth-wrapper .auth-container .auth-card .auth-form .form-group .form-control:focus, .auth-wrapper .auth-container .auth-card .auth-form .form-group .form-control:not(:placeholder-shown) {
+  border-color: #e31e24;
+  box-shadow: 0 0 0 4px var(--input-focus-shadow);
+}
+.auth-wrapper .auth-container .auth-card .auth-form .form-group .form-control:not(:-moz-placeholder) ~ label {
+  top: 0;
+  left: 15px;
+  font-size: 12px;
+  padding: 0 8px;
+  background-color: var(--bg-surface);
+  color: #e31e24;
+  font-weight: 600;
+}
+.auth-wrapper .auth-container .auth-card .auth-form .form-group .form-control:focus ~ label, .auth-wrapper .auth-container .auth-card .auth-form .form-group .form-control:not(:placeholder-shown) ~ label {
+  top: 0;
+  left: 15px;
+  font-size: 12px;
+  padding: 0 8px;
+  background-color: var(--bg-surface);
+  color: #e31e24;
+  font-weight: 600;
+}
+.auth-wrapper .auth-container .auth-card .auth-form .form-group .form-control:not(:-moz-placeholder) ~ .input-icon {
+  color: #e31e24;
+}
+.auth-wrapper .auth-container .auth-card .auth-form .form-group .form-control:focus ~ .input-icon, .auth-wrapper .auth-container .auth-card .auth-form .form-group .form-control:not(:placeholder-shown) ~ .input-icon {
+  color: #e31e24;
+}
+.auth-wrapper .auth-container .auth-card .auth-form .form-group label {
+  position: absolute;
+  top: 50%;
+  left: 20px;
+  transform: translateY(-50%);
+  color: var(--text-secondary);
+  font-size: 15px;
+  pointer-events: none;
+  transition: all 0.25s ease-out;
+  z-index: 1;
+}
+.auth-wrapper .auth-container .auth-card .auth-form .form-group .input-icon {
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%);
+  color: var(--text-secondary);
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+.auth-wrapper .auth-container .auth-card .auth-form .form-group .input-icon.toggle-password {
+  cursor: pointer;
+  pointer-events: auto;
+}
+.auth-wrapper .auth-container .auth-card .auth-form .form-group .input-icon.toggle-password:hover {
+  color: var(--text-primary);
+}
+.auth-wrapper .auth-container .auth-card .auth-form .btn-submit {
+  width: 100%;
+  height: 56px;
+  background-color: #e31e24;
+  color: white;
+  border: none;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 15px;
+}
+.auth-wrapper .auth-container .auth-card .auth-form .btn-submit:hover {
+  filter: brightness(0.9);
+  box-shadow: 0 10px 25px rgba(227, 30, 36, 0.25);
+}
+.auth-wrapper .auth-container .auth-card .auth-form .btn-submit:active {
+  transform: translateY(0);
+}
+.auth-wrapper .auth-container .auth-card .auth-form .auth-footer {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+.auth-wrapper .auth-container .auth-card .auth-form .auth-footer a {
+  color: #e31e24;
+  text-decoration: none;
+  font-weight: 600;
+  margin-left: 5px;
+  transition: color 0.3s ease;
+}
+.auth-wrapper .auth-container .auth-card .auth-form .auth-footer a:hover {
+  text-decoration: underline;
+  filter: brightness(0.8);
+}
+
+@media (max-width: 768px) {
+  .auth-card {
+    padding: 35px 25px;
+  }
+}/*# sourceMappingURL=register.css.map */

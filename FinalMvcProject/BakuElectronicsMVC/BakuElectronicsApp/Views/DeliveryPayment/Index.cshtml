@@ -1,0 +1,163 @@
+﻿@model DeliveryPaymentPageUIVM
+
+<main>
+    <section id="delivery-payment-section">
+        <div class="dp-container">
+
+            <nav class="breadcrumb-nav">
+                <a asp-controller="Home" asp-action="Index">Ana səhifə</a>
+                <span>»</span>
+                <p>@Model.Title</p>
+            </nav>
+
+            <h1 class="page-title">@Model.Title</h1>
+
+            <ul class="nav custom-tabs" id="deliveryPaymentTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="delivery-tab" data-bs-toggle="tab"
+                            data-bs-target="#delivery-pane" type="button" role="tab">
+                        ÇATDIRILMA
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="payment-tab" data-bs-toggle="tab"
+                            data-bs-target="#payment-pane" type="button" role="tab">
+                        ÖDƏNİŞ
+                    </button>
+                </li>
+            </ul>
+
+            <div class="tab-content" id="deliveryPaymentTabsContent">
+
+                <div class="tab-pane fade show active" id="delivery-pane" role="tabpanel">
+                    @foreach (var item in Model.DeliveryItems)
+                    {
+                        <div class="dp-card">
+                            <div class="row g-4 align-items-center">
+                                @if (item.IsImageLeft)
+                                {
+                                    <div class="col-lg-6 order-1">
+                                        <div class="img-side">
+                                            <img src="~/@item.ImagePath" alt="@item.Title">
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 order-2">
+                                        <div class="text-side">
+                                            <h2>@item.Title</h2>
+                                            <div class="@(item.ShowReadMore ? "text-collapse-wrapper" : "")">
+                                                <div class="rich-text-body">
+                                                    @Html.Raw(item.Description.Replace("\n", "<br />"))
+                                                    @if (!string.IsNullOrWhiteSpace(item.LinkText) && !string.IsNullOrWhiteSpace(item.LinkUrl))
+                                                    {
+                                                        <br />
+                                                        <a href="@item.LinkUrl" class="link-underline">@item.LinkText</a>
+                                                    }
+                                                </div>
+                                            </div>
+                                            @if (item.ShowReadMore)
+                                            {
+                                                <button class="read-more-btn">Daha çox oxu</button>
+                                            }
+                                        </div>
+                                    </div>
+                                }
+                                else
+                                {
+                                    <div class="col-lg-6 order-2 order-lg-1">
+                                        <div class="text-side">
+                                            <h2>@item.Title</h2>
+                                            <div class="@(item.ShowReadMore ? "text-collapse-wrapper" : "")">
+                                                <div class="rich-text-body">
+                                                    @Html.Raw(item.Description.Replace("\n", "<br />"))
+                                                    @if (!string.IsNullOrWhiteSpace(item.LinkText) && !string.IsNullOrWhiteSpace(item.LinkUrl))
+                                                    {
+                                                        <br />
+                                                        <a href="@item.LinkUrl" class="link-underline">@item.LinkText</a>
+                                                    }
+                                                </div>
+                                            </div>
+                                            @if (item.ShowReadMore)
+                                            {
+                                                <button class="read-more-btn">Daha çox oxu</button>
+                                            }
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 order-1 order-lg-2">
+                                        <div class="img-side">
+                                            <img src="~/@item.ImagePath" alt="@item.Title">
+                                        </div>
+                                    </div>
+                                }
+                            </div>
+                        </div>
+                    }
+                </div>
+
+                <div class="tab-pane fade" id="payment-pane" role="tabpanel">
+                    @foreach (var item in Model.PaymentItems)
+                    {
+                        <div class="dp-card">
+                            <div class="row g-4 align-items-center">
+                                @if (item.IsImageLeft)
+                                {
+                                    <div class="col-lg-6 order-1">
+                                        <div class="img-side">
+                                            <img src="~/@item.ImagePath" alt="@item.Title">
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 order-2">
+                                        <div class="text-side">
+                                            <h2>@item.Title</h2>
+                                            <div class="@(item.ShowReadMore ? "text-collapse-wrapper" : "")">
+                                                <div class="rich-text-body">
+                                                    @Html.Raw(item.Description.Replace("\n", "<br />"))
+                                                    @if (!string.IsNullOrWhiteSpace(item.LinkText) && !string.IsNullOrWhiteSpace(item.LinkUrl))
+                                                    {
+                                                        <br />
+                                                        <a href="@item.LinkUrl" class="link-underline">@item.LinkText</a>
+                                                    }
+                                                </div>
+                                            </div>
+                                            @if (item.ShowReadMore)
+                                            {
+                                                <button class="read-more-btn">Daha çox oxu</button>
+                                            }
+                                        </div>
+                                    </div>
+                                }
+                                else
+                                {
+                                    <div class="col-lg-6 order-2 order-lg-1">
+                                        <div class="text-side">
+                                            <h2>@item.Title</h2>
+                                            <div class="@(item.ShowReadMore ? "text-collapse-wrapper" : "")">
+                                                <div class="rich-text-body">
+                                                    @Html.Raw(item.Description.Replace("\n", "<br />"))
+                                                    @if (!string.IsNullOrWhiteSpace(item.LinkText) && !string.IsNullOrWhiteSpace(item.LinkUrl))
+                                                    {
+                                                        <br />
+                                                        <a href="@item.LinkUrl" class="link-underline">@item.LinkText</a>
+                                                    }
+                                                </div>
+                                            </div>
+                                            @if (item.ShowReadMore)
+                                            {
+                                                <button class="read-more-btn">Daha çox oxu</button>
+                                            }
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 order-1 order-lg-2">
+                                        <div class="img-side">
+                                            <img src="~/@item.ImagePath" alt="@item.Title">
+                                        </div>
+                                    </div>
+                                }
+                            </div>
+                        </div>
+                    }
+                </div>
+
+            </div>
+        </div>
+    </section>
+</main>

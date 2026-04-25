@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baku Electronics</title>
+    <link rel="icon" href="../common/logo/baku-electronics-logo_QJeQcxF.svg" type="png/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="../common/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <aside class="admin-sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <a href="/" class="sidebar-brand">
+                <i class="fa-solid fa-bolt text-danger me-2"></i> BakuAdmin
+            </a>
+            <button class="btn-close-sidebar d-lg-none" id="closeSidebar">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <ul class="sidebar-nav list-unstyled">
+            <li class="nav-item">
+                <a href="dashboard.html" class="nav-link active">
+                    <i class="fa-solid fa-house"></i> <span>Ana Panel</span>
+                </a>
+            </li>
+
+            <li class="nav-title">E-Ticarət (CRUD)</li>
+            <li class="nav-item">
+                <a href="#" class="nav-link">
+                    <i class="fa-solid fa-box-open"></i> <span>Məhsullar</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="#" class="nav-link">
+                    <i class="fa-solid fa-layer-group"></i> <span>Kateqoriyalar</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="#" class="nav-link">
+                    <i class="fa-solid fa-tags"></i> <span>Brendlər</span>
+                </a>
+            </li>
+
+            <li class="nav-title">Sistem</li>
+            <li class="nav-item">
+                <a href="#" class="nav-link">
+                    <i class="fa-solid fa-images"></i> <span>Slayderlər (Home)</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="#" class="nav-link">
+                    <i class="fa-solid fa-users"></i> <span>İstifadəçilər</span>
+                </a>
+            </li>
+        </ul>
+    </aside>
+
+    <main class="admin-main" id="mainContent">
+
+        <header class="admin-navbar">
+            <div class="d-flex align-items-center">
+                <button class="btn-toggle-sidebar" id="sidebarToggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+
+            <div class="navbar-user dropdown">
+                <div class="user-info dropdown-toggle" id="userDropdown" data-bs-toggle="dropdown" aria-expanded="false"
+                    role="button">
+                    <div class="text-end d-none d-sm-block me-2">
+                        <span class="user-name d-block">Admin İstifadeci</span>
+                        <span class="user-role text-muted">Super Admin</span>
+                    </div>
+                    <i class="fa-solid fa-circle-user user-icon"></i>
+                </div>
+
+                <ul class="dropdown-menu dropdown-menu-end shadow border-0 mt-2" aria-labelledby="userDropdown">
+                    <li><a class="dropdown-item" href="#"><i class="fa-solid fa-gear me-2"></i>Tənzimləmələr</a></li>
+                    <li>
+                        <hr class="dropdown-divider">
+                    </li>
+                    <li><a class="dropdown-item text-danger fw-bold" href="/Account/Logout"><i
+                                class="fa-solid fa-right-from-bracket me-2"></i>Çıxış et</a></li>
+                </ul>
+            </div>
+        </header>
+
+        <div class="container-fluid p-4">
+
+            <div class="welcome-banner mb-4">
+                <div class="row align-items-center">
+                    <div class="col-md-8">
+                        <h2 class="fw-bold mb-2">Xoş gəldiniz, Admin! 👋</h2>
+                        <p class="text-secondary mb-0">Baku Electronics idarəetmə panelinə daxil oldunuz. Aşağıdakı
+                            sürətli keçidlərdən istifadə edərək saytınızı idarə edə bilərsiniz.</p>
+                    </div>
+                    <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                        <a href="/" target="_blank" class="btn btn-dark px-4 py-2" style="border-radius: 10px;">
+                            <i class="fa-solid fa-globe me-2"></i> Sayta Keç
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <h5 class="fw-bold mb-3">Sürətli Əməliyyatlar</h5>
+            <div class="row g-4 mb-4">
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="quick-card p-4">
+                        <div class="icon-box bg-danger text-white mb-3">
+                            <i class="fa-solid fa-plus"></i>
+                        </div>
+                        <h6 class="fw-bold">Yeni Məhsul</h6>
+                        <p class="text-secondary small mb-3">Kataloqa yeni məhsul əlavə et</p>
+                        <a href="#" class="text-danger text-decoration-none fw-bold small">Əlavə et <i
+                                class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="quick-card p-4">
+                        <div class="icon-box bg-dark text-white mb-3">
+                            <i class="fa-solid fa-list"></i>
+                        </div>
+                        <h6 class="fw-bold">Kateqoriyalar</h6>
+                        <p class="text-secondary small mb-3">Mövcud kateqoriyaları tənzimlə</p>
+                        <a href="#" class="text-dark text-decoration-none fw-bold small">İdarə et <i
+                                class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="quick-card p-4">
+                        <div class="icon-box bg-success text-white mb-3">
+                            <i class="fa-solid fa-image"></i>
+                        </div>
+                        <h6 class="fw-bold">Ana Səhifə (Slider)</h6>
+                        <p class="text-secondary small mb-3">Ana səhifədəki bannerləri dəyiş</p>
+                        <a href="#" class="text-success text-decoration-none fw-bold small">Dəyişdir <i
+                                class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="quick-card p-4">
+                        <div class="icon-box bg-primary text-white mb-3">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+                        <h6 class="fw-bold">İstifadəçilər</h6>
+                        <p class="text-secondary small mb-3">Müştəri və Admin bazası</p>
+                        <a href="#" class="text-primary text-decoration-none fw-bold small">Siyahıya bax <i
+                                class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="../common/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>

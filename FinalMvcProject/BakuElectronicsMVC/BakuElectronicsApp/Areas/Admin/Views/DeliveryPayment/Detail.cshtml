@@ -1,0 +1,24 @@
+﻿@model DeliveryPaymentItemDetailVM
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h4 class="fw-bold mb-0">Delivery & Payment Item Detail</h4>
+    <a asp-area="Admin" asp-controller="DeliveryPayment" asp-action="Index" class="btn btn-outline-secondary">Back</a>
+</div>
+
+<div class="card shadow-sm border-0" style="border-radius:14px;">
+    <div class="card-body">
+        <div class="mb-3">
+            <img src="~/@Model.ImagePath" style="width:240px;height:150px;object-fit:cover;border-radius:12px;" />
+        </div>
+
+        <div class="mb-3"><strong>Title:</strong> @Model.Title</div>
+        <div class="mb-3"><strong>Tab:</strong> @Model.TabName</div>
+        <div class="mb-3"><strong>Image Side:</strong> @(Model.IsImageLeft ? "Left" : "Right")</div>
+        <div class="mb-3"><strong>Read More:</strong> @(Model.ShowReadMore ? "Yes" : "No")</div>
+        <div class="mb-3"><strong>Link Text:</strong> @Model.LinkText</div>
+        <div class="mb-3"><strong>Link Url:</strong> @Model.LinkUrl</div>
+        <div class="mb-3"><strong>Description:</strong></div>
+        <div class="mb-3">@Html.Raw(Model.Description.Replace("\n", "<br />"))</div>
+        <div><strong>Create Date:</strong> @Model.CreateDate.ToString("dd.MM.yyyy HH:mm")</div>
+    </div>
+</div>

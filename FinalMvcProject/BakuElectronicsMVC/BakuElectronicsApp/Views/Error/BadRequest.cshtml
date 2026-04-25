@@ -1,0 +1,18 @@
+﻿@{
+    ViewData["Title"] = "Yanlış Sorğu";
+}
+
+<div class="container text-center py-5" style="margin-top: 100px;">
+    <h1 class="display-1 fw-bold text-warning">400</h1>
+    <h2 class="mb-4">Yanlış və ya zədələnmiş sorğu!</h2>
+    <p class="text-secondary mb-4">
+        @ViewBag.ErrorMessage <br />
+        Server göndərdiyiniz məlumatı emal edə bilmədi. Zəhmət olmasa əməliyyatı yenidən sınayın.
+    </p>
+    <button onclick="history.back()" class="btn btn-warning px-4 py-2 me-2" style="border-radius: 12px; font-weight:600;">
+        <i class="fa-solid fa-arrow-left me-2"></i> Geri qayıt
+    </button>
+    <a asp-controller="Home" asp-action="Index" class="btn btn-outline-dark px-4 py-2" style="border-radius: 12px; font-weight:600;">
+        Ana Səhifə
+    </a>
+</div>

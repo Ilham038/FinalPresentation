@@ -1,0 +1,70 @@
+﻿@model CampaignEditVM
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h4 class="fw-bold mb-0">Edit Campaign</h4>
+    <a asp-area="Admin" asp-controller="Campaign" asp-action="Index" class="btn btn-secondary">Back</a>
+</div>
+
+<div class="card shadow-sm border-0" style="border-radius:14px;">
+    <div class="card-body">
+        <form method="post" enctype="multipart/form-data">
+            @Html.AntiForgeryToken()
+
+            <input type="hidden" asp-for="Id" />
+            <input type="hidden" asp-for="ExistingImage" />
+
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <div class="mb-3">
+                <label asp-for="Title" class="form-label fw-semibold">Title</label>
+                <input asp-for="Title" class="form-control" placeholder="Enter campaign title" />
+                <span asp-validation-for="Title" class="text-danger"></span>
+            </div>
+
+            @* <div class="mb-3">
+                <label asp-for="RedirectUrl" class="form-label fw-semibold">Redirect Url</label>
+                <input asp-for="RedirectUrl" class="form-control" placeholder="https://..." />
+                <span asp-validation-for="RedirectUrl" class="text-danger"></span>
+            </div> *@
+
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label asp-for="StartDate" class="form-label fw-semibold">Start Date</label>
+                    <input asp-for="StartDate"
+                           type="datetime-local"
+                           value="@Model.StartDate.ToString("yyyy-MM-ddTHH:mm")"
+                           class="form-control" />
+                    <span asp-validation-for="StartDate" class="text-danger"></span>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label asp-for="EndDate" class="form-label fw-semibold">End Date</label>
+                    <input asp-for="EndDate"
+                           type="datetime-local"
+                           value="@Model.EndDate.ToString("yyyy-MM-ddTHH:mm")"
+                           class="form-control" />
+                    <span asp-validation-for="EndDate" class="text-danger"></span>
+                </div>
+            </div>
+
+            <div class="mb-3 form-check">
+                <input asp-for="ShowInSlider" class="form-check-input" />
+                <label asp-for="ShowInSlider" class="form-check-label">Show in slider</label>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Current Image</label><br />
+                <img src="~/@Model.ExistingImage"
+                     style="width:260px;height:140px;object-fit:cover;border-radius:12px;" />
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Photo" class="form-label fw-semibold">New Image</label>
+                <input asp-for="Photo" type="file" class="form-control" accept="image/*" />
+                <span asp-validation-for="Photo" class="text-danger"></span>
+            </div>
+
+            <button class="btn btn-warning" type="submit">Update</button>
+        </form>
+    </div>
+</div>

@@ -1,0 +1,213 @@
+:root {
+  --bg-body: #FFFFFF;
+  --bg-surface: #FFFFFF;
+  --bg-surface-glass: rgba(255, 255, 255, 0.75);
+  --card-border-glass: rgba(255, 255, 255, 0.5);
+  --bg-secondary: #F5F5F5;
+  --border-color: #EEEEEE;
+  --shadow-color: rgba(0, 0, 0, 0.08);
+  --input-focus-shadow: rgba(227, 30, 36, 0.15);
+  --overlay-color: rgba(255, 255, 255, 0.1);
+  --text-primary: #222222;
+  --text-secondary: #888888;
+  --toggle-bg: #222222;
+  --toggle-circle: #FFFFFF;
+  --toggle-icon: #222222;
+  --shadow-color: rgba(0, 0, 0, 0.05);
+  --icon-bg: #EBEBEB;
+  --icon-filter: none;
+  --overlay-color: rgba(255, 255, 255, 0.1);
+  --input-focus-shadow: rgba(227, 30, 36, 0.15);
+}
+
+[data-theme=dark] {
+  --bg-body: #121212;
+  --bg-surface: #1A1A1A;
+  --bg-secondary: #2C2C2C;
+  --border-color: #333333;
+  --text-primary: #E0E0E0;
+  --text-secondary: #A0A0A0;
+  --toggle-bg: black;
+  --toggle-circle: #FFFFFF;
+  --toggle-icon: #000000;
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --icon-bg: #333333;
+  --icon-filter: brightness(0) invert(1);
+  --overlay-color: rgba(0, 0, 0, 0.7);
+  --input-focus-shadow: rgba(227, 30, 36, 0.25);
+  --bg-surface-glass: rgba(26, 26, 26, 0.70);
+  --card-border-glass: rgba(255, 255, 255, 0.08);
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --input-focus-shadow: rgba(227, 30, 36, 0.25);
+  --overlay-color: rgba(0, 0, 0, 0.75);
+}
+
+body {
+  background-color: var(--bg-body);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#guarantee-section {
+  padding-bottom: 80px;
+}
+#guarantee-section .g-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 100px;
+}
+@media (max-width: 1200px) {
+  #guarantee-section .g-container {
+    padding: 0 40px;
+  }
+}
+@media (max-width: 768px) {
+  #guarantee-section .g-container {
+    padding: 0 20px;
+  }
+}
+#guarantee-section .g-container .breadcrumb-nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  padding: 25px 0;
+  color: var(--text-secondary);
+}
+#guarantee-section .g-container .breadcrumb-nav a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+#guarantee-section .g-container .breadcrumb-nav a:hover {
+  color: var(--text-primary);
+}
+#guarantee-section .g-container .breadcrumb-nav p {
+  color: var(--text-primary);
+  margin: 0;
+}
+#guarantee-section .g-container .page-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: var(--text-primary);
+}
+#guarantee-section .g-container .custom-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+#guarantee-section .g-container .custom-accordion .accordion-item {
+  background-color: var(--bg-secondary);
+  border: none;
+  border-radius: 16px !important;
+  overflow: hidden;
+}
+#guarantee-section .g-container .custom-accordion .accordion-item .accordion-header {
+  margin: 0;
+}
+#guarantee-section .g-container .custom-accordion .accordion-item .accordion-header .accordion-button {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  padding: 24px 30px;
+  font-size: 18px;
+  font-weight: 700;
+  box-shadow: none;
+  border: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 16px;
+}
+#guarantee-section .g-container .custom-accordion .accordion-item .accordion-header .accordion-button::after {
+  display: none;
+}
+#guarantee-section .g-container .custom-accordion .accordion-item .accordion-header .accordion-button .icon-wrap {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+#guarantee-section .g-container .custom-accordion .accordion-item .accordion-header .accordion-button .icon-wrap::before {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 2px;
+  background-color: var(--text-primary);
+  border-radius: 2px;
+}
+#guarantee-section .g-container .custom-accordion .accordion-item .accordion-header .accordion-button .icon-wrap::after {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 12px;
+  background-color: var(--text-primary);
+  border-radius: 2px;
+  transition: transform 0.3s ease;
+}
+#guarantee-section .g-container .custom-accordion .accordion-item .accordion-header .accordion-button:not(.collapsed) {
+  background-color: var(--bg-secondary);
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+#guarantee-section .g-container .custom-accordion .accordion-item .accordion-header .accordion-button:not(.collapsed) .icon-wrap::after {
+  transform: rotate(90deg);
+  background-color: transparent;
+}
+#guarantee-section .g-container .custom-accordion .accordion-item .accordion-body {
+  padding: 0 30px 30px 30px;
+  background-color: var(--bg-secondary);
+}
+#guarantee-section .g-container .rich-text-body {
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.8;
+}
+#guarantee-section .g-container .rich-text-body p {
+  margin-bottom: 15px;
+}
+#guarantee-section .g-container .rich-text-body strong,
+#guarantee-section .g-container .rich-text-body b {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+#guarantee-section .g-container .rich-text-body ul,
+#guarantee-section .g-container .rich-text-body ol {
+  margin-bottom: 20px;
+  padding-left: 20px;
+}
+#guarantee-section .g-container .rich-text-body ul li,
+#guarantee-section .g-container .rich-text-body ol li {
+  margin-bottom: 8px;
+}
+#guarantee-section .g-container .rich-text-body img {
+  max-width: 100% !important;
+  height: auto !important;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+#guarantee-section .g-container .rich-text-body .custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  background-color: rgba(255, 255, 255, 0.02);
+  border-radius: 8px;
+  overflow: hidden;
+}
+#guarantee-section .g-container .rich-text-body .custom-table th,
+#guarantee-section .g-container .rich-text-body .custom-table td {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 12px 16px;
+  text-align: left;
+  color: var(--text-secondary);
+}
+#guarantee-section .g-container .rich-text-body .custom-table th {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: var(--text-primary);
+  font-weight: 600;
+}/*# sourceMappingURL=guarantee.css.map */

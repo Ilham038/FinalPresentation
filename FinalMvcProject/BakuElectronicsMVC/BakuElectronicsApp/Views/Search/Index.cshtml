@@ -1,0 +1,522 @@
+﻿@model IReadOnlyList<ProductCardVM>
+
+@{
+    var searchText = ViewBag.SearchText as string;
+}
+
+@Html.AntiForgeryToken()
+
+<section id="catalog-page" class="py-5">
+    <div class="catalog-container">
+        <nav class="breadcrumb-nav mb-5">
+            <a asp-controller="Home" asp-action="Index">Ana səhifə</a>
+            <span>»</span>
+            <span class="active-page">Axtarış</span>
+        </nav>
+
+        <div class="catalog-header mb-5">
+            <div class="header-left">
+                <h1 class="page-title">Axtarış nəticələri</h1>
+                <span class="product-count text-secondary">
+                    @(Model?.Count ?? 0) məhsul
+                    @if (!string.IsNullOrWhiteSpace(searchText))
+                    {
+                        <span> - "@searchText"</span>
+                    }
+                </span>
+            </div>
+        </div>
+
+        <div class="catalog-products-grid mb-5">
+            @if (Model is not null && Model.Any())
+            {
+                foreach (var item in Model)
+                {
+                    <div class="item-card">
+                        <div class="card-media">
+                            @if (item.DiscountAmount > 0)
+                            {
+                                <div class="discount-label">- @item.DiscountAmount.ToString("0.##") ₼</div>
+                            }
+
+                            <a asp-controller="ProductDetail" asp-action="Index" asp-route-slug="@item.Slug" class="image-link">
+                                <img src="~/@item.MainImage" alt="@item.Name" draggable="false">
+                            </a>
+                        </div>
+
+                        <div class="card-info">
+                            <div class="rating-row">
+                                <span class="star-rating"><i class="fa-solid fa-star"></i> @item.Rating</span>
+                                <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> @item.ReviewCount rəy</span>
+                            </div>
+
+                            <a asp-controller="ProductDetail" asp-action="Index" asp-route-slug="@item.Slug" class="product-title">
+                                @item.Name
+                            </a>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="price-container">
+                                <div class="cash-price">
+                                    @if (item.OldPrice.HasValue)
+                                    {
+                                        <span class="old-price">@item.OldPrice.Value.ToString("0.##") ₼</span>
+                                    }
+                                    <span class="new-price">@item.Price.ToString("0.##") ₼</span>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                @if (item.StockQuantity > 0)
+                                {
+                                    <button class="add-to-cart-btn js-add-basket" data-product-id="@item.Id">
+                                        <i class="fa-solid fa-cart-shopping"></i>
+                                        <span>Səbətə əlavə et</span>
+                                    </button>
+                                }
+                                else
+                                {
+                                    <button class="add-to-cart-btn out-of-stock-btn" type="button" disabled>
+                                        <i class="fa-solid fa-ban"></i>
+                                        <span>Stokda məhsul yoxdur</span>
+                                    </button>
+                                }
+
+                                <button class="add-to-fav-btn js-toggle-wishlist @(item.IsInWishlist ? "active" : "")" data-product-id="@item.Id">
+                                    <i class="fa-@(item.IsInWishlist ? "solid" : "regular") fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                }
+            }
+
+            else
+            {
+                <div class="catalog-empty-state">
+                    <div class="empty-content">
+                        <div class="empty-icon-wrap">
+                            <div class="empty-icon">
+                                <i class="fa-solid fa-exclamation"></i>
+                            </div>
+                        </div>
+
+                        <h2 class="empty-title">Nəticə tapılmadı</h2>
+
+                        <p class="empty-text">
+                            Məhsullara baxmaq üçün ana səhifəyə keçid edə bilərsiniz.
+                        </p>
+
+                        <div class="empty-actions">
+                            <a asp-controller="Home" asp-action="Index" class="empty-home-btn">
+                                Ana səhifəyə
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            }
+            
+        </div>
+    </div>
+</section>
+
+<style>
+    #catalog-page {
+        min-height: calc(100vh - 140px);
+        padding-top: 20px;
+        padding-bottom: 40px;
+    }
+
+        #catalog-page .catalog-container {
+            width: 100%;
+            max-width: 1440px;
+            margin: 0 auto;
+            padding: 0 100px;
+        }
+
+    @@media (max-width: 1200px) {
+        #catalog-page .catalog-container
+
+    {
+            padding: 0 40px !important;
+    }
+
+    }
+
+    @@media (max-width: 768px) {
+        #catalog-page .catalog-container
+
+    {
+            padding: 0 20px !important;
+    }
+
+    }
+
+    #catalog-page .catalog-header {
+        margin-bottom: 32px !important;
+    }
+
+    #catalog-page .page-title {
+        color: var(--text-primary);
+        font-size: 32px;
+        font-weight: 700;
+        margin-bottom: 8px;
+    }
+
+    #catalog-page .product-count {
+        color: var(--text-secondary) !important;
+        font-size: 15px;
+    }
+
+    /* PRODUCT GRID */
+    #catalog-page .catalog-products-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+        gap: 24px;
+        align-items: stretch;
+    }
+
+    /* EMPTY STATE OLANDA GRID FULL WIDTH ALSIN */
+    #catalog-page .catalog-empty-state {
+        grid-column: 1 / -1;
+        min-height: calc(100vh - 320px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    #catalog-page .empty-content {
+        max-width: 500px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    #catalog-page .empty-icon-wrap {
+        width: 110px;
+        height: 110px;
+        margin: 0 auto 26px;
+        border-radius: 50%;
+        background: rgba(255, 43, 43, 0.10);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #catalog-page .empty-icon {
+        width: 82px;
+        height: 82px;
+        border-radius: 50%;
+        border: 4px solid #ff2b2b;
+        background: var(--bg-surface);
+        color: #ff2b2b;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 34px;
+        box-shadow: 0 0 0 7px rgba(255, 43, 43, 0.10);
+    }
+
+    #catalog-page .empty-title {
+        margin: 0 0 14px;
+        font-size: 38px;
+        font-weight: 700;
+        line-height: 1.2;
+        color: var(--text-primary);
+    }
+
+    #catalog-page .empty-text {
+        margin: 0 0 28px;
+        font-size: 17px;
+        line-height: 1.7;
+        color: var(--text-secondary);
+    }
+
+    #catalog-page .empty-actions {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+    }
+
+    #catalog-page .empty-home-btn {
+        min-width: 170px;
+        height: 56px;
+        padding: 0 28px;
+        border-radius: 18px;
+        background: #ff2b2b;
+        color: #ffffff;
+        text-decoration: none;
+        font-size: 18px;
+        font-weight: 600;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        transition: 0.3s ease;
+        box-shadow: 0 10px 25px rgba(255, 43, 43, 0.22);
+    }
+
+        #catalog-page .empty-home-btn:hover {
+            background: #e61f1f;
+            color: #ffffff;
+        }
+
+    /* PRODUCT CARD */
+    #catalog-page .item-card {
+        background-color: var(--bg-secondary);
+        border-radius: 24px;
+        padding: 160px 18px 18px;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        min-width: 0;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        cursor: pointer;
+    }
+
+        #catalog-page .item-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 24px var(--shadow-color);
+        }
+
+    #catalog-page .card-media {
+        position: absolute;
+        top: -40px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: calc(100% - 40px);
+        height: 185px;
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-color);
+        border-radius: 22px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 15px;
+        z-index: 2;
+    }
+
+        #catalog-page .card-media .image-link {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        #catalog-page .card-media img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+    #catalog-page .discount-label {
+        position: absolute;
+        top: 12px;
+        left: 12px;
+        background-color: #e31e24;
+        color: #fff;
+        padding: 4px 10px;
+        border-radius: 10px;
+        font-size: 11px;
+        font-weight: 700;
+    }
+
+    #catalog-page .card-info {
+        flex-grow: 1;
+        margin-bottom: 15px;
+    }
+
+    #catalog-page .rating-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        font-size: 12px;
+        margin-bottom: 8px;
+    }
+
+    #catalog-page .star-rating {
+        color: #e31e24;
+        font-weight: 700;
+    }
+
+    #catalog-page .comment-count {
+        color: var(--text-secondary);
+        opacity: 0.7;
+    }
+
+    #catalog-page .product-title {
+        text-decoration: none;
+        color: var(--text-primary);
+        font-size: 14px;
+        font-weight: 600;
+        line-height: 1.45;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        min-height: 41px;
+    }
+
+    #catalog-page .card-footer {
+        border-top: 1px solid var(--border-color);
+        padding-top: 15px;
+    }
+
+    #catalog-page .price-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        margin-bottom: 18px;
+        gap: 12px;
+    }
+
+    #catalog-page .cash-price {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #catalog-page .old-price {
+        font-size: 12px;
+        color: var(--text-secondary);
+        text-decoration: line-through;
+    }
+
+    #catalog-page .new-price {
+        font-size: 19px;
+        font-weight: 800;
+        color: var(--text-primary);
+    }
+
+    #catalog-page .button-group {
+        display: flex;
+        gap: 8px;
+    }
+
+    #catalog-page .add-to-cart-btn {
+        flex: 1;
+        min-width: 0;
+        background-color: var(--icon-bg);
+        border: none;
+        height: 44px;
+        border-radius: 12px;
+        color: var(--text-primary);
+        font-weight: 700;
+        font-size: 13px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        transition: 0.3s;
+    }
+
+        #catalog-page .add-to-cart-btn:hover {
+            color: #fff;
+            background-color: #e31e24;
+        }
+
+    #catalog-page .add-to-fav-btn {
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+        border: none;
+        background-color: var(--icon-bg);
+        color: var(--text-primary);
+        font-size: 18px;
+        transition: 0.3s;
+        flex-shrink: 0;
+    }
+
+        #catalog-page .add-to-fav-btn:hover,
+        #catalog-page .add-to-fav-btn.active {
+            color: #fff;
+            background-color: #e31e24;
+        }
+
+    /* THEME */
+    [data-theme="dark"] #catalog-page .empty-icon-wrap {
+        background: rgba(255, 43, 43, 0.12);
+    }
+
+    [data-theme="dark"] #catalog-page .empty-icon {
+        background: var(--bg-surface);
+    }
+
+    /* RESPONSIVE */
+    @@media (max-width: 1199px) {
+        #catalog-page .catalog-products-grid
+
+    {
+            grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    }
+
+    }
+
+    @@media (max-width: 991px) {
+        #catalog-page .catalog-products-grid
+
+    {
+            grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+            gap: 20px;
+    }
+
+    #catalog-page .catalog-empty-state {
+        min-height: 420px;
+    }
+
+    }
+
+    @@media (max-width: 575px) {
+        #catalog-page .catalog-products-grid
+
+    {
+            grid-template-columns: 1fr !important;
+            gap: 18px;
+    }
+
+    #catalog-page .catalog-empty-state {
+        min-height: 360px;
+        padding: 24px 16px;
+    }
+
+    #catalog-page .empty-icon-wrap {
+        width: 92px;
+        height: 92px;
+        margin-bottom: 20px;
+    }
+
+    #catalog-page .empty-icon {
+        width: 68px;
+        height: 68px;
+        font-size: 28px;
+    }
+
+    #catalog-page .empty-title {
+        font-size: 28px;
+    }
+
+    #catalog-page .empty-text {
+        font-size: 15px;
+        margin-bottom: 22px;
+    }
+
+    #catalog-page .empty-home-btn {
+        min-width: 150px;
+        height: 50px;
+        font-size: 16px;
+        border-radius: 14px;
+    }
+
+    #catalog-page .item-card {
+        padding: 150px 14px 14px;
+    }
+
+    #catalog-page .card-media {
+        width: calc(100% - 28px);
+        height: 170px;
+    }
+
+    }
+</style>

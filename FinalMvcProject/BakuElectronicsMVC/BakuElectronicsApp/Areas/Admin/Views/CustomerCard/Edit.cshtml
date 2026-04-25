@@ -1,0 +1,83 @@
+﻿@model CustomerCardEditVM
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h4 class="fw-bold mb-0">Edit Customer Card</h4>
+    <a asp-area="Admin" asp-controller="CustomerCard" asp-action="Index" class="btn btn-secondary">Back</a>
+</div>
+
+<div class="card shadow-sm border-0" style="border-radius:14px;">
+    <div class="card-body">
+        <form method="post" enctype="multipart/form-data">
+            @Html.AntiForgeryToken()
+
+            <input type="hidden" asp-for="Id" />
+            <input type="hidden" asp-for="ExistingIcon" />
+
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Current Icon</label><br />
+                <img src="~/@Model.ExistingIcon"
+                     style="width:80px;height:80px;object-fit:contain;border-radius:10px;" />
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Photo" class="form-label fw-semibold">New Feature Icon</label>
+                <input asp-for="Photo" type="file" class="form-control" accept="image/*" />
+                <span asp-validation-for="Photo" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Title" class="form-label fw-semibold">Page Title</label>
+                <input asp-for="Title" class="form-control" />
+                <span asp-validation-for="Title" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="TermsTabTitle" class="form-label fw-semibold">Terms Tab Title</label>
+                <input asp-for="TermsTabTitle" class="form-control" />
+                <span asp-validation-for="TermsTabTitle" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="GeneralTabTitle" class="form-label fw-semibold">General Tab Title</label>
+                <input asp-for="GeneralTabTitle" class="form-control" />
+                <span asp-validation-for="GeneralTabTitle" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="FeatureText" class="form-label fw-semibold">Feature Text</label>
+                <input asp-for="FeatureText" class="form-control" />
+                <span asp-validation-for="FeatureText" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="TermsContentTitle" class="form-label fw-semibold">Terms Content Title</label>
+                <input asp-for="TermsContentTitle" class="form-control" />
+                <span asp-validation-for="TermsContentTitle" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="TermsItems" class="form-label fw-semibold">Terms Items</label>
+                <textarea asp-for="TermsItems" class="form-control" rows="8"></textarea>
+                <span asp-validation-for="TermsItems" class="text-danger"></span>
+                <small class="text-muted">Write each item on a new line.</small>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="GeneralContentTitle" class="form-label fw-semibold">General Content Title</label>
+                <input asp-for="GeneralContentTitle" class="form-control" />
+                <span asp-validation-for="GeneralContentTitle" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="GeneralItems" class="form-label fw-semibold">General Items</label>
+                <textarea asp-for="GeneralItems" class="form-control" rows="10"></textarea>
+                <span asp-validation-for="GeneralItems" class="text-danger"></span>
+                <small class="text-muted">Write each item on a new line.</small>
+            </div>
+
+            <button class="btn btn-warning" type="submit">Update</button>
+        </form>
+    </div>
+</div>

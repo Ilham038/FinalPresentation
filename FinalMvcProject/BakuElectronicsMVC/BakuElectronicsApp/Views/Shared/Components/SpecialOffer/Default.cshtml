@@ -1,0 +1,43 @@
+﻿@model IReadOnlyList<ProductCardVM>
+@{
+    // Yalnız Model-də məhsulu olan kateqoriyaları seçirik
+    var categories = (ViewBag.SpecialOfferCategories as IReadOnlyList<CategoryUIVM>)?
+                     .Where(c => Model.Any(p => p.CategoryId == c.Id))
+                     .ToList();
+}
+
+@if (Model is not null && Model.Any())
+{
+    <section id="special-offers">
+        <div class="so-container">
+            <div class="offers-header d-flex justify-content-between align-items-end flex-wrap mb-5">
+                <div class="header-text">
+                    <p class="subtitle text-secondary mb-1">Özəl təkliflər</p>
+                    <h4 class="title fw-bold">Şərtlər indi daha da sadələşdi!</h4>
+                </div>
+
+                @if (categories is not null && categories.Any())
+                {
+                    <div class="filter-navigation">
+                        <ul class="nav nav-underline offer-tabs">
+                            <li class="nav-item filter-item active" data-category-id="">
+                                <button type="button" class="nav-link active">Hamısı</button>
+                            </li>
+
+                            @foreach (var category in categories.Take(5))
+                            {
+                                <li class="nav-item filter-item" data-category-id="@category.Id">
+                                    <button type="button" class="nav-link">@category.Name</button>
+                                </li>
+                            }
+                        </ul>
+                    </div>
+                }
+            </div>
+            @* Məhsul siyahısı *@
+            <div class="products-grid" id="specialOfferProductsContainer">
+                <partial name="~/Views/SpecialOffer/_SpecialOfferProductsPartial.cshtml" model="Model" />
+            </div>
+        </div>
+    </section>
+}

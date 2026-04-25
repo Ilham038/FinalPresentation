@@ -1,0 +1,13 @@
+$primary-color: #EA2427;
+$sidebar-bg: #111827;
+$sidebar-hover: rgba(255, 255, 255, 0.08);
+$bg-light: #F3F4F6;
+$text-dark: #1F2937;
+$text-gray: #6B7280;
+$sidebar-width: 260px;
+
+body {
+    background-color: $bg-light;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}

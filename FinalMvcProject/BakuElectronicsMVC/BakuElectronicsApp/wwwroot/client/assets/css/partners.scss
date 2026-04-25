@@ -1,0 +1,213 @@
+@use "./partials/variables" as *;
+@use "./partials/theme" as *;
+
+main {
+    #partner-section {
+        padding-bottom: 80px;
+
+        .p-container {
+            max-width: 1440px;
+            margin: 0 auto;
+            padding: 0 100px;
+
+            @media (max-width: 1200px) {
+                padding: 0 40px;
+            }
+
+            @media (max-width: 768px) {
+                padding: 0 20px;
+            }
+
+            .breadcrumb-nav {
+                display: flex;
+                gap: 10px;
+                font-size: 13px;
+                padding: 25px 0;
+                color: var(--text-secondary);
+
+                a {
+                    color: var(--text-secondary);
+                    text-decoration: none;
+                    transition: color 0.2s ease;
+
+                    &:hover {
+                        color: var(--text-primary);
+                    }
+                }
+
+                p {
+                    color: var(--text-primary);
+                    margin: 0;
+                }
+            }
+
+            .page-title {
+                font-size: 28px;
+                font-weight: 700;
+                color: var(--text-primary);
+            }
+
+            .partners-grid {
+                row-gap: 40px !important;
+
+                .partner-card {
+                    display: flex;
+                    flex-direction: column;
+                    background-color: var(--bg-secondary);
+                    border-radius: 24px;
+                    padding: 0 24px 24px 24px;
+                    height: 100%;
+                    position: relative;
+                    margin-top: 20px;
+
+                    .partner-img-wrapper {
+                        display: block;
+                        width: 100%;
+                        height: 200px;
+                        background-color: #FFFFFF;
+                        border-radius: 20px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        padding: 24px;
+                        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+                        transform: translateY(-40px);
+                        margin-bottom: -20px;
+
+                        img {
+                            max-width: 100%;
+                            max-height: 100%;
+                            object-fit: contain;
+                        }
+                    }
+
+                    .card-body {
+                        padding: 0;
+                        display: flex;
+                        flex-direction: column;
+                        flex-grow: 1;
+
+                        .partner-info {
+                            .partner-title {
+                                font-size: 20px;
+                                font-weight: 700;
+                                color: var(--text-primary);
+                                margin-bottom: 8px;
+                            }
+
+                            .partner-desc {
+                                font-size: 14px;
+                                color: var(--text-secondary);
+                                margin: 0;
+                            }
+                        }
+
+                        .partner-action {
+                            .btn-details {
+                                width: 100%;
+                                background-color: var(--border-color);
+                                color: var(--text-primary);
+                                border: none;
+                                border-radius: 12px;
+                                padding: 12px 0;
+                                font-size: 14px;
+                                font-weight: 600;
+                                transition: background-color 0.3s ease, color 0.3s ease;
+
+                                &:hover {
+                                    color: $white-color;
+                                    background-color: $red-color;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .custom-partner-modal {
+        .modal-dialog {
+            max-width: 500px;
+        }
+
+        .modal-content {
+            background-color: var(--bg-secondary);
+            border: none;
+            border-radius: 24px;
+            padding: 30px;
+            position: relative;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+
+            .btn-close-custom {
+                position: absolute;
+                top: 20px;
+                right: 20px;
+                background: none;
+                border: none;
+                color: var(--text-secondary);
+                font-size: 20px;
+                transition: color 0.2s;
+                cursor: pointer;
+                z-index: 10;
+
+                &:hover {
+                    color: var(--text-primary);
+                }
+            }
+
+            .modal-body {
+                padding: 0;
+
+                .modal-logo-wrapper {
+                    width: 200px;
+                    aspect-ratio: 4 / 3;
+                    background-color: #FFFFFF;
+                    border-radius: 16px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    padding: 20px;
+                    margin-bottom: 20px;
+
+                    img {
+                        max-width: 100%;
+                        max-height: 100%;
+                        object-fit: contain;
+                    }
+                }
+
+                .modal-text-content {
+                    text-align: left;
+
+                    .modal-partner-title {
+                        font-size: 24px;
+                        font-weight: 700;
+                        color: var(--text-primary);
+                        margin-bottom: 8px;
+                    }
+
+                    .modal-partner-desc {
+                        font-size: 15px;
+                        color: var(--text-secondary);
+                        margin-bottom: 16px;
+                    }
+
+                    .modal-partner-details {
+                        font-size: 14px;
+                        color: var(--text-primary);
+                        line-height: 1.6;
+                        white-space: pre-line;
+
+                        p{
+                            margin-bottom: 6px;
+                        }
+                        span {
+                            margin-bottom: 6px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

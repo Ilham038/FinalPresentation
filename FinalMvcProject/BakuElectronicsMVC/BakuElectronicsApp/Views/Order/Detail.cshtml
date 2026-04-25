@@ -1,0 +1,441 @@
+﻿@model OrderHistoryDetailVM
+
+<main class="order-detail-page py-5">
+    <div class="order-container">
+
+        <nav class="breadcrumb-nav mb-4">
+            <a asp-controller="Home" asp-action="Index">Ana səhifə</a>
+            <span>»</span>
+            <a asp-controller="Order" asp-action="Index">Sifarişlərim</a>
+            <span>»</span>
+            <span class="active-page">#@Model.Id</span>
+        </nav>
+
+        <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-3">
+            <h2 class="page-title mb-0">Sifariş detalı - #@Model.Id</h2>
+
+            <a asp-controller="Order" asp-action="Index" class="back-btn">
+                Geri qayıt
+            </a>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-5">
+                <div class="order-info-card h-100">
+                    <h5 class="card-title">Sifariş məlumatları</h5>
+
+                    <div class="info-item">
+                        <span>Tarix</span>
+                        <strong>@Model.CreateDate.ToString("dd.MM.yyyy HH:mm")</strong>
+                    </div>
+
+                    <div class="info-item">
+                        <span>Ad soyad</span>
+                        <strong>@Model.FullName</strong>
+                    </div>
+
+                    <div class="info-item">
+                        <span>Email</span>
+                        <strong>@Model.Email</strong>
+                    </div>
+
+                    <div class="info-item">
+                        <span>Telefon</span>
+                        <strong>@Model.PhoneNumber</strong>
+                    </div>
+
+                    <div class="info-item">
+                        <span>Ünvan</span>
+                        <strong>@Model.Address</strong>
+                    </div>
+
+                    <div class="info-item">
+                        <span>Status</span>
+                        @if (Model.Status == OrderStatus.Pending)
+                        {
+                            <span class="status pending">Pending</span>
+                        }
+                        else if (Model.Status == OrderStatus.Paid)
+                        {
+                            <span class="status paid">Paid</span>
+                        }
+                        else if (Model.Status == OrderStatus.Cancelled)
+                        {
+                            <span class="status cancelled">Cancelled</span>
+                        }
+                        else
+                        {
+                            <span class="status failed">Failed</span>
+                        }
+                    </div>
+
+                    <div class="divider"></div>
+
+                    <div class="price-row">
+                        <span>Ümumi endirim</span>
+                        <strong>- @Model.TotalDiscount.ToString("0.##") ₼</strong>
+                    </div>
+
+                    <div class="price-row total">
+                        <span>Cəmi məbləğ</span>
+                        <strong>@Model.TotalAmount.ToString("0.##") ₼</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="order-items-card">
+                    <h5 class="card-title">Məhsullar</h5>
+
+                    @if (Model.Items is not null && Model.Items.Any())
+                    {
+                        foreach (var item in Model.Items)
+                        {
+                            <div class="order-item">
+                                <div class="item-left">
+                                    <div class="item-img">
+                                        <img src="~/@item.ProductImage" alt="@item.ProductName" />
+                                    </div>
+
+                                    <div class="item-info">
+                                        <div class="item-name">@item.ProductName</div>
+                                        <small>@item.Count ədəd</small>
+                                    </div>
+                                </div>
+
+                                <div class="item-price">
+                                    @if (item.OldPrice.HasValue)
+                                    {
+                                        <div class="old">@item.OldPrice.Value.ToString("0.##") ₼</div>
+                                    }
+                                    <div class="new">@item.TotalPrice.ToString("0.##") ₼</div>
+                                </div>
+                            </div>
+                        }
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<style>
+    .order-detail-page {
+        min-height: calc(100vh - 140px);
+    }
+
+    .order-container {
+        width: 100%;
+        max-width: 1350px;
+        margin: 0 auto;
+        padding: 0 72px;
+    }
+
+    .breadcrumb-nav {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+        .breadcrumb-nav a,
+        .breadcrumb-nav span {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+            .breadcrumb-nav a:hover {
+                color: #e31e24;
+            }
+
+        .breadcrumb-nav .active-page {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+    .page-title {
+        font-size: 32px;
+        font-weight: 700;
+        line-height: 1.2;
+        color: var(--text-primary);
+    }
+
+    .back-btn {
+        min-width: 140px;
+        height: 46px;
+        padding: 0 20px;
+        border-radius: 14px;
+        border: 1px solid var(--border-color);
+        background: var(--bg-surface);
+        color: var(--text-primary);
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 600;
+        transition: 0.3s ease;
+    }
+
+        .back-btn:hover {
+            background: #e31e24;
+            border-color: #e31e24;
+            color: #fff;
+        }
+
+    .order-info-card,
+    .order-items-card {
+        background: var(--bg-surface);
+        border-radius: 22px;
+        padding: 22px;
+        border: 1px solid var(--border-color);
+        box-shadow: 0 10px 25px var(--shadow-color);
+    }
+
+    .card-title {
+        margin-bottom: 20px;
+        font-size: 20px;
+        font-weight: 700;
+        color: var(--text-primary);
+    }
+
+    .info-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 16px;
+        margin-bottom: 14px;
+    }
+
+        .info-item span {
+            color: var(--text-secondary);
+            font-size: 14px;
+        }
+
+        .info-item strong {
+            color: var(--text-primary);
+            font-size: 14px;
+            font-weight: 600;
+            text-align: right;
+            word-break: break-word;
+        }
+
+    .divider {
+        height: 1px;
+        background: var(--border-color);
+        margin: 22px 0;
+    }
+
+    .price-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+        margin-bottom: 12px;
+        color: var(--text-primary);
+    }
+
+        .price-row span {
+            color: var(--text-secondary);
+        }
+
+        .price-row strong {
+            color: var(--text-primary);
+            font-weight: 700;
+        }
+
+        .price-row.total {
+            margin-bottom: 0;
+            padding-top: 4px;
+        }
+
+            .price-row.total strong {
+                font-size: 22px;
+            }
+
+    .status {
+        padding: 6px 12px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 600;
+        line-height: 1;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+        .status.pending {
+            background: #fff3cd;
+            color: #856404;
+        }
+
+        .status.paid {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .status.cancelled {
+            background: #f8d7da;
+            color: #721c24;
+        }
+
+        .status.failed {
+            background: #e2e3e5;
+            color: #383d41;
+        }
+
+    .order-item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 14px 0;
+        border-bottom: 1px solid var(--border-color);
+        transition: background-color 0.3s ease;
+    }
+
+        .order-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+    .item-left {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        min-width: 0;
+        flex: 1;
+    }
+
+    .item-img {
+        width: 76px;
+        height: 76px;
+        border-radius: 14px;
+        background: var(--bg-secondary);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        overflow: hidden;
+        border: 1px solid var(--border-color);
+    }
+
+        .item-img img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+    .item-info {
+        min-width: 0;
+    }
+
+    .item-name {
+        font-size: 15px;
+        font-weight: 600;
+        color: var(--text-primary);
+        line-height: 1.45;
+        margin-bottom: 4px;
+    }
+
+    .item-info small {
+        color: var(--text-secondary);
+        font-size: 13px;
+    }
+
+    .item-price {
+        text-align: right;
+        flex-shrink: 0;
+    }
+
+        .item-price .old {
+            font-size: 12px;
+            color: var(--text-secondary);
+            text-decoration: line-through;
+            margin-bottom: 4px;
+        }
+
+        .item-price .new {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+    [data-theme="dark"] .order-item:hover {
+        background: rgba(255, 255, 255, 0.03);
+    }
+
+    @@media (max-width: 1200px) {
+        .order-container
+
+    {
+        padding: 0 40px;
+    }
+
+    }
+
+    @@media (max-width: 992px) {
+        .order-container
+
+    {
+        padding: 0 20px;
+    }
+
+    }
+
+    @@media (max-width: 576px) {
+        .breadcrumb-nav
+
+    {
+        gap: 6px;
+        font-size: 13px;
+    }
+
+    .page-title {
+        font-size: 26px;
+    }
+
+    .order-info-card,
+    .order-items-card {
+        padding: 16px;
+        border-radius: 18px;
+    }
+
+    .info-item {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+        .info-item strong {
+            text-align: left;
+        }
+
+    .price-row.total strong {
+        font-size: 18px;
+    }
+
+    .order-item {
+        align-items: flex-start;
+    }
+
+    .item-img {
+        width: 64px;
+        height: 64px;
+    }
+
+    .item-name {
+        font-size: 14px;
+    }
+
+    .item-price .new {
+        font-size: 15px;
+    }
+
+    .back-btn {
+        width: 100%;
+    }
+
+    }
+</style>

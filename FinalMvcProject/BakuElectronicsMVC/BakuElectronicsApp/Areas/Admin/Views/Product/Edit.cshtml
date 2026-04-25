@@ -1,0 +1,218 @@
+﻿@model ProductEditVM
+
+@Html.AntiForgeryToken()
+
+<div class="card shadow-sm border-0" style="border-radius:14px;">
+    <div class="card-body p-4">
+        <h4 class="fw-bold mb-4">Edit Product</h4>
+
+        <form method="post" enctype="multipart/form-data">
+            <input asp-for="Id" type="hidden" />
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label asp-for="Name" class="form-label fw-semibold"></label>
+                    <input asp-for="Name" class="form-control" placeholder="Enter product name" />
+                    <span asp-validation-for="Name" class="text-danger small"></span>
+                </div>
+
+                <div class="col-md-3 mb-3">
+                    <label asp-for="Price" class="form-label fw-semibold"></label>
+                    <input asp-for="Price" class="form-control" />
+                    <span asp-validation-for="Price" class="text-danger small"></span>
+                </div>
+
+                <div class="col-md-3 mb-3">
+                    <label asp-for="OldPrice" class="form-label fw-semibold"></label>
+                    <input asp-for="OldPrice" class="form-control" />
+                    <span asp-validation-for="OldPrice" class="text-danger small"></span>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label asp-for="CategoryId" class="form-label fw-semibold">Category</label>
+                    <select asp-for="CategoryId" asp-items="Model.Categories" class="form-select" id="productCategorySelect">
+                        <option value="">Select category</option>
+                    </select>
+                    <span asp-validation-for="CategoryId" class="text-danger small"></span>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label asp-for="SubCategoryId" class="form-label fw-semibold">SubCategory</label>
+                    <select asp-for="SubCategoryId" asp-items="Model.SubCategories" class="form-select" id="productSubCategorySelect">
+                        <option value="">Select subcategory</option>
+                    </select>
+                    <span asp-validation-for="SubCategoryId" class="text-danger small"></span>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <label asp-for="StockQuantity" class="form-label fw-semibold"></label>
+                    <input asp-for="StockQuantity" class="form-control" />
+                    <span asp-validation-for="StockQuantity" class="text-danger small"></span>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <label asp-for="MainPhoto" class="form-label fw-semibold">Change Main Image</label>
+                    <input asp-for="MainPhoto" class="form-control" type="file" accept="image/*" />
+                    <span asp-validation-for="MainPhoto" class="text-danger small"></span>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <label asp-for="AdditionalPhotos" class="form-label fw-semibold">Add Additional Images</label>
+                    <input asp-for="AdditionalPhotos" class="form-control" type="file" accept="image/*" multiple />
+                    <span asp-validation-for="AdditionalPhotos" class="text-danger small"></span>
+                </div>
+
+                <div class="col-12 mb-3">
+                    <label class="form-label fw-semibold">Current Main Image</label>
+                    <div>
+                        <img src="~/@Model.ExistingMainImage" style="width:120px;height:100px;object-fit:contain;border:1px solid #ddd;padding:6px;border-radius:10px;" />
+                    </div>
+                </div>
+
+                <div class="col-12 mb-3">
+                    <label class="form-label fw-semibold">Additional Images</label>
+                    <div class="d-flex flex-wrap gap-3" id="existingImageContainer">
+                        @if (Model.ExistingImages is not null && Model.ExistingImages.Any(x => !x.IsMain))
+                        {
+                            foreach (var image in Model.ExistingImages.Where(x => !x.IsMain))
+                            {
+                                <div class="border rounded p-2 text-center" id="product-image-box-@image.Id">
+                                    <img src="~/@image.ImagePath" style="width:100px;height:90px;object-fit:contain;" />
+                                    <button type="button" class="btn btn-sm btn-outline-danger mt-2 js-product-image-delete" data-id="@image.Id">
+                                        Delete
+                                    </button>
+                                </div>
+                            }
+                        }
+                        else
+                        {
+                            <p class="text-muted mb-0" id="noAdditionalImagesText">No additional images found.</p>
+                        }
+                    </div>
+                </div>
+
+                <div class="col-12 mb-3">
+                    <label asp-for="Description" class="form-label fw-semibold"></label>
+                    <textarea asp-for="Description" class="form-control" rows="5" placeholder="Enter description"></textarea>
+                    <span asp-validation-for="Description" class="text-danger small"></span>
+                </div>
+
+                <div class="col-12 mb-4">
+                    <label class="form-label fw-semibold">Settings</label>
+                    <div class="d-flex flex-wrap gap-4">
+                        <div class="form-check">
+                            <input asp-for="IsBestSeller" class="form-check-input" />
+                            <label asp-for="IsBestSeller" class="form-check-label"></label>
+                        </div>
+                        <div class="form-check">
+                            <input asp-for="IsSpecialOffer" class="form-check-input" />
+                            <label asp-for="IsSpecialOffer" class="form-check-label"></label>
+                        </div>
+                        <div class="form-check">
+                            <input asp-for="IsPreOrder" class="form-check-input" />
+                            <label asp-for="IsPreOrder" class="form-check-label"></label>
+                        </div>
+                        <div class="form-check">
+                            <input asp-for="IsPublished" class="form-check-input" />
+                            <label asp-for="IsPublished" class="form-check-label"></label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 mb-4">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <label class="form-label fw-semibold mb-0">Specifications</label>
+                        <button type="button" class="btn btn-sm btn-outline-primary" id="addSpecificationBtn">
+                            Add Specification
+                        </button>
+                    </div>
+
+                    <div id="specificationContainer">
+                        @for (int i = 0; i < Model.Specifications.Count; i++)
+                        {
+                            <div class="row g-2 mb-2 specification-row">
+                                <input asp-for="Specifications[i].Id" type="hidden" />
+                                <div class="col-md-5">
+                                    <input asp-for="Specifications[i].Name" class="form-control" placeholder="Specification name" />
+                                </div>
+                                <div class="col-md-5">
+                                    <input asp-for="Specifications[i].Value" class="form-control" placeholder="Specification value" />
+                                </div>
+                                <div class="col-md-2">
+                                    <button type="button" class="btn btn-outline-danger w-100 remove-specification-btn">Remove</button>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+
+            <div class="d-flex gap-2">
+                <button type="submit" class="btn btn-warning">Save Changes</button>
+                <a asp-area="Admin" asp-controller="Product" asp-action="Index" class="btn btn-secondary">Cancel</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+
+    <script>
+        (() => {
+            const categorySelect = document.getElementById("productCategorySelect");
+            const subCategorySelect = document.getElementById("productSubCategorySelect");
+            const addSpecificationBtn = document.getElementById("addSpecificationBtn");
+            const specificationContainer = document.getElementById("specificationContainer");
+
+            categorySelect?.addEventListener("change", async function () {
+                const categoryId = this.value;
+
+                subCategorySelect.innerHTML = `<option value="">Select subcategory</option>`;
+
+                if (!categoryId) return;
+
+                const response = await fetch(`/Admin/Product/GetSubCategories?categoryId=${categoryId}`);
+                const data = await response.json();
+
+                data.forEach(item => {
+                    const option = document.createElement("option");
+                    option.value = item.value;
+                    option.textContent = item.text;
+                    subCategorySelect.appendChild(option);
+                });
+            });
+
+            addSpecificationBtn?.addEventListener("click", function () {
+                const index = specificationContainer.querySelectorAll(".specification-row").length;
+
+                const row = document.createElement("div");
+                row.className = "row g-2 mb-2 specification-row";
+                row.innerHTML = `
+                    <input name="Specifications[${index}].Id" type="hidden" value="0" />
+                    <div class="col-md-5">
+                        <input name="Specifications[${index}].Name" class="form-control" placeholder="Specification name" />
+                    </div>
+                    <div class="col-md-5">
+                        <input name="Specifications[${index}].Value" class="form-control" placeholder="Specification value" />
+                    </div>
+                    <div class="col-md-2">
+                        <button type="button" class="btn btn-outline-danger w-100 remove-specification-btn">Remove</button>
+                    </div>
+                `;
+
+                specificationContainer.appendChild(row);
+            });
+
+            document.addEventListener("click", function (e) {
+                const removeSpecBtn = e.target.closest(".remove-specification-btn");
+                if (removeSpecBtn) {
+                    const rows = specificationContainer.querySelectorAll(".specification-row");
+                    if (rows.length === 1) return;
+
+                    removeSpecBtn.closest(".specification-row")?.remove();
+                }
+            });
+        })();
+    </script>
+}

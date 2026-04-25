@@ -1,0 +1,99 @@
+﻿@model IReadOnlyList<UserVM>
+
+@Html.AntiForgeryToken()
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h4 class="fw-bold mb-0">Users</h4>
+</div>
+
+<div class="card shadow-sm border-0" style="border-radius:14px;">
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table align-middle mb-0">
+                <thead>
+                    <tr class="text-secondary">
+                        <th>Full Name</th>
+                        <th>UserName</th>
+                        <th>Email</th>
+                        <th>Email Status</th>
+                        <th>Role</th>
+                        <th style="width:220px;">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model is not null && Model.Any())
+                    {
+                        foreach (var item in Model)
+                        {
+                            <tr id="user-row-@item.Id">
+                                <td>@item.FullName</td>
+                                <td>@item.UserName</td>
+                                <td>@item.Email</td>
+                                <td>
+                                    @if (item.EmailConfirmed)
+                                    {
+                                        <span class="badge bg-success">Confirmed</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-warning text-dark">Not Confirmed</span>
+                                    }
+                                </td>
+                                <td>
+                                    @if (item.IsSuperAdmin)
+                                    {
+                                        <span class="badge bg-dark">SuperAdmin</span>
+                                    }
+                                    else if (item.IsAdmin)
+                                    {
+                                        <span class="badge bg-primary">Admin</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-secondary">User</span>
+                                    }
+                                </td>
+                                <td>
+                                    @if (!item.IsSuperAdmin)
+                                    {
+                                        <button type="button"
+                                                class="btn btn-sm @(item.IsAdmin ? "btn-outline-warning" : "btn-outline-success") me-2 js-user-role-toggle"
+                                                data-id="@item.Id"
+                                                title="@(item.IsAdmin ? "Admin rolunu geri al" : "Admin et")">
+                                            @if (item.IsAdmin)
+                                            {
+                                                <i class="fa-solid fa-arrow-down"></i>
+                                            }
+                                            else
+                                            {
+                                                <i class="fa-solid fa-arrow-up"></i>
+                                            }
+                                        </button>
+
+                                        <button type="button"
+                                                class="btn btn-sm btn-outline-danger js-user-delete"
+                                                data-id="@item.Id">
+                                            Delete
+                                        </button>
+                                    }
+                                    else
+                                    {
+                                        <span class="text-muted small">Protected</span>
+                                    }
+                                </td>
+                            </tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="6" class="text-center text-muted py-4">
+                                No user found.
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

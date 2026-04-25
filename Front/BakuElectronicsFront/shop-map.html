@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baku Electronics</title>
+    <link rel="icon" href="../common/logo/baku-electronics-logo_QJeQcxF.svg" type="png/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="../common/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/shop-map.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <section id="header">
+            <div class="header-container">
+                <div class="header-wrapper">
+                    <nav class="top-navbar">
+                        <div class="headerTop-links">
+                            <a href="campaigns.html" class="nav-link active">Kampaniyalar</a>
+                            <a href="corporateSales.html" class="nav-link">Korporativ satışlar</a>
+                            <a href="shops.html" class="nav-link">Mağazalar</a>
+                            <a href="partners.html" class="nav-link">Partnyorlar</a>
+
+                            <div class="dropdown custom-dropdown-wrapper">
+                                <button class="dropdown-btn" type="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Digər <i class="fa-solid fa-chevron-down"></i>
+                                </button>
+
+                                <ul class="dropdown-menu custom-menu-style">
+                                    <li><a class="dropdown-item" href="buyer-protection.html">Arxayın al</a></li>
+                                    <li><a class="dropdown-item" href="customer-card.html">Müştəri kartı</a></li>
+                                    <li><a class="dropdown-item" href="guarantee.html">Zəmanət</a></li>
+                                </ul>
+                            </div>
+
+                        </div>
+                        <div class="theme-toggle">
+                            <div class="toggle-switch" id="themeToggle">
+                                <div class="toggle-thumb">
+                                    <i class="fa-solid fa-moon"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                    </nav>
+
+                    <nav class="main-navbar">
+                        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Menyu">
+                            <span class="hamburger-line"></span>
+                            <span class="hamburger-line"></span>
+                            <span class="hamburger-line"></span>
+                        </button>
+
+                        <a href="index.html" class="logo">
+                            <div class="logo-circle">
+                                <img src="../common/logo/baku-electronics-logo_QJeQcxF.svg" alt="logo">
+                            </div>
+                        </a>
+
+                        <button class="btn-catalog" id="catalogBtn">
+                            <svg class="btn-open" xmlns="http://www.w3.org/2000/svg" style="display: flex;"
+                                xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"
+                                fill="none">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M2.5 5.41667C2.5 3.22899 2.52342 2.5 5.41667 2.5C8.30991 2.5 8.33333 3.22899 8.33333 5.41667C8.33333 7.60434 8.34256 8.33333 5.41667 8.33333C2.49077 8.33333 2.5 7.60434 2.5 5.41667Z"
+                                    stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                </path>
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M11.667 5.41667C11.667 3.22899 11.6904 2.5 14.5837 2.5C17.4769 2.5 17.5003 3.22899 17.5003 5.41667C17.5003 7.60434 17.5096 8.33333 14.5837 8.33333C11.6578 8.33333 11.667 7.60434 11.667 5.41667Z"
+                                    stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                </path>
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M2.5 14.5833C2.5 12.3957 2.52342 11.6667 5.41667 11.6667C8.30991 11.6667 8.33333 12.3957 8.33333 14.5833C8.33333 16.771 8.34256 17.5 5.41667 17.5C2.49077 17.5 2.5 16.771 2.5 14.5833Z"
+                                    stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                </path>
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M11.667 14.5833C11.667 12.3957 11.6904 11.6667 14.5837 11.6667C17.4769 11.6667 17.5003 12.3957 17.5003 14.5833C17.5003 16.771 17.5096 17.5 14.5837 17.5C11.6578 17.5 11.667 16.771 11.667 14.5833Z"
+                                    stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                </path>
+                            </svg>
+                            <svg class="btn-close" xmlns="http://www.w3.org/2000/svg" style="display: none;"
+                                xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 13 13"
+                                fill="none">
+                                <path d="M1 1L12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                                </path>
+                                <path d="M12 1L1 12" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                                </path>
+                            </svg>
+                            <span class="btn-catalog-text">Kataloq</span>
+                        </button>
+
+                        <form class="search-form" action="/search" method="GET">
+                            <div class="search-bar">
+                                <input placeholder="Məhsul axtar..." autocomplete="off" class="search-input" value=""
+                                    id="input">
+                                <button type="submit" id="submitBtn" class="search-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="none"
+                                        viewBox="0 0 18 19" class="SearchBar_SearchBarButtonIcon__6xNk6">
+                                        <circle cx="8.805" cy="8.806" r="7.49" stroke="currentColor"
+                                            stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+                                        </circle>
+                                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                            stroke-width="2" d="m14.015 14.404 2.937 2.93"></path>
+                                    </svg>
+                                </button>
+                            </div>
+                        </form>
+
+                        <div class="nav-actions">
+                            <a href="basket.html" class="action-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="25" viewBox="0 0 26 25"
+                                    fill="none">
+                                    <path
+                                        d="M3.62061 3.38533L5.78727 3.76033L6.7904 15.7114C6.87061 16.6874 7.68623 17.4364 8.6654 17.4332H20.0289C20.9633 17.4353 21.756 16.7478 21.8883 15.8228L22.8769 8.99158C22.9873 8.22804 22.4571 7.51971 21.6946 7.40929C21.6279 7.39991 6.13519 7.39471 6.13519 7.39471"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round"></path>
+                                    <path d="M15.4702 11.2446H18.3588" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round"></path>
+                                    <path fill-rule="evenodd" clip-rule="evenodd"
+                                        d="M8.20924 21.0443C8.52279 21.0443 8.77591 21.2984 8.77591 21.6109C8.77591 21.9245 8.52279 22.1786 8.20924 22.1786C7.8957 22.1786 7.64258 21.9245 7.64258 21.6109C7.64258 21.2984 7.8957 21.0443 8.20924 21.0443Z"
+                                        fill="currentColor" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round"></path>
+                                    <path fill-rule="evenodd" clip-rule="evenodd"
+                                        d="M19.9602 21.0443C20.2738 21.0443 20.5279 21.2984 20.5279 21.6109C20.5279 21.9245 20.2738 22.1786 19.9602 22.1786C19.6467 22.1786 19.3936 21.9245 19.3936 21.6109C19.3936 21.2984 19.6467 21.0443 19.9602 21.0443Z"
+                                        fill="currentColor" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                                <span class="basket-count">0</span>
+                            </a>
+                            <a href="wishlist.html" class="action-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="25" viewBox="0 0 26 25"
+                                    fill="none">
+                                    <path fill-rule="evenodd" clip-rule="evenodd"
+                                        d="M3.8942 12.0816C2.77649 8.59201 4.08274 4.60347 7.74628 3.42326C9.67336 2.80138 11.8004 3.16805 13.4025 4.37326C14.9182 3.20138 17.1234 2.80555 19.0484 3.42326C22.7119 4.60347 24.0265 8.59201 22.9098 12.0816C21.1702 17.6128 13.4025 21.8733 13.4025 21.8733C13.4025 21.8733 5.69211 17.6774 3.8942 12.0816Z"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round"></path>
+                                    <path d="M17.5688 6.97917C18.6834 7.33959 19.4709 8.33438 19.5657 9.50209"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round"></path>
+                                </svg>
+                                <span class="wishlist-count">0</span>
+                            </a>
+                            <div class="user-account-wrapper">
+                                <a href="register.html" class="action-icon logged-in">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="20" viewBox="0 0 15 20"
+                                        fill="none">
+                                        <path
+                                            d="M1 16.9231C1 13.6519 3.65185 11 6.92308 11H8.07692C11.3481 11 14 13.6519 14 16.9231C14 18.0701 13.0701 19 11.9231 19H3.07692C1.92987 19 1 18.0701 1 16.9231Z"
+                                            stroke="currentColor" stroke-width="2"></path>
+                                        <rect x="4" y="1" width="7" height="7" rx="3.5" stroke="currentColor"
+                                            stroke-width="2"></rect>
+                                    </svg>
+                                </a>
+
+                                <div class="user-dropdown-menu">
+                                    <div class="user-info">
+                                        <span class="fullname">John Doe</span>
+                                        <span class="email">john@example.com</span>
+                                    </div>
+                                    <ul>
+                                        <li class="logout-li">
+                                            <a href="/logout">
+                                                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                                                Çıxış et
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+            <nav class="mega-menu" id="megaMenu">
+                <div class="mega-menu-container" id="megaMenuContainer">
+
+                    <ul class="menu-sidebar">
+                        <li class="menu-item active" data-target="cat-smartfonlar">
+                            <i class="fa-solid fa-mobile-screen"></i>
+                            <span>Smartfonlar və aksessuarlar</span>
+                        </li>
+                        <li class="menu-item" data-target="cat-notbuklar">
+                            <i class="fa-solid fa-laptop"></i>
+                            <span>Notbuklar və kompüter texnikası</span>
+                        </li>
+                    </ul>
+
+                    <div class="menu-content">
+
+                        <div class="content-panel active" id="cat-smartfonlar">
+                            <div class="links-wrapper">
+
+                                <div class="link-column">
+                                    <h4>Smartfonlar</h4>
+                                    <a href="#">Apple</a>
+                                    <a href="#">Samsung</a>
+                                    <a href="#">Xiaomi</a>
+                                    <a href="#">Huawei</a>
+                                    <a href="#">Honor</a>
+                                    <a href="#">Poco</a>
+                                </div>
+
+                                <div class="link-column">
+                                    <h4>Düyməli telefonlar</h4>
+                                    <a href="#">Nokia</a>
+                                    <a href="#">Energizer</a>
+                                    <a href="#">Panasonic</a>
+
+                                    <h4 class="mt-4">Planşetlər</h4>
+                                    <a href="#">Apple (iPad)</a>
+                                    <a href="#">Samsung</a>
+                                    <a href="#">Lenovo</a>
+                                </div>
+
+                                <div class="link-column">
+                                    <h4>Smart saatlar</h4>
+                                    <a href="#">Apple Watch</a>
+                                    <a href="#">Samsung Galaxy Watch</a>
+                                    <a href="#">Garmin</a>
+                                    <a href="#">Amazfit</a>
+                                </div>
+
+                                <div class="link-column">
+                                    <h4>Qulaqlıqlar</h4>
+                                    <a href="#">Simsiz qulaqlıqlar</a>
+                                    <a href="#">Simli qulaqlıqlar</a>
+                                    <a href="#">Oyun üçün qulaqlıqlar</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-panel" id="cat-notbuklar">
+                            <div class="links-wrapper">
+                                <div class="link-column">
+                                    <h4>Notbuklar</h4>
+                                    <a href="#">MacBook</a>
+                                    <a href="#">Asus</a>
+                                    <a href="#">Lenovo</a>
+                                    <a href="#">HP</a>
+                                </div>
+                                <div class="link-column">
+                                    <h4>Aksessuarlar</h4>
+                                    <a href="#">Maus</a>
+                                    <a href="#">Klaviatura</a>
+                                    <a href="#">Çanta</a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </nav>
+            <aside class="sidebar" id="sidebar">
+                <div class="sidebar-header">
+                    <a href="index.html" class="logo">
+                        <div class="logo-circle">
+                            <img src="../common/logo/baku-electronics-logo_QJeQcxF.svg" alt="logo">
+                        </div>
+                    </a>
+                    <button class="sidebar-close" id="sidebarClose" aria-label="Bağla">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+                <nav class="sidebar-nav">
+                    <a href="campaigns.html" class="sidebar-link active">
+                        <i class="fa-solid fa-tag"></i> Kampaniyalar
+                    </a>
+                    <a href="corporateSales.html" class="sidebar-link">
+                        <i class="fa-solid fa-building"></i> Korporativ satışlar
+                    </a>
+                    <a href="shops.html" class="sidebar-link">
+                        <i class="fa-solid fa-location-dot"></i> Mağazalar
+                    </a>
+                    <a href="partners.html" class="sidebar-link">
+                        <i class="fa-solid fa-handshake"></i> Partnyorlar
+                    </a>
+                    <a href="buyer-protection.html" class="sidebar-link">
+                        <i class="fa-solid fa-shield"></i> Arxayın al
+                    </a>
+                    <a href="customer-card.html" class="sidebar-link">
+                        <i class="fa-solid fa-id-card"></i> Müştəri kartı
+                    </a>
+                    <a href="guarantee.html" class="sidebar-link">
+                        <i class="fa-solid fa-certificate"></i> Zəmanət
+                    </a>
+                </nav>
+                <div class="sidebar-footer">
+                    <div class="sidebar-actions">
+                        <a href="basket.html" class="sidebar-action">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="25" viewBox="0 0 26 25"
+                                fill="none">
+                                <path
+                                    d="M3.62061 3.38533L5.78727 3.76033L6.7904 15.7114C6.87061 16.6874 7.68623 17.4364 8.6654 17.4332H20.0289C20.9633 17.4353 21.756 16.7478 21.8883 15.8228L22.8769 8.99158C22.9873 8.22804 22.4571 7.51971 21.6946 7.40929C21.6279 7.39991 6.13519 7.39471 6.13519 7.39471"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round"></path>
+                                <path d="M15.4702 11.2446H18.3588" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round"></path>
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M8.20924 21.0443C8.52279 21.0443 8.77591 21.2984 8.77591 21.6109C8.77591 21.9245 8.52279 22.1786 8.20924 22.1786C7.8957 22.1786 7.64258 21.9245 7.64258 21.6109C7.64258 21.2984 7.8957 21.0443 8.20924 21.0443Z"
+                                    fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round"></path>
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M19.9602 21.0443C20.2738 21.0443 20.5279 21.2984 20.5279 21.6109C20.5279 21.9245 20.2738 22.1786 19.9602 22.1786C19.6467 22.1786 19.3936 21.9245 19.3936 21.6109C19.3936 21.2984 19.6467 21.0443 19.9602 21.0443Z"
+                                    fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round"></path>
+                            </svg>
+                            <span>Səbət</span>
+                        </a>
+                        <a href="wishlist.html" class="sidebar-action">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="25" viewBox="0 0 26 25"
+                                fill="none">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M3.8942 12.0816C2.77649 8.59201 4.08274 4.60347 7.74628 3.42326C9.67336 2.80138 11.8004 3.16805 13.4025 4.37326C14.9182 3.20138 17.1234 2.80555 19.0484 3.42326C22.7119 4.60347 24.0265 8.59201 22.9098 12.0816C21.1702 17.6128 13.4025 21.8733 13.4025 21.8733C13.4025 21.8733 5.69211 17.6774 3.8942 12.0816Z"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round"></path>
+                                <path d="M17.5688 6.97917C18.6834 7.33959 19.4709 8.33438 19.5657 9.50209"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round"></path>
+                            </svg>
+                            <span>Sevimlilərim</span>
+                        </a>
+                        <div class="sidebar-user-profile">
+                            <div class="profile-header">
+                                <div class="avatar">
+                                    <i class="fa-solid fa-user"></i>
+                                </div>
+                                <div class="info">
+                                    <span class="name">John Doe</span>
+                                </div>
+                            </div>
+                            <a href="/logout" class="logout-btn" title="Çıxış et">
+                                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="sidebar-theme">
+                        <span>Qaranlıq rejim</span>
+                        <div class="toggle-switch" id="sidebarThemeToggle">
+                            <div class="toggle-thumb">
+                                <i class="fa-solid fa-moon"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <div class="overlay" id="overlay"></div>
+        </section>
+    </header>
+
+
+    <main>
+        <section id="shop-map-section">
+            <div class="s-container">
+
+                <nav class="breadcrumb-nav">
+                    <a href="index.html">Ana səhifə</a>
+                    <span>»</span>
+                    <a href="shops.html">Mağazalar</a>
+                    <span>»</span>
+                    <p>Xəritədə bax</p>
+                </nav>
+
+                <div
+                    class="shops-header d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-4">
+                    <h1 class="page-title mb-3 mb-md-0">Xəritədə bax</h1>
+
+                    <div class="shops-controls d-flex gap-3 align-items-center">
+
+                        <div class="dropdown custom-dropdown">
+                            <button
+                                class="btn dropdown-toggle custom-shop-select d-flex align-items-center justify-content-between"
+                                type="button" id="regionDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                                <span id="selectedRegionText">Hamısı</span>
+                                <i class="fa-solid fa-chevron-down select-arrow"></i>
+                            </button>
+
+                            <ul class="dropdown-menu shadow-sm" aria-labelledby="regionDropdown">
+                                <li><a class="dropdown-item active" href="#" data-value="all">Hamısı</a></li>
+                                <li><a class="dropdown-item" href="#" data-value="baku">Bakı</a></li>
+                                <li><a class="dropdown-item" href="#" data-value="xirdalan">Xırdalan</a></li>
+                                <li><a class="dropdown-item" href="#" data-value="sumqayit">Sumqayıt</a></li>
+                            </ul>
+                        </div>
+
+                        <a href="shops.html" class="btn map-action-btn d-flex align-items-center gap-2">
+                            <i class="fa-regular fa-file-lines btn-icon"></i>
+                            Listə bax
+                        </a>
+                    </div>
+                </div>
+
+                <div class="shop-map-wrapper">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d61227.897251842616!2d49.87384973466197!3d40.42461169122249!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sBaku%20Electronics!5e0!3m2!1sru!2saz!4v1771711984757!5m2!1sru!2saz"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <section id="footer-section">
+            <div class="footer-container">
+
+                <div class="footer-top">
+
+                    <div class="subscribe-box">
+                        <span class="subscribe-title">Yeniliklərdən ilk sən xəbərdar ol!</span>
+                        <form id="subscribeForm" class="email-form" autocomplete="off">
+                            <input type="email" id="subscribeEmail" placeholder="E-poçt" class="form-input" name="email"
+                                required>
+                            <button type="submit" class="form-submit">Abunə ol</button>
+                        </form>
+                    </div>
+
+                    <div class="top-menu">
+                        <div class="top-menu-group">
+                            <h6 class="group-title">Alıcılara</h6>
+                            <div class="group-links">
+                                <a href="installment.html">Nisyə alış</a>
+                                <a href="shops.html">Mağazalar</a>
+                                <a href="delivery-payment.html">Çatdırılma və ödəniş</a>
+                                <a href="buyer-protection.html">Arxayın al</a>
+                            </div>
+                        </div>
+
+                        <div class="top-menu-group">
+                            <h6 class="group-title">Məlumat</h6>
+                            <div class="group-links">
+                                <a href="campaigns.html">Kampaniyalar</a>
+                                <a href="customer-card.html">Müştəri kartı</a>
+                                <a href="/xeberler">Bloq və xəbərlər</a>
+                                <a href="guarantee.html">Zәmanәt</a>
+                            </div>
+                        </div>
+
+                        <div class="top-menu-group">
+                            <h6 class="group-title">Haqqımızda</h6>
+                            <div class="group-links">
+                                <a href="/haqqimizda">Haqqımızda</a>
+                                <a href="corporateSales.html">Korporativ satışlar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-main">
+                    <div class="social-media">
+                        <span class="social-media-title">Bizi sosial mediada izləyin:</span>
+                        <div class="social-media-icons">
+                            <a target="_blank" href="https://www.facebook.com/bakuelectronics.mmc"><i
+                                    class="fa-brands fa-facebook-f"></i></a>
+                            <a target="_blank" href="https://www.youtube.com/user/BakuElectronicsMMC"><i class="fa-brands fa-youtube"></i></a>
+                            <a target="_blank" href="https://www.instagram.com/bakuelectronics.az/"><i
+                                    class="fa-brands fa-instagram"></i></a>
+                            <a target="_blank" href="https://www.linkedin.com/company/bakuelectronics/"><i
+                                    class="fa-brands fa-linkedin-in"></i></a>
+                            <a target="_blank" href="https://t.me/baku_electronics"><i class="fa-brands fa-telegram"></i></a>
+                            <a target="_blank" href="https://www.tiktok.com/@bakuelectronics"><i class="fa-brands fa-tiktok"></i></a>
+                            <a target="_blank" href="https://whatsapp.com/channel/0029Vb4c8tl0lwgzdt5Lup0O"><i class="fa-brands fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-call">
+                        <i class="fa-solid fa-phone-volume me-2"></i>
+                        <span>143</span>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p class="bottom-copyright">Copyright © 2026 Baku Electronics. Bütün hüquqlar
+                        qorunur.</p>
+                </div>
+
+            </div>
+        </section>
+    </footer>
+
+    <script src="../common/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>

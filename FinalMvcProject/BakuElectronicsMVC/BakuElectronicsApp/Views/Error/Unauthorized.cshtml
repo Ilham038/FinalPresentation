@@ -1,0 +1,18 @@
+﻿@{
+    ViewData["Title"] = "Giriş tələb olunur";
+}
+
+<div class="container text-center py-5" style="margin-top: 100px;">
+    <h1 class="display-1 fw-bold text-danger">401</h1>
+    <h2 class="mb-4">Giriş tələb olunur!</h2>
+    <p class="text-secondary mb-4">
+        @ViewBag.ErrorMessage <br />
+        Zəhmət olmasa hesabınıza daxil olun və yenidən cəhd edin.
+    </p>
+    <a asp-controller="Account" asp-action="Login" class="btn btn-danger px-4 py-2 me-2" style="border-radius: 12px; font-weight:600;">
+        <i class="fa-solid fa-right-to-bracket me-2"></i> Daxil ol
+    </a>
+    <a asp-controller="Home" asp-action="Index" class="btn btn-outline-dark px-4 py-2" style="border-radius: 12px; font-weight:600;">
+        Ana Səhifə
+    </a>
+</div>

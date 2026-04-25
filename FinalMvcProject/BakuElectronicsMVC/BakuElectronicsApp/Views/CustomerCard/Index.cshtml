@@ -1,0 +1,109 @@
+﻿@model CustomerCardUIVM
+
+<main>
+    <section id="customer-card-section">
+        <div class="cc-container">
+
+            <nav class="breadcrumb-nav">
+                <a asp-controller="Home" asp-action="Index">Ana səhifə</a>
+                <span>»</span>
+                <p>Müştəri kartı</p>
+            </nav>
+
+            @if (!string.IsNullOrWhiteSpace(Model?.Title))
+            {
+                <h1 class="page-title">@Model.Title</h1>
+
+                <ul class="nav custom-tabs" id="customerCardTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="terms-tab" data-bs-toggle="tab" data-bs-target="#terms-pane"
+                                type="button" role="tab" aria-controls="terms-pane" aria-selected="true">
+                            @Model.TermsTabTitle
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="general-tab" data-bs-toggle="tab" data-bs-target="#general-pane"
+                                type="button" role="tab" aria-controls="general-pane" aria-selected="false">
+                            @Model.GeneralTabTitle
+                        </button>
+                    </li>
+                </ul>
+
+                <div class="tab-content custom-tab-content" id="customerCardTabsContent">
+
+                    <div class="tab-pane fade show active" id="terms-pane" role="tabpanel" aria-labelledby="terms-tab">
+                        <div class="row">
+                            <div class="col-lg-4 col-md-6 col-12">
+                                <div class="feature-box">
+                                    <div class="icon">
+                                        <img src="~/@Model.FeatureIcon" alt="@Model.Title">
+                                    </div>
+                                    <p>@Model.FeatureText</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-box">
+                            <h3>@Model.TermsContentTitle</h3>
+                            <ul class="red-dot-list">
+                                @foreach (var item in Model.TermsItems)
+                                {
+                                    <li>@item</li>
+                                }
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="general-pane" role="tabpanel" aria-labelledby="general-tab">
+                        <div class="content-box">
+                            <h3>@Model.GeneralContentTitle</h3>
+                            <ul class="red-dot-list">
+                                @foreach (var item in Model.GeneralItems)
+                                {
+                                    <li>@item</li>
+                                }
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            }
+            else
+            {
+                <div class="py-4 py-md-5">
+                    <div class="text-center py-5 px-4 px-md-5">
+
+                        <div class="mb-4">
+                            <div class="d-inline-flex align-items-center justify-content-center rounded-circle"
+                                 style="
+                                            width: 96px;
+                                            height: 96px;
+                                            background-color: rgba(227, 30, 36, 0.10);
+                                            border: 1px solid rgba(227, 30, 36, 0.18);
+                                         ">
+                                <i class="fa-solid fa-circle-exclamation text-danger fs-1"></i>
+                            </div>
+                        </div>
+
+                        <h1 class="h3 fw-bold mb-3" style="color: var(--text-primary);">
+                            Məzmun hələ əlavə edilməyib
+                        </h1>
+
+                        <p class="mb-4" style="color: var(--text-secondary);">
+                            Bu səhifə üçün məlumat hazırda sistemə daxil edilməyib.
+                            Məzmun əlavə edildikdən sonra burada göstəriləcək.
+                        </p>
+
+                        <div class="d-flex justify-content-center flex-wrap gap-2">
+                            <a asp-controller="Home" asp-action="Index" class="btn btn-danger px-4">
+                                Ana səhifə
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            }
+
+        </div>
+    </section>
+</main>

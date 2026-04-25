@@ -1,0 +1,284 @@
+﻿@model IReadOnlyList<OrderHistoryItemVM>
+
+<main class="orders-page py-5">
+    <div class="orders-container">
+
+        <nav class="breadcrumb-nav mb-4">
+            <a asp-controller="Home" asp-action="Index">Ana səhifə</a>
+            <span>»</span>
+            <span class="active-page">Sifarişlərim</span>
+        </nav>
+
+        <h2 class="page-title mb-4">Sifarişlərim</h2>
+
+        @if (Model is not null && Model.Any())
+        {
+            <div class="orders-card">
+                <div class="table-responsive">
+                    <table class="orders-table">
+                        <thead>
+                            <tr>
+                                <th>Sifariş №</th>
+                                <th>Tarix</th>
+                                <th>Məhsul sayı</th>
+                                <th>Məbləğ</th>
+                                <th>Status</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            @foreach (var item in Model)
+                            {
+                                <tr>
+                                    <td class="order-id">#@item.Id</td>
+                                    <td>@item.CreateDate.ToString("dd.MM.yyyy HH:mm")</td>
+                                    <td>@item.ItemCount</td>
+                                    <td class="order-price">@item.TotalAmount.ToString("0.##") ₼</td>
+
+                                    <td>
+                                        @if (item.Status == OrderStatus.Pending)
+                                        {
+                                            <span class="status pending">Pending</span>
+                                        }
+                                        else if (item.Status == OrderStatus.Paid)
+                                        {
+                                            <span class="status paid">Paid</span>
+                                        }
+                                        else if (item.Status == OrderStatus.Cancelled)
+                                        {
+                                            <span class="status cancelled">Cancelled</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="status failed">Failed</span>
+                                        }
+                                    </td>
+
+                                    <td>
+                                        <a asp-controller="Order"
+                                           asp-action="Detail"
+                                           asp-route-id="@item.Id"
+                                           class="details-btn">
+                                            Ətraflı bax
+                                        </a>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        }
+        else
+        {
+            <div class="orders-empty">
+                <h3>Hələ sifarişiniz yoxdur</h3>
+                <p>Sifariş verdiyiniz məhsullar burada görünəcək.</p>
+
+                <a asp-controller="Home" asp-action="Index" class="home-btn">
+                    Ana səhifəyə
+                </a>
+            </div>
+        }
+
+    </div>
+</main>
+
+<style>
+    .orders-page {
+        min-height: calc(100vh - 140px);
+    }
+
+    .orders-container {
+        width: 100%;
+        max-width: 1350px;
+        margin: 0 auto;
+        padding: 0 72px;
+    }
+
+    /* BREADCRUMB */
+    .breadcrumb-nav {
+        font-size: 14px;
+        color: var(--text-secondary);
+    }
+
+        .breadcrumb-nav a {
+            text-decoration: none;
+            color: var(--text-secondary);
+            transition: 0.3s;
+        }
+
+            .breadcrumb-nav a:hover {
+                color: #e31e24;
+            }
+
+        .breadcrumb-nav .active-page {
+            color: var(--text-primary);
+        }
+
+    /* TITLE */
+    .page-title {
+        font-size: 34px;
+        font-weight: 700;
+        color: var(--text-primary);
+    }
+
+    /* CARD */
+    .orders-card {
+        background: var(--bg-surface);
+        border-radius: 20px;
+        overflow: hidden;
+        border: 1px solid var(--border-color);
+        box-shadow: 0 10px 25px var(--shadow-color);
+    }
+
+    /* TABLE */
+    .orders-table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+        .orders-table thead {
+            background: var(--bg-secondary);
+        }
+
+        .orders-table th {
+            padding: 16px;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-secondary);
+            text-align: left;
+        }
+
+        .orders-table td {
+            padding: 16px;
+            font-size: 14px;
+            color: var(--text-primary);
+            border-top: 1px solid var(--border-color);
+        }
+
+        .orders-table tr:hover {
+            background: rgba(227, 30, 36, 0.05);
+        }
+
+    /* TEXT */
+    .order-id {
+        font-weight: 700;
+    }
+
+    .order-price {
+        font-weight: 700;
+    }
+
+    /* STATUS */
+    .status {
+        padding: 6px 12px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 600;
+    }
+
+        .status.pending {
+            background: #fff3cd;
+            color: #856404;
+        }
+
+        .status.paid {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .status.cancelled {
+            background: #f8d7da;
+            color: #721c24;
+        }
+
+        .status.failed {
+            background: #e2e3e5;
+            color: #383d41;
+        }
+
+    /* BUTTON */
+    .details-btn {
+        display: inline-block;
+        padding: 8px 14px;
+        border-radius: 10px;
+        border: 1px solid var(--border-color);
+        text-decoration: none;
+        color: var(--text-primary);
+        font-size: 13px;
+        transition: 0.3s;
+    }
+
+        .details-btn:hover {
+            background: #e31e24;
+            color: #fff;
+            border-color: #e31e24;
+        }
+
+    /* EMPTY */
+    .orders-empty {
+        text-align: center;
+        padding: 60px 20px;
+    }
+
+        .orders-empty h3 {
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 10px;
+        }
+
+        .orders-empty p {
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+        }
+
+    .home-btn {
+        padding: 12px 26px;
+        background: #e31e24;
+        color: #fff;
+        border-radius: 14px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: 0.3s;
+    }
+
+        .home-btn:hover {
+            background: #c81b20;
+        }
+
+    /* DARK MODE */
+    [data-theme="dark"] .orders-table thead {
+        background: var(--bg-secondary);
+    }
+
+    [data-theme="dark"] .orders-table tr:hover {
+        background: rgba(255,255,255,0.05);
+    }
+
+    /* RESPONSIVE */
+    @@media (max-width: 992px) {
+        .orders-container
+
+    {
+        padding: 0 20px;
+    }
+
+    .orders-table th,
+    .orders-table td {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    }
+
+    @@media (max-width: 576px) {
+        .page-title
+
+    {
+        font-size: 26px;
+    }
+
+    }
+</style>

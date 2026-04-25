@@ -1,0 +1,177 @@
+﻿@model WishlistVM
+
+@Html.AntiForgeryToken()
+
+<div id="wishlist-empty-template" class="d-none">
+    <div class="wishlist-empty-state">
+        <div class="empty-icon-circle">
+            <i class="fa-solid fa-circle-exclamation"></i>
+        </div>
+        <h3 class="empty-title">Sevimlilər boşdur</h3>
+        <p class="empty-text">
+            Bəyəndiyiniz məhsulları sevimlilərə əlavə edib burada görə bilərsiniz.
+        </p>
+        <a asp-controller="Home" asp-action="Index" class="empty-home-btn">Ana səhifə</a>
+    </div>
+</div>
+
+<main>
+    <section id="wishlist">
+        <div class="w-container">
+            <nav class="breadcrumb-nav">
+                <a asp-controller="Home" asp-action="Index">Ana səhifə</a>
+                <span>»</span>
+                <p>Sevimlilərim</p>
+            </nav>
+
+            <h2 class="page-title">Sevimlilərim</h2>
+
+            <div id="wishlist-content">
+                @if (!Model.IsEmpty)
+                {
+                    <div class="products-grid">
+                        @foreach (var item in Model.Items)
+                        {
+                            <div class="item-card">
+                                <div class="card-media">
+                                    @if (item.DiscountAmount > 0)
+                                    {
+                                        <div class="discount-label">- @item.DiscountAmount.ToString("0.##") ₼</div>
+                                    }
+
+                                    <a asp-controller="ProductDetail" asp-action="Index" asp-route-slug="@item.Slug" class="image-link">
+                                        <img src="~/@item.MainImage" alt="@item.Name" draggable="false">
+                                    </a>
+                                </div>
+
+                                <div class="card-info">
+                                    <div class="rating-row">
+                                        <span class="star-rating"><i class="fa-solid fa-star"></i> @item.Rating</span>
+                                        <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> @item.ReviewCount rəy</span>
+                                    </div>
+
+                                    <a asp-controller="ProductDetail" asp-action="Index" asp-route-slug="@item.Slug" class="product-title">
+                                        @item.Name
+                                    </a>
+                                </div>
+
+                                <div class="card-footer">
+                                    <div class="price-container">
+                                        <div class="cash-price">
+                                            @if (item.OldPrice.HasValue)
+                                            {
+                                                <span class="old-price">@item.OldPrice.Value.ToString("0.##") ₼</span>
+                                            }
+                                            <span class="new-price">@item.Price.ToString("0.##") ₼</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="button-group">
+                                        @if (item.StockQuantity > 0)
+                                        {
+                                            <button class="add-to-cart-btn js-add-basket" data-product-id="@item.Id">
+                                                <i class="fa-solid fa-cart-shopping"></i>
+                                                <span>Səbətə əlavə et</span>
+                                            </button>
+                                        }
+                                        else
+                                        {
+                                            <button class="add-to-cart-btn out-of-stock-btn" type="button" disabled>
+                                                <i class="fa-solid fa-ban"></i>
+                                                <span>Stokda məhsul yoxdur</span>
+                                            </button>
+                                        }
+
+                                        <button class="add-to-fav-btn js-toggle-wishlist active" data-product-id="@item.Id" title="Sevimlilərdən sil">
+                                            <i class="fa-regular fa-heart"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                }
+                else
+                {
+                    <div class="wishlist-empty-state">
+                        <div class="empty-icon-circle">
+                            <i class="fa-solid fa-circle-exclamation"></i>
+                        </div>
+                        <h3 class="empty-title">Sevimlilər boşdur</h3>
+                        <p class="empty-text">
+                            Bəyəndiyiniz məhsulları sevimlilərə əlavə edib burada görə bilərsiniz.
+                        </p>
+                        <a asp-controller="Home" asp-action="Index" class="empty-home-btn">Ana səhifə</a>
+                    </div>
+                }
+            </div>
+        </div>
+    </section>
+</main>
+
+<style>
+    #wishlist .wishlist-empty-state {
+        min-height: 420px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        gap: 14px;
+    }
+
+    #wishlist .empty-icon-circle {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        background: #f7eded;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #ef3b3b;
+        font-size: 64px;
+    }
+
+    #wishlist .empty-title {
+        margin: 0;
+        font-weight: 700;
+        font-size: 38px;
+    }
+
+    #wishlist .empty-text {
+        margin: 0;
+        max-width: 520px;
+        color: #7a7a7a;
+        font-size: 18px;
+        line-height: 1.6;
+    }
+
+    #wishlist .empty-home-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 160px;
+        height: 52px;
+        border-radius: 16px;
+        background: #ef3b3b;
+        color: #fff;
+        font-weight: 600;
+        text-decoration: none;
+        padding: 0 24px;
+        transition: .2s ease;
+    }
+
+        #wishlist .empty-home-btn:hover {
+            background: #db2d2d;
+            color: #fff;
+        }
+
+    [data-theme="dark"] #wishlist .empty-icon-circle {
+        background: #2d2424;
+        color: #ff5b5b;
+    }
+
+    [data-theme="dark"] #wishlist .empty-text {
+        color: #b3b3b3;
+    }
+</style>

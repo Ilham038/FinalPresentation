@@ -1,0 +1,1044 @@
+2026-03-12 06:15:00 [INF] HTTP POST /Account/Register responded 200 in 112.7770 ms
+2026-03-12 06:15:21 [INF] Entered the Index page
+2026-03-12 06:15:21 [INF] HTTP GET / responded 200 in 362.6440 ms
+2026-03-12 06:15:33 [INF] HTTP GET /Account/Login responded 200 in 37.5379 ms
+2026-03-12 06:38:07 [INF] Entered the Index page
+2026-03-12 06:38:08 [INF] HTTP GET / responded 200 in 361.4947 ms
+2026-03-12 06:38:19 [INF] HTTP GET /admin responded 302 in 9.5547 ms
+2026-03-12 06:38:19 [INF] HTTP GET /Account/Login responded 200 in 82.0937 ms
+2026-03-12 06:38:19 [INF] HTTP GET /client/assets/js/login-register.js responded 304 in 3.3347 ms
+2026-03-12 06:38:28 [INF] HTTP POST /Account/Login responded 200 in 26.9320 ms
+2026-03-12 06:38:29 [INF] HTTP POST /Account/Login responded 200 in 4.8814 ms
+2026-03-12 06:38:30 [INF] HTTP POST /Account/Login responded 200 in 2.4983 ms
+2026-03-12 06:38:39 [INF] Entered the Index page
+2026-03-12 06:38:39 [INF] HTTP GET / responded 200 in 28.9386 ms
+2026-03-12 06:38:41 [INF] HTTP GET /Account/Login responded 200 in 3.6746 ms
+2026-03-12 06:38:54 [INF] HTTP GET /Account/Login responded 200 in 107.5228 ms
+2026-03-12 06:38:56 [INF] HTTP GET /Account/Login responded 200 in 14.9322 ms
+2026-03-12 06:39:02 [INF] HTTP POST /Account/Login responded 200 in 30.4706 ms
+2026-03-12 06:39:02 [INF] HTTP POST /Account/Login responded 200 in 3.3752 ms
+2026-03-12 06:39:03 [INF] HTTP POST /Account/Login responded 200 in 3.0918 ms
+2026-03-12 06:39:03 [INF] HTTP POST /Account/Login responded 200 in 2.5287 ms
+2026-03-12 06:39:03 [INF] HTTP POST /Account/Login responded 200 in 1.7433 ms
+2026-03-12 06:39:04 [INF] HTTP POST /Account/Login responded 200 in 2.0245 ms
+2026-03-12 06:39:04 [INF] HTTP POST /Account/Login responded 200 in 2.1517 ms
+2026-03-12 06:39:04 [INF] HTTP POST /Account/Login responded 200 in 2.0610 ms
+2026-03-12 06:39:04 [INF] HTTP POST /Account/Login responded 200 in 2.5242 ms
+2026-03-12 06:39:05 [INF] HTTP POST /Account/Login responded 200 in 1.8372 ms
+2026-03-12 06:39:05 [INF] HTTP POST /Account/Login responded 200 in 1.3482 ms
+2026-03-12 06:39:05 [INF] HTTP POST /Account/Login responded 200 in 2.3615 ms
+2026-03-12 06:39:15 [INF] HTTP POST /Account/Login responded 200 in 96.2669 ms
+2026-03-12 06:39:18 [INF] HTTP POST /Account/Login responded 200 in 16.5584 ms
+2026-03-12 06:39:19 [INF] HTTP POST /Account/Login responded 200 in 10.9497 ms
+2026-03-12 06:39:21 [INF] HTTP POST /Account/Login responded 200 in 2.7702 ms
+2026-03-12 06:39:40 [INF] Entered the Index page
+2026-03-12 06:39:41 [INF] HTTP GET / responded 200 in 336.6994 ms
+2026-03-12 06:40:11 [INF] HTTP GET /Account/Login responded 200 in 68.9852 ms
+2026-03-12 06:40:12 [INF] HTTP POST /Account/Login responded 200 in 28.3891 ms
+2026-03-12 06:40:14 [INF] HTTP GET /Account/Login responded 200 in 4.7487 ms
+2026-03-12 06:40:18 [WRN] 404 Not Found. Path: /Account/admin
+2026-03-12 06:40:18 [INF] HTTP GET /Account/admin responded 404 in 16.9574 ms
+2026-03-12 06:40:21 [INF] Entered the Index page
+2026-03-12 06:40:21 [INF] HTTP GET / responded 200 in 25.2866 ms
+2026-03-12 06:40:25 [INF] HTTP GET /admin responded 302 in 5.3338 ms
+2026-03-12 06:40:25 [INF] HTTP GET /Account/Login responded 200 in 8.5497 ms
+2026-03-12 06:40:27 [INF] HTTP POST /Account/Login responded 200 in 3.5909 ms
+2026-03-12 06:40:27 [INF] HTTP POST /Account/Login responded 200 in 2.2915 ms
+2026-03-12 06:40:27 [INF] HTTP POST /Account/Login responded 200 in 1.9159 ms
+2026-03-12 06:40:28 [INF] HTTP POST /Account/Login responded 200 in 2.4657 ms
+2026-03-12 06:40:28 [INF] HTTP POST /Account/Login responded 200 in 2.8375 ms
+2026-03-12 06:40:28 [INF] HTTP POST /Account/Login responded 200 in 2.7321 ms
+2026-03-12 06:40:28 [INF] HTTP POST /Account/Login responded 200 in 1.8842 ms
+2026-03-12 06:40:29 [INF] HTTP POST /Account/Login responded 200 in 2.0618 ms
+2026-03-12 06:40:29 [INF] HTTP POST /Account/Login responded 200 in 3.4063 ms
+2026-03-12 06:40:29 [INF] HTTP POST /Account/Login responded 200 in 2.8763 ms
+2026-03-12 06:41:23 [INF] Entered the Index page
+2026-03-12 06:41:23 [INF] HTTP GET / responded 200 in 402.3972 ms
+2026-03-12 06:41:26 [INF] HTTP GET /Account/Login responded 200 in 45.3898 ms
+2026-03-12 06:41:28 [INF] HTTP POST /Account/Login responded 200 in 32.1511 ms
+2026-03-12 06:41:29 [INF] HTTP POST /Account/Login responded 200 in 4.5699 ms
+2026-03-12 06:41:29 [INF] HTTP POST /Account/Login responded 200 in 2.8223 ms
+2026-03-12 06:41:29 [INF] HTTP POST /Account/Login responded 200 in 3.1722 ms
+2026-03-12 06:41:29 [INF] HTTP POST /Account/Login responded 200 in 3.0828 ms
+2026-03-12 06:41:32 [INF] HTTP POST /Account/Login responded 200 in 19.1403 ms
+2026-03-12 06:41:49 [INF] HTTP GET /Account/register responded 200 in 22.5128 ms
+2026-03-12 06:41:52 [INF] HTTP POST /Account/Register responded 200 in 7.7533 ms
+2026-03-12 06:42:45 [INF] Entered the Index page
+2026-03-12 06:42:46 [INF] HTTP GET / responded 200 in 371.3925 ms
+2026-03-12 06:42:48 [INF] HTTP GET /Account/Login responded 200 in 59.8376 ms
+2026-03-12 06:42:51 [INF] HTTP POST /Account/Login responded 200 in 42.7881 ms
+2026-03-12 06:43:09 [INF] HTTP GET /Account/register responded 200 in 21.1352 ms
+2026-03-12 06:43:58 [ERR] Email send failed. To: ilhamsamedov111@gmail.com
+MailKit.Security.AuthenticationException: 535: 5.7.8 Username and Password not accepted. For more information, go to
+5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-439fe22529csm3576980f8f.31 - gsmtp
+ ---> MailKit.Net.Smtp.SmtpCommandException: 5.7.8 Username and Password not accepted. For more information, go to
+5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-439fe22529csm3576980f8f.31 - gsmtp
+   --- End of inner exception stack trace ---
+   at MailKit.Net.Smtp.SmtpClient.AuthenticateAsync(Encoding encoding, ICredentials credentials, CancellationToken cancellationToken)
+   at BakuElectronicsApp.Services.EmailService.SendAsync(String toEmail, String subject, String body) in C:\Users\ASUS\OneDrive\Desktop\CodeAcademy\FinalProject\FinalMvcProject\BakuElectronicsMVC\BakuElectronicsApp\Services\EmailService.cs:line 45
+2026-03-12 06:43:58 [ERR] Exception occurred: 535: 5.7.8 Username and Password not accepted. For more information, go to
+5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-439fe22529csm3576980f8f.31 - gsmtp
+MailKit.Security.AuthenticationException: 535: 5.7.8 Username and Password not accepted. For more information, go to
+5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-439fe22529csm3576980f8f.31 - gsmtp
+ ---> MailKit.Net.Smtp.SmtpCommandException: 5.7.8 Username and Password not accepted. For more information, go to
+5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-439fe22529csm3576980f8f.31 - gsmtp
+   --- End of inner exception stack trace ---
+   at MailKit.Net.Smtp.SmtpClient.AuthenticateAsync(Encoding encoding, ICredentials credentials, CancellationToken cancellationToken)
+   at BakuElectronicsApp.Services.EmailService.SendAsync(String toEmail, String subject, String body) in C:\Users\ASUS\OneDrive\Desktop\CodeAcademy\FinalProject\FinalMvcProject\BakuElectronicsMVC\BakuElectronicsApp\Services\EmailService.cs:line 45
+   at BakuElectronicsApp.Controllers.AccountController.Register(RegisterVM model) in C:\Users\ASUS\OneDrive\Desktop\CodeAcademy\FinalProject\FinalMvcProject\BakuElectronicsMVC\BakuElectronicsApp\Controllers\AccountController.cs:line 96
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at BakuElectronicsApp.Middlewares.GlobalExceptionHandlerMiddleware.InvokeAsync(HttpContext context) in C:\Users\ASUS\OneDrive\Desktop\CodeAcademy\FinalProject\FinalMvcProject\BakuElectronicsMVC\BakuElectronicsApp\Middlewares\GlobalExceptionHandlerMiddleware.cs:line 20
+2026-03-12 06:43:58 [INF] HTTP POST /Account/Register responded 302 in 3105.5794 ms
+2026-03-12 06:43:58 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-12 06:43:58 [INF] HTTP GET /Error/500 responded 200 in 7.9916 ms
+2026-03-12 06:58:07 [INF] HTTP GET /Account/register responded 200 in 3.0206 ms
+2026-03-12 06:58:34 [INF] HTTP POST /Account/Register responded 200 in 47.8846 ms
+2026-03-12 06:58:34 [INF] HTTP GET /client/assets/js/login-register.js responded 304 in 2.5989 ms
+2026-03-12 10:15:15 [INF] Entered the Index page
+2026-03-12 10:15:16 [INF] HTTP GET / responded 200 in 723.4597 ms
+2026-03-12 10:15:16 [INF] HTTP GET /client/assets/css/shop-map.css responded 304 in 2.2773 ms
+2026-03-12 10:15:16 [INF] HTTP GET /client/assets/css/about.css responded 304 in 2.5636 ms
+2026-03-12 10:15:16 [INF] HTTP GET /client/assets/css/installment.css responded 304 in 2.2713 ms
+2026-03-12 10:15:16 [INF] HTTP GET /client/assets/css/product-details.css responded 304 in 2.6989 ms
+2026-03-12 10:15:16 [INF] HTTP GET /client/assets/css/wish.css responded 304 in 2.9846 ms
+2026-03-12 10:15:16 [INF] HTTP GET /client/assets/css/guarantee.css responded 304 in 2.9158 ms
+2026-03-12 10:15:16 [INF] HTTP GET /client/assets/css/style.css responded 304 in 3.1154 ms
+2026-03-12 10:15:16 [INF] HTTP GET /client/assets/css/news-detail.css responded 304 in 3.1113 ms
+2026-03-12 10:15:16 [INF] HTTP GET /client/assets/css/delivery-payment.css responded 304 in 2.9733 ms
+2026-03-12 10:15:16 [INF] HTTP GET /client/assets/css/campaigns.css responded 304 in 2.7028 ms
+2026-03-12 10:15:16 [INF] HTTP GET /client/assets/css/news.css responded 304 in 2.4490 ms
+2026-03-12 10:15:16 [INF] HTTP GET /client/assets/css/product-pages.css responded 304 in 3.2782 ms
+2026-03-12 10:15:16 [INF] HTTP GET /client/assets/css/shops.css responded 304 in 0.3056 ms
+2026-03-12 10:15:16 [INF] HTTP GET /client/assets/css/basket.css responded 304 in 0.2290 ms
+2026-03-12 10:15:16 [INF] HTTP GET /client/assets/css/customerCard.css responded 304 in 0.1561 ms
+2026-03-12 10:15:16 [INF] HTTP GET /client/assets/css/byr-protection.css responded 304 in 0.1839 ms
+2026-03-12 10:15:16 [INF] HTTP GET /client/assets/css/partners.css responded 304 in 0.1656 ms
+2026-03-12 10:15:16 [INF] HTTP GET /client/assets/css/corporate.css responded 304 in 0.2562 ms
+2026-03-12 10:15:16 [INF] HTTP GET /uploads/sliders/42084065-7248-4f8b-9802-4d557358f8df-Samsung_Galaxy_Buds4_pro.jfif responded 304 in 0.2050 ms
+2026-03-12 10:15:16 [INF] HTTP GET /uploads/sliders/55a15f7f-3707-4e62-ba1a-3b57d778207a-dark-flash-923x520.jpg responded 304 in 0.2049 ms
+2026-03-12 10:15:16 [INF] HTTP GET /uploads/sliders/192dbbbb-21cf-4f86-b2f2-2d09302a70d8-iphone-air-923x520.jpg responded 304 in 0.1994 ms
+2026-03-12 10:15:16 [INF] HTTP GET /uploads/sliders/0d130d9d-a44a-415c-a32e-c04d921b47cb-whatsapp-channel-923x520.jpg responded 304 in 0.1369 ms
+2026-03-12 10:15:16 [INF] HTTP GET /uploads/sliders/113c9341-2aca-49d8-a391-9d538720d31a-DellNoutbuk-923_x_520.jpg responded 304 in 0.1161 ms
+2026-03-12 10:15:16 [INF] HTTP GET /uploads/campaigns/f0c27e84-3b40-4cb3-85d1-3ac9d416706a-923-x-5201 outlet.png responded 304 in 0.4969 ms
+2026-03-12 10:15:16 [INF] HTTP GET /uploads/campaigns/3977d2d4-728d-4578-b999-7077413298f4-923_x_5201asus.jpg responded 304 in 0.1385 ms
+2026-03-12 10:15:16 [INF] HTTP GET /uploads/infocards/cf57106a-d0fd-430a-95ec-20fc47151463-endirimli-qiymeti-6ay.svg responded 304 in 0.1491 ms
+2026-03-12 10:15:16 [INF] HTTP GET /uploads/campaigns/d9d936e1-05a9-4623-814f-c35b1c93ea18-ss-orucluq-923x520_1.jpg responded 304 in 0.4799 ms
+2026-03-12 10:15:16 [INF] HTTP GET /uploads/infocards/abf13137-f0d8-4a0f-9ec0-df5b2aca2b3f-arxayin-al.svg responded 304 in 0.1563 ms
+2026-03-12 10:15:16 [INF] HTTP GET /uploads/infocards/51d7ee5d-ca71-44f6-83db-d796377c5611-odenis-rahatligi.svg responded 304 in 0.3247 ms
+2026-03-12 10:15:16 [INF] HTTP GET /uploads/youtube/1fdc66f3-acfc-4ed6-bc3a-c11f79d91ab9-TV_Samsung_OLED_S95F.jpg responded 304 in 0.1205 ms
+2026-03-12 10:15:16 [INF] HTTP GET /uploads/infocards/e704a41f-ac6a-4fa3-867d-7b8ab62af038-suretli-catdirilma.svg responded 304 in 0.1520 ms
+2026-03-12 10:15:16 [INF] HTTP GET /uploads/youtube/4467209b-a9a1-40b8-98ea-da44646e55d9-Notbuk_Asus_ROG_STRIX_G16.jpg responded 304 in 0.3586 ms
+2026-03-12 10:15:16 [INF] HTTP GET /client/assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp responded 304 in 0.2101 ms
+2026-03-12 10:15:16 [INF] HTTP GET /uploads/youtube/b9fb36d4-6f2d-4f68-bd23-d11dba0f3e6d-Soyuducu_Samsung_Bespoke_AI.jpg responded 304 in 0.2005 ms
+2026-03-12 10:15:16 [INF] HTTP GET /client/assets/images/inhalyator/inhalyator-main.webp responded 304 in 0.2307 ms
+2026-03-12 10:15:16 [INF] HTTP GET /client/assets/images/Sony_PlayStation_5_Slim_Blue-Ray_with_FC26_PS5SLIMFC26.webp responded 304 in 0.2062 ms
+2026-03-12 10:15:16 [INF] HTTP GET /client/assets/images/blogs/ipad-modelleri-ve-qiymetleri.png responded 304 in 0.1473 ms
+2026-03-12 10:15:16 [INF] HTTP GET /client/assets/images/blogs/televizorlar-2026.png responded 304 in 0.1582 ms
+2026-03-12 10:15:16 [INF] HTTP GET /uploads/brands/269bb205-2427-4b7d-9895-bccbca9ec152-TTEC.jpg responded 304 in 0.2037 ms
+2026-03-12 10:15:16 [INF] HTTP GET /uploads/brands/58397432-fd6c-4749-a824-21ac7b15e615-Sony.jpg responded 304 in 0.1865 ms
+2026-03-12 10:15:16 [INF] HTTP GET /uploads/brands/489842e8-14e6-4c5f-ac61-38f82269f6c2-Samsung-Symbol.png responded 304 in 0.1069 ms
+2026-03-12 10:15:16 [INF] HTTP GET /uploads/brands/baacd69d-68a9-40a8-b616-b21785d25d57-Moulinex.jpg responded 304 in 0.1708 ms
+2026-03-12 10:15:16 [INF] HTTP GET /uploads/brands/f92d04ce-4452-4b96-999f-0bee460dbf28-midea.jpg responded 304 in 0.1571 ms
+2026-03-12 10:15:16 [INF] HTTP GET /uploads/brands/dbc58499-6781-4127-a076-f44c32ad5bd0-Karcher-Logo.png responded 304 in 0.1844 ms
+2026-03-12 10:15:16 [INF] HTTP GET /uploads/brands/8cdd6c9b-00bf-4541-8ad2-c9b4cc488913-delonghi.jpg responded 304 in 0.1882 ms
+2026-03-12 10:15:16 [INF] HTTP GET /uploads/brands/39f22995-df88-4df0-96fe-789db8565a3d-bosch.jpg responded 304 in 0.2550 ms
+2026-03-12 10:15:16 [INF] HTTP GET /uploads/brands/b3a115fe-270a-4c93-a11e-d260c7dea538-apple.jpg responded 304 in 0.2625 ms
+2026-03-12 10:15:18 [INF] HTTP GET /Account/Login responded 200 in 112.7965 ms
+2026-03-12 10:15:18 [INF] HTTP GET /client/assets/js/login-register.js responded 200 in 3.9307 ms
+2026-03-12 10:15:18 [INF] HTTP GET /client/assets/css/login.css responded 200 in 7.8047 ms
+2026-03-12 10:15:18 [INF] HTTP GET /client/assets/css/register.css responded 200 in 5.8067 ms
+2026-03-12 10:15:18 [INF] HTTP GET /client/assets/images/reg-log pic.png responded 200 in 120.3337 ms
+2026-03-12 10:15:31 [INF] HTTP GET /Account/register responded 200 in 32.6381 ms
+2026-03-12 10:15:34 [INF] HTTP POST /Account/Register responded 200 in 22.4175 ms
+2026-03-12 10:15:38 [INF] HTTP POST /Account/Register responded 200 in 3.6582 ms
+2026-03-12 10:15:45 [INF] HTTP POST /Account/Register responded 200 in 2.1944 ms
+2026-03-12 10:15:59 [INF] HTTP POST /Account/Register responded 200 in 1.8631 ms
+2026-03-12 10:16:19 [INF] Entered the Index page
+2026-03-12 10:16:19 [INF] HTTP GET / responded 200 in 35.5759 ms
+2026-03-12 10:16:36 [INF] Entered the Index page
+2026-03-12 10:16:37 [INF] HTTP GET / responded 200 in 350.0781 ms
+2026-03-12 10:16:37 [INF] HTTP GET /client/assets/css/shops.css responded 304 in 1.8030 ms
+2026-03-12 10:16:37 [INF] HTTP GET /client/assets/css/shop-map.css responded 304 in 0.3644 ms
+2026-03-12 10:16:37 [INF] HTTP GET /client/assets/css/style.css responded 304 in 2.6524 ms
+2026-03-12 10:16:37 [INF] HTTP GET /client/assets/css/campaigns.css responded 304 in 2.0867 ms
+2026-03-12 10:16:37 [INF] HTTP GET /client/assets/css/corporate.css responded 304 in 2.3214 ms
+2026-03-12 10:16:37 [INF] HTTP GET /client/assets/css/partners.css responded 304 in 0.1522 ms
+2026-03-12 10:16:37 [INF] HTTP GET /client/assets/css/byr-protection.css responded 304 in 0.1399 ms
+2026-03-12 10:16:37 [INF] HTTP GET /client/assets/css/customerCard.css responded 304 in 0.2890 ms
+2026-03-12 10:16:37 [INF] HTTP GET /client/assets/css/news.css responded 304 in 0.1610 ms
+2026-03-12 10:16:37 [INF] HTTP GET /client/assets/css/guarantee.css responded 304 in 0.5205 ms
+2026-03-12 10:16:37 [INF] HTTP GET /client/assets/css/about.css responded 304 in 0.2521 ms
+2026-03-12 10:16:37 [INF] HTTP GET /client/assets/css/basket.css responded 304 in 0.1684 ms
+2026-03-12 10:16:37 [INF] HTTP GET /client/assets/css/delivery-payment.css responded 304 in 0.2029 ms
+2026-03-12 10:16:37 [INF] HTTP GET /client/assets/css/installment.css responded 304 in 0.2329 ms
+2026-03-12 10:16:37 [INF] HTTP GET /client/assets/css/news-detail.css responded 304 in 0.1944 ms
+2026-03-12 10:16:37 [INF] HTTP GET /client/assets/css/wish.css responded 304 in 0.1957 ms
+2026-03-12 10:16:37 [INF] HTTP GET /client/assets/css/product-details.css responded 304 in 0.2335 ms
+2026-03-12 10:16:37 [INF] HTTP GET /client/assets/css/product-pages.css responded 304 in 0.2073 ms
+2026-03-12 10:19:22 [INF] Entered the Index page
+2026-03-12 10:19:22 [INF] HTTP GET / responded 200 in 282.3349 ms
+2026-03-12 10:19:29 [INF] Entered the Index page
+2026-03-12 10:19:29 [INF] HTTP GET / responded 200 in 287.3787 ms
+2026-03-12 10:19:55 [INF] Entered the Index page
+2026-03-12 10:19:55 [INF] HTTP GET / responded 200 in 280.5967 ms
+2026-03-12 10:21:21 [INF] Entered the Index page
+2026-03-12 10:21:21 [INF] HTTP GET / responded 200 in 363.7036 ms
+2026-03-12 10:21:26 [INF] HTTP GET /Account/Login responded 200 in 71.3640 ms
+2026-03-12 10:21:26 [INF] HTTP GET /client/assets/js/login-register.js responded 304 in 2.4127 ms
+2026-03-12 10:21:26 [INF] HTTP GET /client/assets/css/register.css responded 304 in 2.2838 ms
+2026-03-12 10:21:26 [INF] HTTP GET /client/assets/css/login.css responded 304 in 2.4845 ms
+2026-03-12 10:31:52 [INF] Entered the Index page
+2026-03-12 10:31:53 [INF] HTTP GET / responded 200 in 289.5018 ms
+2026-03-12 10:31:56 [INF] Entered the Index page
+2026-03-12 10:31:57 [INF] HTTP GET / responded 200 in 316.4705 ms
+2026-03-12 10:37:03 [INF] Entered the Index page
+2026-03-12 10:37:03 [INF] HTTP GET / responded 200 in 300.7921 ms
+2026-03-12 10:38:22 [INF] Entered the Index page
+2026-03-12 10:38:23 [INF] HTTP GET / responded 200 in 329.4503 ms
+2026-03-12 10:40:05 [INF] Entered the Index page
+2026-03-12 10:40:05 [INF] HTTP GET / responded 200 in 291.9506 ms
+2026-03-12 10:40:25 [INF] Entered the Index page
+2026-03-12 10:40:25 [INF] HTTP GET / responded 200 in 318.7710 ms
+2026-03-12 10:52:15 [INF] Entered the Index page
+2026-03-12 10:52:15 [INF] HTTP GET / responded 200 in 320.1577 ms
+2026-03-12 11:13:56 [INF] Entered the Index page
+2026-03-12 11:13:56 [INF] HTTP GET / responded 200 in 319.3940 ms
+2026-03-12 11:18:16 [INF] Entered the Index page
+2026-03-12 11:18:17 [INF] HTTP GET / responded 200 in 380.8211 ms
+2026-03-12 11:18:22 [INF] HTTP GET /Account/Login responded 200 in 73.6386 ms
+2026-03-12 11:18:22 [INF] HTTP GET /client/assets/js/login-register.js responded 304 in 2.9404 ms
+2026-03-12 11:18:27 [INF] HTTP GET /admin responded 302 in 7.9923 ms
+2026-03-12 11:18:27 [INF] HTTP GET /Account/Login responded 200 in 13.8030 ms
+2026-03-12 11:18:41 [INF] HTTP GET /Account/register responded 200 in 19.1105 ms
+2026-03-12 11:19:13 [ERR] Email send failed. To: ilhamsamedov111@gmail.com
+MailKit.Security.AuthenticationException: 535: 5.7.8 Username and Password not accepted. For more information, go to
+5.7.8  https://support.google.com/mail/?p=BadCredentials a640c23a62f3a-b972de08c80sm108332866b.12 - gsmtp
+ ---> MailKit.Net.Smtp.SmtpCommandException: 5.7.8 Username and Password not accepted. For more information, go to
+5.7.8  https://support.google.com/mail/?p=BadCredentials a640c23a62f3a-b972de08c80sm108332866b.12 - gsmtp
+   --- End of inner exception stack trace ---
+   at MailKit.Net.Smtp.SmtpClient.AuthenticateAsync(Encoding encoding, ICredentials credentials, CancellationToken cancellationToken)
+   at BakuElectronicsApp.Services.EmailService.SendAsync(String toEmail, String subject, String body) in C:\Users\ASUS\OneDrive\Desktop\CodeAcademy\FinalProject\FinalMvcProject\BakuElectronicsMVC\BakuElectronicsApp\Services\EmailService.cs:line 52
+2026-03-12 11:19:14 [INF] HTTP POST /Account/Register responded 200 in 3820.5868 ms
+2026-03-12 11:19:57 [ERR] Email send failed. To: samedovilham111@gmail.com
+MailKit.Security.AuthenticationException: 535: 5.7.8 Username and Password not accepted. For more information, go to
+5.7.8  https://support.google.com/mail/?p=BadCredentials 4fb4d7f45d1cf-66350d6fe24sm352425a12.29 - gsmtp
+ ---> MailKit.Net.Smtp.SmtpCommandException: 5.7.8 Username and Password not accepted. For more information, go to
+5.7.8  https://support.google.com/mail/?p=BadCredentials 4fb4d7f45d1cf-66350d6fe24sm352425a12.29 - gsmtp
+   --- End of inner exception stack trace ---
+   at MailKit.Net.Smtp.SmtpClient.AuthenticateAsync(Encoding encoding, ICredentials credentials, CancellationToken cancellationToken)
+   at BakuElectronicsApp.Services.EmailService.SendAsync(String toEmail, String subject, String body) in C:\Users\ASUS\OneDrive\Desktop\CodeAcademy\FinalProject\FinalMvcProject\BakuElectronicsMVC\BakuElectronicsApp\Services\EmailService.cs:line 52
+2026-03-12 11:19:57 [INF] HTTP POST /Account/Register responded 200 in 1948.2859 ms
+2026-03-12 11:25:51 [INF] Entered the Index page
+2026-03-12 11:25:51 [INF] HTTP GET / responded 200 in 318.5329 ms
+2026-03-12 11:25:54 [INF] HTTP GET /Account/Login responded 200 in 68.7501 ms
+2026-03-12 11:26:02 [INF] HTTP GET /Account/register responded 200 in 28.9189 ms
+2026-03-12 11:27:11 [INF] HTTP POST /Account/Register responded 302 in 2945.7333 ms
+2026-03-12 11:27:11 [INF] HTTP GET /Account/RegisterConfirmation responded 200 in 6.4142 ms
+2026-03-12 11:27:32 [INF] Entered the Index page
+2026-03-12 11:27:32 [INF] HTTP GET / responded 200 in 24.1660 ms
+2026-03-12 11:27:34 [INF] HTTP GET /Account/Login responded 200 in 2.2347 ms
+2026-03-12 11:27:36 [INF] HTTP POST /Account/Login responded 200 in 12.7452 ms
+2026-03-12 11:27:51 [INF] HTTP GET /Account/ConfirmEmail responded 200 in 27.2193 ms
+2026-03-12 11:27:52 [INF] HTTP GET /client/assets/js/login-register.js responded 304 in 2.0570 ms
+2026-03-12 11:27:53 [INF] HTTP GET /Account/Login responded 200 in 2.9216 ms
+2026-03-12 11:27:59 [INF] HTTP POST /Account/Login responded 302 in 136.3735 ms
+2026-03-12 11:27:59 [INF] Entered the Index page
+2026-03-12 11:27:59 [INF] HTTP GET / responded 200 in 18.3492 ms
+2026-03-12 11:28:05 [INF] HTTP GET /Profile responded 200 in 8.9766 ms
+2026-03-12 11:28:21 [INF] HTTP GET /admin responded 302 in 5.5825 ms
+2026-03-12 11:28:21 [WRN] 403 Forbidden. İstfadəçi icazəsiz yerə girməyə çalışdı. Path: /Error/403
+2026-03-12 11:28:21 [INF] HTTP GET /Error/403 responded 200 in 30.3379 ms
+2026-03-12 11:28:27 [INF] HTTP GET /admin responded 302 in 2.5134 ms
+2026-03-12 11:28:27 [WRN] 403 Forbidden. İstfadəçi icazəsiz yerə girməyə çalışdı. Path: /Error/403
+2026-03-12 11:28:27 [INF] HTTP GET /Error/403 responded 200 in 4.4816 ms
+2026-03-12 11:28:37 [WRN] 404 Not Found. Path: /dashboard
+2026-03-12 11:28:37 [INF] HTTP GET /dashboard responded 404 in 13.5496 ms
+2026-03-12 11:28:41 [INF] Entered the Index page
+2026-03-12 11:28:41 [INF] HTTP GET / responded 200 in 12.5150 ms
+2026-03-12 11:28:46 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-12 11:28:46 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 6.6213 ms
+2026-03-12 11:28:46 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-12 11:28:46 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 3.8316 ms
+2026-03-12 11:28:46 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-12 11:28:46 [INF] HTTP GET /client/assets/css/product-pages.css.map responded 200 in 22.7067 ms
+2026-03-12 11:28:46 [INF] HTTP GET /client/assets/css/guarantee.css.map responded 200 in 23.8842 ms
+2026-03-12 11:28:46 [INF] HTTP GET /client/assets/css/shops.css.map responded 200 in 24.3459 ms
+2026-03-12 11:28:46 [INF] HTTP GET /client/assets/css/corporate.css.map responded 200 in 25.0303 ms
+2026-03-12 11:28:46 [INF] HTTP GET /client/assets/css/basket.css.map responded 200 in 28.7050 ms
+2026-03-12 11:28:46 [INF] HTTP GET /client/assets/css/campaigns.css.map responded 200 in 31.8236 ms
+2026-03-12 11:28:46 [INF] HTTP GET /client/assets/css/product-details.css.map responded 200 in 28.2065 ms
+2026-03-12 11:28:46 [INF] HTTP GET /client/assets/css/news.css.map responded 200 in 17.2600 ms
+2026-03-12 11:28:46 [INF] HTTP GET /client/assets/css/delivery-payment.css.map responded 200 in 15.6825 ms
+2026-03-12 11:28:46 [INF] HTTP GET /client/assets/css/partners.css.map responded 200 in 19.4512 ms
+2026-03-12 11:28:46 [INF] HTTP GET /client/assets/css/style.css.map responded 200 in 33.2802 ms
+2026-03-12 11:28:46 [INF] HTTP GET /client/assets/css/customerCard.css.map responded 200 in 12.3786 ms
+2026-03-12 11:28:46 [INF] HTTP GET /client/assets/css/wish.css.map responded 200 in 12.5165 ms
+2026-03-12 11:28:46 [INF] HTTP GET /client/assets/css/installment.css.map responded 200 in 12.7957 ms
+2026-03-12 11:28:46 [INF] HTTP GET /client/assets/css/shop-map.css.map responded 200 in 13.1180 ms
+2026-03-12 11:28:46 [INF] HTTP GET /client/assets/css/about.css.map responded 200 in 26.0787 ms
+2026-03-12 11:28:46 [INF] HTTP GET /client/assets/css/news-detail.css.map responded 200 in 17.0221 ms
+2026-03-12 11:28:46 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 18.8780 ms
+2026-03-12 11:28:46 [INF] HTTP GET /client/assets/css/byr-protection.css.map responded 200 in 23.9176 ms
+2026-03-12 11:28:54 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-12 11:28:54 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 5.0594 ms
+2026-03-12 11:28:54 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-12 11:28:54 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-12 11:28:54 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 5.1480 ms
+2026-03-12 11:28:54 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 4.5793 ms
+2026-03-12 11:29:00 [INF] HTTP GET /Profile responded 200 in 3.2461 ms
+2026-03-12 11:29:00 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-12 11:29:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 5.2198 ms
+2026-03-12 11:29:00 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-12 11:29:00 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 4.1507 ms
+2026-03-12 11:29:00 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-12 11:29:00 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 5.4893 ms
+2026-03-12 11:29:04 [INF] HTTP GET /Account/Logout responded 302 in 9.5179 ms
+2026-03-12 11:29:04 [INF] Entered the Index page
+2026-03-12 11:29:04 [INF] HTTP GET / responded 200 in 9.7507 ms
+2026-03-12 11:29:04 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-12 11:29:04 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 2.9275 ms
+2026-03-12 11:29:04 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-12 11:29:04 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 2.3318 ms
+2026-03-12 11:29:04 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-12 11:29:04 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 3.3134 ms
+2026-03-12 11:29:07 [INF] HTTP GET /Account/Login responded 200 in 1.6957 ms
+2026-03-12 11:29:12 [INF] Entered the Index page
+2026-03-12 11:29:12 [INF] HTTP GET / responded 200 in 5.7995 ms
+2026-03-12 11:29:13 [INF] HTTP GET /Account/Login responded 200 in 1.2451 ms
+2026-03-12 11:29:17 [INF] HTTP POST /Account/Login responded 302 in 75.8217 ms
+2026-03-12 11:29:17 [INF] Entered the Index page
+2026-03-12 11:29:17 [INF] HTTP GET / responded 200 in 6.4382 ms
+2026-03-12 11:29:22 [INF] Entered the Index page
+2026-03-12 11:29:22 [INF] HTTP GET / responded 200 in 13.2425 ms
+2026-03-12 11:29:22 [INF] Entered the Index page
+2026-03-12 11:29:22 [INF] HTTP GET / responded 200 in 6.1298 ms
+2026-03-12 11:29:23 [INF] Entered the Index page
+2026-03-12 11:29:23 [INF] HTTP GET / responded 200 in 7.5390 ms
+2026-03-12 11:29:23 [INF] Entered the Index page
+2026-03-12 11:29:23 [INF] HTTP GET / responded 200 in 7.0960 ms
+2026-03-12 11:29:23 [INF] Entered the Index page
+2026-03-12 11:29:23 [INF] HTTP GET / responded 200 in 7.2231 ms
+2026-03-12 11:29:23 [INF] Entered the Index page
+2026-03-12 11:29:23 [INF] HTTP GET / responded 200 in 7.3072 ms
+2026-03-12 11:29:23 [INF] Entered the Index page
+2026-03-12 11:29:23 [INF] HTTP GET / responded 200 in 7.3374 ms
+2026-03-12 11:29:24 [INF] Entered the Index page
+2026-03-12 11:29:24 [INF] HTTP GET / responded 200 in 6.7779 ms
+2026-03-12 11:29:24 [INF] Entered the Index page
+2026-03-12 11:29:24 [INF] HTTP GET / responded 200 in 6.2491 ms
+2026-03-12 11:29:33 [INF] Entered the Index page
+2026-03-12 11:29:33 [INF] HTTP GET / responded 200 in 325.7114 ms
+2026-03-12 11:29:39 [INF] HTTP GET /Profile responded 200 in 29.2373 ms
+2026-03-12 11:29:42 [INF] Entered the Index page
+2026-03-12 11:29:42 [INF] HTTP GET / responded 200 in 27.8329 ms
+2026-03-12 11:29:44 [INF] HTTP GET /Profile responded 200 in 5.9305 ms
+2026-03-12 11:29:48 [INF] HTTP GET /Profile responded 200 in 4.4208 ms
+2026-03-12 11:29:51 [INF] Entered the Index page
+2026-03-12 11:29:52 [INF] HTTP GET / responded 200 in 13.7552 ms
+2026-03-12 11:29:55 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-12 11:29:55 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-12 11:29:55 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 18.8992 ms
+2026-03-12 11:29:55 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 54.4608 ms
+2026-03-12 11:29:55 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-12 11:29:55 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 5.9166 ms
+2026-03-12 11:30:01 [INF] HTTP GET /Profile responded 200 in 4.2867 ms
+2026-03-12 11:30:01 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-12 11:30:01 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 4.4534 ms
+2026-03-12 11:30:01 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-12 11:30:01 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-12 11:30:01 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 5.4464 ms
+2026-03-12 11:30:01 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 5.8342 ms
+2026-03-12 11:30:08 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-12 11:30:08 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 4.7480 ms
+2026-03-12 11:30:08 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-12 11:30:08 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 3.7712 ms
+2026-03-12 11:30:08 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-12 11:30:08 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 4.8983 ms
+2026-03-12 11:30:27 [INF] HTTP GET /admin responded 302 in 3.7929 ms
+2026-03-12 11:30:27 [WRN] 403 Forbidden. İstfadəçi icazəsiz yerə girməyə çalışdı. Path: /Error/403
+2026-03-12 11:30:27 [INF] HTTP GET /Error/403 responded 200 in 31.5866 ms
+2026-03-12 11:32:56 [WRN] 403 Forbidden. İstfadəçi icazəsiz yerə girməyə çalışdı. Path: /Error/403
+2026-03-12 11:32:56 [INF] HTTP GET /Error/403 responded 200 in 5.1467 ms
+2026-03-12 11:33:02 [INF] HTTP GET /admin responded 302 in 0.8162 ms
+2026-03-12 11:33:02 [WRN] 403 Forbidden. İstfadəçi icazəsiz yerə girməyə çalışdı. Path: /Error/403
+2026-03-12 11:33:02 [INF] HTTP GET /Error/403 responded 200 in 4.1185 ms
+2026-03-12 11:34:20 [WRN] 403 Forbidden. İstfadəçi icazəsiz yerə girməyə çalışdı. Path: /Error/403
+2026-03-12 11:34:20 [INF] HTTP GET /Error/403 responded 200 in 197.2666 ms
+2026-03-12 11:34:24 [INF] HTTP GET /admin responded 302 in 11.3226 ms
+2026-03-12 11:34:24 [WRN] 403 Forbidden. İstfadəçi icazəsiz yerə girməyə çalışdı. Path: /Error/403
+2026-03-12 11:34:24 [INF] HTTP GET /Error/403 responded 200 in 30.4415 ms
+2026-03-12 11:34:30 [INF] HTTP GET /admin responded 302 in 3.4029 ms
+2026-03-12 11:34:30 [WRN] 403 Forbidden. İstfadəçi icazəsiz yerə girməyə çalışdı. Path: /Error/403
+2026-03-12 11:34:30 [INF] HTTP GET /Error/403 responded 200 in 8.1402 ms
+2026-03-12 11:46:12 [INF] Entered the Index page
+2026-03-12 11:46:13 [INF] HTTP GET / responded 200 in 335.7393 ms
+2026-03-12 11:46:22 [INF] HTTP GET /admin responded 302 in 11.4147 ms
+2026-03-12 11:46:22 [WRN] 403 Forbidden. İstfadəçi icazəsiz yerə girməyə çalışdı. Path: /Error/403
+2026-03-12 11:46:22 [INF] HTTP GET /Error/403 responded 200 in 82.1225 ms
+2026-03-12 11:47:43 [WRN] 403 Forbidden. İstfadəçi icazəsiz yerə girməyə çalışdı. Path: /Error/403
+2026-03-12 11:47:43 [INF] HTTP GET /Error/403 responded 200 in 209.3039 ms
+2026-03-12 11:50:06 [WRN] 403 Forbidden. İstfadəçi icazəsiz yerə girməyə çalışdı. Path: /Error/403
+2026-03-12 11:50:06 [INF] HTTP GET /Error/403 responded 200 in 191.4691 ms
+2026-03-12 11:50:15 [INF] HTTP GET /admin responded 302 in 11.1387 ms
+2026-03-12 11:50:15 [WRN] 403 Forbidden. İstfadəçi icazəsiz yerə girməyə çalışdı. Path: /Error/403
+2026-03-12 11:50:15 [INF] HTTP GET /Error/403 responded 200 in 34.3852 ms
+2026-03-12 11:50:21 [INF] HTTP GET /Account/Logout responded 302 in 11.9783 ms
+2026-03-12 11:50:21 [INF] Entered the Index page
+2026-03-12 11:50:21 [INF] HTTP GET / responded 200 in 217.5067 ms
+2026-03-12 11:53:18 [ERR] An error occurred using the connection to database 'BakuElectronicsDb' on server 'DESKTOP-BMILQTH\SQLEXPRESS'.
+2026-03-12 11:53:18 [ERR] An exception occurred while iterating over the results of a query for context type 'BakuElectronicsApp.Data.AppDbContext'.
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: SQL Network Interfaces, error: 26 - Error Locating Server/Instance Specified)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, Boolean ignoreSniOpenTimeout, Int64 timerExpire, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:-1,State:0,Class:20
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: SQL Network Interfaces, error: 26 - Error Locating Server/Instance Specified)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, Boolean ignoreSniOpenTimeout, Int64 timerExpire, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:-1,State:0,Class:20
+2026-03-12 11:53:46 [INF] Entered the Index page
+2026-03-12 11:53:47 [INF] HTTP GET / responded 200 in 356.7721 ms
+2026-03-12 11:53:49 [INF] HTTP GET /Account/Login responded 200 in 97.6478 ms
+2026-03-12 11:53:50 [INF] HTTP POST /Account/Login responded 302 in 267.9588 ms
+2026-03-12 11:53:50 [INF] HTTP GET /Admin responded 200 in 100.4160 ms
+2026-03-12 11:53:50 [INF] HTTP GET /admin/assets/js/script.js responded 200 in 4.8913 ms
+2026-03-12 11:53:50 [INF] HTTP GET /admin/assets/css/style.css responded 200 in 12.4888 ms
+2026-03-12 11:54:12 [INF] HTTP GET /Admin responded 200 in 15.5225 ms
+2026-03-12 12:36:57 [INF] Entered the Index page
+2026-03-12 12:36:58 [INF] HTTP GET / responded 200 in 370.8468 ms
+2026-03-12 12:36:58 [INF] HTTP GET /client/assets/css/corporate.css responded 304 in 1.4459 ms
+2026-03-12 12:36:58 [INF] HTTP GET /client/assets/css/partners.css responded 304 in 2.8783 ms
+2026-03-12 12:36:58 [INF] HTTP GET /client/assets/css/customerCard.css responded 304 in 1.9069 ms
+2026-03-12 12:36:58 [INF] HTTP GET /client/assets/css/shops.css responded 304 in 2.9050 ms
+2026-03-12 12:36:58 [INF] HTTP GET /client/assets/css/installment.css responded 304 in 0.8661 ms
+2026-03-12 12:36:58 [INF] HTTP GET /client/assets/css/news.css responded 304 in 2.5465 ms
+2026-03-12 12:36:58 [INF] HTTP GET /client/assets/css/byr-protection.css responded 304 in 2.7875 ms
+2026-03-12 12:36:58 [INF] HTTP GET /client/assets/css/campaigns.css responded 304 in 2.9450 ms
+2026-03-12 12:36:58 [INF] HTTP GET /client/assets/css/about.css responded 304 in 1.0949 ms
+2026-03-12 12:36:58 [INF] HTTP GET /client/assets/css/shop-map.css responded 304 in 1.9796 ms
+2026-03-12 12:36:58 [INF] HTTP GET /client/assets/css/product-pages.css responded 304 in 3.1143 ms
+2026-03-12 12:36:58 [INF] HTTP GET /client/assets/css/style.css responded 304 in 3.0805 ms
+2026-03-12 12:36:58 [INF] HTTP GET /client/assets/css/guarantee.css responded 304 in 1.3203 ms
+2026-03-12 12:36:58 [INF] HTTP GET /client/assets/css/delivery-payment.css responded 304 in 0.2133 ms
+2026-03-12 12:36:58 [INF] HTTP GET /client/assets/css/wish.css responded 304 in 0.1505 ms
+2026-03-12 12:36:58 [INF] HTTP GET /client/assets/css/news-detail.css responded 304 in 0.1973 ms
+2026-03-12 12:36:58 [INF] HTTP GET /client/assets/css/basket.css responded 304 in 0.1318 ms
+2026-03-12 12:36:58 [INF] HTTP GET /client/assets/css/product-details.css responded 304 in 0.2921 ms
+2026-03-12 12:37:05 [INF] HTTP GET /Account/Login responded 200 in 111.8052 ms
+2026-03-12 12:37:05 [INF] HTTP GET /client/assets/css/login.css responded 304 in 0.3294 ms
+2026-03-12 12:37:05 [INF] HTTP GET /client/assets/css/register.css responded 304 in 0.2830 ms
+2026-03-12 12:37:05 [INF] HTTP GET /client/assets/js/login-register.js responded 304 in 0.2595 ms
+2026-03-12 12:37:08 [INF] HTTP POST /Account/Login responded 302 in 275.7008 ms
+2026-03-12 12:37:08 [INF] HTTP GET /Admin responded 200 in 80.9442 ms
+2026-03-12 12:37:08 [INF] HTTP GET /admin/assets/js/script.js responded 304 in 0.2350 ms
+2026-03-12 12:37:22 [INF] Entered the Index page
+2026-03-12 12:37:23 [INF] HTTP GET / responded 200 in 337.0570 ms
+2026-03-12 12:37:30 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-12 12:37:30 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-12 12:37:30 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-12 12:37:30 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 17.3121 ms
+2026-03-12 12:37:30 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 27.6096 ms
+2026-03-12 12:37:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 64.3851 ms
+2026-03-12 12:37:39 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-12 12:37:39 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-12 12:37:39 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 13.6766 ms
+2026-03-12 12:37:39 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 4.1756 ms
+2026-03-12 12:37:39 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-12 12:37:39 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 6.5362 ms
+2026-03-12 12:37:43 [INF] Entered the Index page
+2026-03-12 12:37:43 [INF] HTTP GET / responded 200 in 23.0049 ms
+2026-03-12 12:37:46 [INF] HTTP GET /admin responded 302 in 7.8029 ms
+2026-03-12 12:37:46 [INF] HTTP GET /Account/Login responded 200 in 45.8140 ms
+2026-03-12 12:37:53 [INF] HTTP POST /Account/Login responded 302 in 230.5208 ms
+2026-03-12 12:37:53 [INF] HTTP GET /Admin responded 200 in 67.5152 ms
+2026-03-12 12:37:57 [INF] Entered the Index page
+2026-03-12 12:37:57 [INF] HTTP GET / responded 200 in 15.0975 ms
+2026-03-12 12:38:09 [INF] HTTP GET /Admin/Users responded 200 in 26.1531 ms
+2026-03-12 12:38:40 [INF] HTTP GET /Admin responded 200 in 9.5370 ms
+2026-03-12 12:39:11 [INF] Entered the Index page
+2026-03-12 12:39:12 [INF] HTTP GET / responded 200 in 341.4436 ms
+2026-03-12 12:39:17 [INF] Entered the Index page
+2026-03-12 12:39:17 [INF] HTTP GET / responded 200 in 38.8694 ms
+2026-03-12 12:39:29 [INF] HTTP GET /admin responded 200 in 103.5462 ms
+2026-03-12 12:39:36 [INF] Entered the Index page
+2026-03-12 12:39:36 [INF] HTTP GET / responded 200 in 14.5658 ms
+2026-03-12 12:39:39 [INF] HTTP GET /Profile responded 200 in 9.3312 ms
+2026-03-12 12:39:45 [INF] HTTP GET /Account/Logout responded 302 in 10.9557 ms
+2026-03-12 12:39:45 [INF] Entered the Index page
+2026-03-12 12:39:45 [INF] HTTP GET / responded 200 in 8.1269 ms
+2026-03-12 12:39:47 [INF] Entered the Index page
+2026-03-12 12:39:47 [INF] HTTP GET / responded 200 in 7.0498 ms
+2026-03-12 12:39:48 [INF] HTTP GET /Account/Login responded 200 in 55.0465 ms
+2026-03-12 12:39:56 [INF] HTTP GET /Account/Login responded 200 in 3.8832 ms
+2026-03-12 12:44:02 [INF] HTTP GET /admin responded 302 in 1.9646 ms
+2026-03-12 12:44:02 [INF] HTTP GET /Account/Login responded 200 in 7.1412 ms
+2026-03-12 12:44:04 [WRN] 404 Not Found. Path: /register
+2026-03-12 12:44:04 [INF] HTTP GET /register responded 404 in 14.1033 ms
+2026-03-12 12:44:07 [INF] HTTP GET /Account/Login responded 200 in 1.5786 ms
+2026-03-12 12:44:10 [INF] HTTP GET /Account/Login responded 200 in 1.6117 ms
+2026-03-12 12:44:10 [INF] HTTP GET /Account/Login responded 200 in 1.8514 ms
+2026-03-12 12:44:19 [WRN] 404 Not Found. Path: /register
+2026-03-12 12:44:19 [INF] HTTP GET /register responded 404 in 5.5319 ms
+2026-03-12 12:44:32 [WRN] 404 Not Found. Path: /Register
+2026-03-12 12:44:32 [INF] HTTP GET /Register responded 404 in 2.4650 ms
+2026-03-12 12:48:13 [INF] Entered the Index page
+2026-03-12 12:48:13 [INF] HTTP GET / responded 200 in 56.8596 ms
+2026-03-12 12:48:17 [INF] HTTP GET /admin responded 302 in 0.8678 ms
+2026-03-12 12:48:17 [INF] HTTP GET /Account/Login responded 200 in 1.5821 ms
+2026-03-12 12:48:20 [INF] HTTP POST /Account/Login responded 302 in 160.6244 ms
+2026-03-12 12:48:20 [INF] HTTP GET /Admin responded 200 in 7.1836 ms
+2026-03-12 12:48:23 [INF] Entered the Index page
+2026-03-12 12:48:23 [INF] HTTP GET / responded 200 in 9.4064 ms
+2026-03-12 12:49:24 [INF] Entered the Index page
+2026-03-12 12:49:24 [INF] HTTP GET / responded 200 in 309.1570 ms
+2026-03-12 12:49:33 [INF] Entered the Index page
+2026-03-12 12:49:33 [INF] HTTP GET / responded 200 in 315.9005 ms
+2026-03-12 12:50:22 [INF] HTTP GET /Admin responded 200 in 121.6842 ms
+2026-03-12 12:50:22 [INF] HTTP GET /Admin responded 200 in 22.0496 ms
+2026-03-12 12:50:23 [INF] HTTP GET /Admin responded 200 in 7.7946 ms
+2026-03-12 12:50:23 [INF] HTTP GET /Admin responded 200 in 4.5620 ms
+2026-03-12 12:50:23 [INF] HTTP GET /Admin responded 200 in 4.7962 ms
+2026-03-12 12:50:33 [INF] Entered the Index page
+2026-03-12 12:50:33 [INF] HTTP GET / responded 200 in 354.0436 ms
+2026-03-12 12:50:41 [INF] HTTP GET /admin responded 200 in 144.2664 ms
+2026-03-12 12:50:45 [INF] HTTP GET /admin responded 200 in 27.9555 ms
+2026-03-12 12:52:51 [ERR] An error occurred using the connection to database 'BakuElectronicsDb' on server 'DESKTOP-BMILQTH\SQLEXPRESS'.
+2026-03-12 12:52:51 [ERR] An exception occurred while iterating over the results of a query for context type 'BakuElectronicsApp.Data.AppDbContext'.
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: SQL Network Interfaces, error: 26 - Error Locating Server/Instance Specified)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, Boolean ignoreSniOpenTimeout, Int64 timerExpire, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:-1,State:0,Class:20
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: SQL Network Interfaces, error: 26 - Error Locating Server/Instance Specified)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, Boolean ignoreSniOpenTimeout, Int64 timerExpire, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:-1,State:0,Class:20
+2026-03-12 12:53:33 [INF] Entered the Index page
+2026-03-12 12:53:34 [INF] HTTP GET / responded 200 in 537.1857 ms
+2026-03-12 12:53:36 [INF] HTTP GET /Account/Login responded 200 in 103.0646 ms
+2026-03-12 12:53:45 [INF] HTTP GET /admin responded 302 in 13.2226 ms
+2026-03-12 12:53:45 [INF] HTTP GET /Account/Login responded 200 in 18.5031 ms
+2026-03-12 12:53:48 [INF] Entered the Index page
+2026-03-12 12:53:49 [INF] HTTP GET / responded 200 in 22.4286 ms
+2026-03-12 12:53:50 [INF] HTTP GET /Account/Login responded 200 in 4.1390 ms
+2026-03-12 12:53:54 [INF] HTTP POST /Account/Login responded 302 in 230.4710 ms
+2026-03-12 12:53:54 [INF] HTTP GET /Admin responded 200 in 123.6388 ms
+2026-03-12 12:53:57 [INF] HTTP GET /Admin responded 200 in 7.1204 ms
+2026-03-12 12:53:58 [INF] Entered the Index page
+2026-03-12 12:53:58 [INF] HTTP GET / responded 200 in 16.6546 ms
+2026-03-12 12:53:58 [INF] HTTP GET /client/assets/js/partners.js responded 304 in 2.0968 ms
+2026-03-12 12:54:10 [INF] HTTP GET /Account/Logout responded 302 in 6.0461 ms
+2026-03-12 12:54:10 [INF] Entered the Index page
+2026-03-12 12:54:10 [INF] HTTP GET / responded 200 in 6.4710 ms
+2026-03-12 12:54:11 [INF] HTTP GET /Account/Login responded 200 in 1.6906 ms
+2026-03-12 12:54:18 [INF] HTTP GET /Account/register responded 200 in 18.6111 ms
+2026-03-12 12:54:35 [INF] HTTP GET /Account/Login responded 200 in 1.4348 ms
+2026-03-12 13:06:47 [INF] HTTP GET /Account/Login responded 200 in 142.2499 ms
+2026-03-12 13:07:25 [INF] Entered the Index page
+2026-03-12 13:07:26 [INF] HTTP GET / responded 200 in 486.7355 ms
+2026-03-12 13:07:29 [INF] HTTP GET /Account/Login responded 200 in 88.1103 ms
+2026-03-12 13:07:56 [INF] HTTP POST /Account/Login responded 302 in 279.8899 ms
+2026-03-12 13:07:56 [INF] HTTP GET /Admin responded 200 in 82.3013 ms
+2026-03-12 13:07:58 [INF] Entered the Index page
+2026-03-12 13:07:58 [INF] HTTP GET / responded 200 in 27.5619 ms
+2026-03-12 13:08:01 [ERR] Exception occurred: Object reference not set to an instance of an object.
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at AspNetCoreGeneratedDocument.Views_Profile_Index.ExecuteAsync()
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderPageCoreAsync(IRazorPage page, ViewContext context)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderPageAsync(IRazorPage page, ViewContext context, Boolean invokeViewStarts)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderAsync(ViewContext context)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ViewContext viewContext, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ViewContext viewContext, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ActionContext actionContext, IView view, ViewDataDictionary viewData, ITempDataDictionary tempData, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor.ExecuteAsync(ActionContext context, ViewResult result)
+   at Microsoft.AspNetCore.Mvc.ViewResult.ExecuteResultAsync(ActionContext context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResultFilterAsync>g__Awaited|30_0[TFilter,TFilterAsync](ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at BakuElectronicsApp.Middlewares.GlobalExceptionHandlerMiddleware.InvokeAsync(HttpContext context) in C:\Users\ASUS\OneDrive\Desktop\CodeAcademy\FinalProject\FinalMvcProject\BakuElectronicsMVC\BakuElectronicsApp\Middlewares\GlobalExceptionHandlerMiddleware.cs:line 20
+2026-03-12 13:08:01 [INF] HTTP GET /Profile responded 302 in 36.8983 ms
+2026-03-12 13:08:01 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-12 13:08:01 [INF] HTTP GET /Error/500 responded 200 in 12.5834 ms
+2026-03-12 13:08:10 [ERR] Exception occurred: Object reference not set to an instance of an object.
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at AspNetCoreGeneratedDocument.Views_Profile_Index.ExecuteAsync()
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderPageCoreAsync(IRazorPage page, ViewContext context)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderPageAsync(IRazorPage page, ViewContext context, Boolean invokeViewStarts)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderAsync(ViewContext context)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ViewContext viewContext, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ViewContext viewContext, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ActionContext actionContext, IView view, ViewDataDictionary viewData, ITempDataDictionary tempData, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor.ExecuteAsync(ActionContext context, ViewResult result)
+   at Microsoft.AspNetCore.Mvc.ViewResult.ExecuteResultAsync(ActionContext context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResultFilterAsync>g__Awaited|30_0[TFilter,TFilterAsync](ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at BakuElectronicsApp.Middlewares.GlobalExceptionHandlerMiddleware.InvokeAsync(HttpContext context) in C:\Users\ASUS\OneDrive\Desktop\CodeAcademy\FinalProject\FinalMvcProject\BakuElectronicsMVC\BakuElectronicsApp\Middlewares\GlobalExceptionHandlerMiddleware.cs:line 20
+2026-03-12 13:08:10 [INF] HTTP GET /Profile responded 302 in 9.4892 ms
+2026-03-12 13:08:10 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-12 13:08:10 [INF] HTTP GET /Error/500 responded 200 in 4.4263 ms
+2026-03-12 13:13:38 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-12 13:13:39 [INF] HTTP GET /Error/500 responded 200 in 186.0955 ms
+2026-03-12 13:14:19 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-12 13:14:20 [INF] HTTP GET /Error/500 responded 200 in 177.6924 ms
+2026-03-12 13:15:04 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-12 13:15:04 [INF] HTTP GET /Error/500 responded 200 in 178.3577 ms
+2026-03-12 13:17:18 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-12 13:17:18 [INF] HTTP GET /Error/500 responded 200 in 182.0013 ms
+2026-03-12 13:17:43 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-12 13:17:43 [INF] HTTP GET /Error/500 responded 200 in 176.8467 ms
+2026-03-12 13:19:00 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-12 13:19:00 [INF] HTTP GET /Error/500 responded 200 in 184.3533 ms
+2026-03-12 13:20:30 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-12 13:20:30 [INF] HTTP GET /Error/500 responded 200 in 179.1971 ms
+2026-03-12 13:35:53 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-12 13:35:53 [INF] HTTP GET /Error/500 responded 200 in 184.3800 ms
+2026-03-12 13:36:38 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-12 13:36:38 [INF] HTTP GET /Error/500 responded 200 in 178.4231 ms
+2026-03-12 13:39:06 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-12 13:39:07 [INF] HTTP GET /Error/500 responded 200 in 253.5065 ms
+2026-03-12 13:39:55 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-12 13:39:55 [INF] HTTP GET /Error/500 responded 200 in 24.7958 ms
+2026-03-12 13:40:00 [INF] HTTP GET /Admin responded 200 in 83.3739 ms
+2026-03-12 13:40:00 [INF] HTTP GET /admin/assets/js/script.js responded 304 in 2.6860 ms
+2026-03-12 13:40:01 [INF] HTTP GET /Admin responded 200 in 8.3562 ms
+2026-03-12 13:40:01 [INF] HTTP GET /Admin responded 200 in 7.3659 ms
+2026-03-12 13:40:01 [INF] HTTP GET /Admin responded 200 in 5.0419 ms
+2026-03-12 13:40:02 [INF] HTTP GET /Admin responded 200 in 5.5604 ms
+2026-03-12 13:40:02 [INF] HTTP GET /Admin responded 200 in 4.0937 ms
+2026-03-12 13:40:02 [INF] HTTP GET /Admin responded 200 in 4.5520 ms
+2026-03-12 13:40:04 [INF] HTTP GET /Admin/Users responded 200 in 26.4328 ms
+2026-03-12 13:40:09 [INF] HTTP GET /Profile responded 200 in 12.6540 ms
+2026-03-12 13:40:24 [INF] Entered the Index page
+2026-03-12 13:40:24 [INF] HTTP GET / responded 200 in 235.4772 ms
+2026-03-12 13:40:28 [INF] HTTP GET /Profile responded 200 in 3.8713 ms
+2026-03-12 13:40:31 [INF] Entered the Index page
+2026-03-12 13:40:31 [INF] HTTP GET / responded 200 in 11.4081 ms
+2026-03-12 13:40:36 [INF] HTTP GET /Profile responded 200 in 4.3537 ms
+2026-03-12 15:55:46 [INF] Entered the Index page
+2026-03-12 15:55:46 [INF] HTTP GET / responded 200 in 917.3365 ms
+2026-03-12 15:55:46 [INF] HTTP GET /client/assets/css/campaigns.css responded 304 in 2.4008 ms
+2026-03-12 15:55:46 [INF] HTTP GET /client/assets/css/shops.css responded 304 in 2.9618 ms
+2026-03-12 15:55:46 [INF] HTTP GET /client/assets/css/byr-protection.css responded 304 in 2.1182 ms
+2026-03-12 15:55:46 [INF] HTTP GET /client/assets/css/corporate.css responded 304 in 3.0356 ms
+2026-03-12 15:55:46 [INF] HTTP GET /client/assets/css/style.css responded 304 in 2.9150 ms
+2026-03-12 15:55:46 [INF] HTTP GET /client/assets/css/customerCard.css responded 304 in 1.3817 ms
+2026-03-12 15:55:46 [INF] HTTP GET /client/assets/css/installment.css responded 304 in 1.1043 ms
+2026-03-12 15:55:46 [INF] HTTP GET /client/assets/css/guarantee.css responded 304 in 1.9038 ms
+2026-03-12 15:55:46 [INF] HTTP GET /client/assets/css/shop-map.css responded 304 in 3.0073 ms
+2026-03-12 15:55:46 [INF] HTTP GET /client/assets/css/partners.css responded 304 in 3.1693 ms
+2026-03-12 15:55:46 [INF] HTTP GET /common/css/bootstrap.min.css responded 304 in 3.2782 ms
+2026-03-12 15:55:46 [INF] HTTP GET /client/assets/css/about.css responded 304 in 0.1694 ms
+2026-03-12 15:55:46 [INF] HTTP GET /client/assets/css/delivery-payment.css responded 304 in 0.1768 ms
+2026-03-12 15:55:46 [INF] HTTP GET /client/assets/css/news.css responded 304 in 0.2035 ms
+2026-03-12 15:55:46 [INF] HTTP GET /client/assets/css/basket.css responded 304 in 0.1843 ms
+2026-03-12 15:55:46 [INF] HTTP GET /client/assets/css/product-details.css responded 304 in 0.1873 ms
+2026-03-12 15:55:46 [INF] HTTP GET /client/assets/css/wish.css responded 304 in 0.2500 ms
+2026-03-12 15:55:46 [INF] HTTP GET /client/assets/css/news-detail.css responded 304 in 0.2334 ms
+2026-03-12 15:55:46 [INF] HTTP GET /client/assets/css/product-pages.css responded 304 in 0.2028 ms
+2026-03-12 15:55:46 [INF] HTTP GET /common/js/bootstrap.bundle.min.js responded 304 in 0.1816 ms
+2026-03-12 15:55:46 [INF] HTTP GET /client/assets/js/script.js responded 304 in 0.3086 ms
+2026-03-12 15:55:46 [INF] HTTP GET /client/assets/js/product-detail.js responded 304 in 0.2624 ms
+2026-03-12 15:55:46 [INF] HTTP GET /uploads/sliders/192dbbbb-21cf-4f86-b2f2-2d09302a70d8-iphone-air-923x520.jpg responded 304 in 0.2131 ms
+2026-03-12 15:55:46 [INF] HTTP GET /common/logo/baku-electronics-logo_QJeQcxF.svg responded 304 in 0.1361 ms
+2026-03-12 15:55:46 [INF] HTTP GET /uploads/sliders/42084065-7248-4f8b-9802-4d557358f8df-Samsung_Galaxy_Buds4_pro.jfif responded 304 in 0.3387 ms
+2026-03-12 15:55:46 [INF] HTTP GET /uploads/sliders/55a15f7f-3707-4e62-ba1a-3b57d778207a-dark-flash-923x520.jpg responded 304 in 0.2248 ms
+2026-03-12 15:55:46 [INF] HTTP GET /client/assets/images/blogs/televizorlar-2026.png responded 304 in 0.2578 ms
+2026-03-12 15:55:46 [INF] HTTP GET /client/assets/images/inhalyator/inhalyator-main.webp responded 304 in 0.2393 ms
+2026-03-12 15:55:46 [INF] HTTP GET /client/assets/images/blogs/ipad-modelleri-ve-qiymetleri.png responded 304 in 0.2330 ms
+2026-03-12 15:55:46 [INF] HTTP GET /client/assets/images/Sony_PlayStation_5_Slim_Blue-Ray_with_FC26_PS5SLIMFC26.webp responded 304 in 0.2541 ms
+2026-03-12 15:55:46 [INF] HTTP GET /uploads/campaigns/d9d936e1-05a9-4623-814f-c35b1c93ea18-ss-orucluq-923x520_1.jpg responded 304 in 0.1934 ms
+2026-03-12 15:55:46 [INF] HTTP GET /uploads/sliders/113c9341-2aca-49d8-a391-9d538720d31a-DellNoutbuk-923_x_520.jpg responded 304 in 0.1739 ms
+2026-03-12 15:55:46 [INF] HTTP GET /uploads/sliders/0d130d9d-a44a-415c-a32e-c04d921b47cb-whatsapp-channel-923x520.jpg responded 304 in 0.2520 ms
+2026-03-12 15:55:46 [INF] HTTP GET /uploads/campaigns/3977d2d4-728d-4578-b999-7077413298f4-923_x_5201asus.jpg responded 304 in 0.2309 ms
+2026-03-12 15:55:46 [INF] HTTP GET /uploads/campaigns/f0c27e84-3b40-4cb3-85d1-3ac9d416706a-923-x-5201 outlet.png responded 304 in 0.1673 ms
+2026-03-12 15:55:46 [INF] HTTP GET /uploads/infocards/abf13137-f0d8-4a0f-9ec0-df5b2aca2b3f-arxayin-al.svg responded 304 in 0.1742 ms
+2026-03-12 15:55:46 [INF] HTTP GET /uploads/infocards/e704a41f-ac6a-4fa3-867d-7b8ab62af038-suretli-catdirilma.svg responded 304 in 0.2354 ms
+2026-03-12 15:55:46 [INF] HTTP GET /uploads/infocards/cf57106a-d0fd-430a-95ec-20fc47151463-endirimli-qiymeti-6ay.svg responded 304 in 0.2098 ms
+2026-03-12 15:55:46 [INF] HTTP GET /client/assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp responded 304 in 0.1934 ms
+2026-03-12 15:55:46 [INF] HTTP GET /uploads/infocards/51d7ee5d-ca71-44f6-83db-d796377c5611-odenis-rahatligi.svg responded 304 in 0.3204 ms
+2026-03-12 15:55:46 [INF] HTTP GET /uploads/youtube/1fdc66f3-acfc-4ed6-bc3a-c11f79d91ab9-TV_Samsung_OLED_S95F.jpg responded 304 in 0.2850 ms
+2026-03-12 15:55:46 [INF] HTTP GET /uploads/youtube/4467209b-a9a1-40b8-98ea-da44646e55d9-Notbuk_Asus_ROG_STRIX_G16.jpg responded 304 in 0.1976 ms
+2026-03-12 15:55:46 [INF] HTTP GET /uploads/youtube/b9fb36d4-6f2d-4f68-bd23-d11dba0f3e6d-Soyuducu_Samsung_Bespoke_AI.jpg responded 304 in 0.2013 ms
+2026-03-12 15:55:46 [INF] HTTP GET /uploads/brands/58397432-fd6c-4749-a824-21ac7b15e615-Sony.jpg responded 304 in 0.2684 ms
+2026-03-12 15:55:46 [INF] HTTP GET /uploads/brands/269bb205-2427-4b7d-9895-bccbca9ec152-TTEC.jpg responded 304 in 0.2117 ms
+2026-03-12 15:55:46 [INF] HTTP GET /uploads/brands/489842e8-14e6-4c5f-ac61-38f82269f6c2-Samsung-Symbol.png responded 304 in 0.1696 ms
+2026-03-12 15:55:46 [INF] HTTP GET /uploads/brands/baacd69d-68a9-40a8-b616-b21785d25d57-Moulinex.jpg responded 304 in 0.1763 ms
+2026-03-12 15:55:46 [INF] HTTP GET /uploads/brands/dbc58499-6781-4127-a076-f44c32ad5bd0-Karcher-Logo.png responded 304 in 0.1371 ms
+2026-03-12 15:55:46 [INF] HTTP GET /uploads/brands/f92d04ce-4452-4b96-999f-0bee460dbf28-midea.jpg responded 304 in 0.2212 ms
+2026-03-12 15:55:46 [INF] HTTP GET /uploads/brands/39f22995-df88-4df0-96fe-789db8565a3d-bosch.jpg responded 304 in 0.1720 ms
+2026-03-12 15:55:46 [INF] HTTP GET /uploads/brands/8cdd6c9b-00bf-4541-8ad2-c9b4cc488913-delonghi.jpg responded 304 in 0.1580 ms
+2026-03-12 15:55:46 [INF] HTTP GET /uploads/brands/b3a115fe-270a-4c93-a11e-d260c7dea538-apple.jpg responded 304 in 0.1843 ms
+2026-03-12 15:55:56 [INF] HTTP GET /Account/Login responded 200 in 114.6743 ms
+2026-03-12 15:55:56 [INF] HTTP GET /client/assets/css/login.css responded 304 in 1.5098 ms
+2026-03-12 15:55:56 [INF] HTTP GET /client/assets/css/register.css responded 304 in 0.3150 ms
+2026-03-12 15:55:56 [INF] HTTP GET /client/assets/images/reg-log pic.png responded 304 in 0.1943 ms
+2026-03-12 15:55:56 [INF] HTTP GET /client/assets/js/login-register.js responded 200 in 37.9570 ms
+2026-03-12 15:56:02 [INF] Entered the Index page
+2026-03-12 15:56:02 [INF] HTTP GET / responded 200 in 48.5545 ms
+2026-03-12 15:56:04 [INF] HTTP GET /Account/Login responded 200 in 7.9799 ms
+2026-03-12 15:56:59 [INF] HTTP GET /Account/Register responded 200 in 18.4560 ms
+2026-03-12 15:57:03 [INF] HTTP POST /Account/Register responded 200 in 24.5459 ms
+2026-03-12 15:57:12 [INF] HTTP POST /Account/Register responded 200 in 4.0245 ms
+2026-03-12 16:01:47 [INF] HTTP POST /Account/Register responded 200 in 117.7068 ms
+2026-03-12 16:01:53 [INF] HTTP POST /Account/Register responded 200 in 26.4337 ms
+2026-03-12 16:01:54 [INF] HTTP GET /Account/Login responded 200 in 68.2402 ms
+2026-03-12 16:02:11 [INF] HTTP GET /Account/Login responded 200 in 135.4649 ms
+2026-03-12 16:02:29 [INF] HTTP POST /Account/Login responded 200 in 36.6966 ms
+2026-03-12 16:02:30 [INF] HTTP POST /Account/Login responded 302 in 259.1027 ms
+2026-03-12 16:02:30 [INF] HTTP GET /Admin responded 200 in 86.5678 ms
+2026-03-12 16:02:30 [INF] HTTP GET /admin/assets/js/script.js responded 304 in 2.5429 ms
+2026-03-12 16:02:34 [INF] Entered the Index page
+2026-03-12 16:02:35 [INF] HTTP GET / responded 200 in 282.3527 ms
+2026-03-12 16:02:39 [INF] HTTP GET /Admin/Users responded 200 in 22.7478 ms
+2026-03-12 16:03:35 [INF] HTTP GET /Admin/Users responded 200 in 178.8920 ms
+2026-03-12 16:04:12 [INF] HTTP GET /Admin/Users responded 200 in 201.5836 ms
+2026-03-12 16:04:24 [INF] HTTP GET /Admin responded 200 in 62.9018 ms
+2026-03-12 16:04:33 [INF] Entered the Index page
+2026-03-12 16:04:33 [INF] HTTP GET / responded 200 in 269.4334 ms
+2026-03-12 16:04:36 [INF] Entered the Index page
+2026-03-12 16:04:36 [INF] HTTP GET / responded 200 in 16.8819 ms
+2026-03-12 16:04:41 [INF] HTTP GET /Profile responded 200 in 18.4169 ms
+2026-03-12 16:04:52 [INF] Entered the Index page
+2026-03-12 16:04:52 [INF] HTTP GET / responded 200 in 23.6420 ms
+2026-03-12 16:05:10 [INF] HTTP GET /admin responded 200 in 9.4032 ms
+2026-03-12 16:06:12 [INF] HTTP GET /admin responded 200 in 224.6039 ms
+2026-03-12 16:06:42 [INF] HTTP GET /admin responded 200 in 199.6202 ms
+2026-03-12 16:06:49 [INF] Entered the Index page
+2026-03-12 16:06:49 [INF] HTTP GET / responded 200 in 288.9667 ms
+2026-03-12 16:06:55 [INF] HTTP GET /Account/Logout responded 302 in 24.7833 ms
+2026-03-12 16:06:55 [INF] Entered the Index page
+2026-03-12 16:06:55 [INF] HTTP GET / responded 200 in 24.8353 ms
+2026-03-12 16:06:57 [INF] HTTP GET /Account/Login responded 200 in 82.4811 ms
+2026-03-12 16:07:45 [INF] HTTP GET /Account/Login responded 200 in 138.6220 ms
+2026-03-12 16:07:52 [INF] HTTP GET /admin responded 302 in 9.3552 ms
+2026-03-12 16:07:52 [INF] HTTP GET /Account/Login responded 200 in 25.5290 ms
+2026-03-12 16:08:11 [INF] HTTP GET /Account/ForgotPassword responded 200 in 20.5305 ms
+2026-03-12 16:08:33 [INF] HTTP POST /Account/ForgotPassword responded 302 in 2043.0854 ms
+2026-03-12 16:08:33 [INF] HTTP GET /Account/ForgotPasswordConfirmation responded 200 in 6.7862 ms
+2026-03-12 16:08:37 [INF] HTTP GET /Account/Login responded 200 in 3.9296 ms
+2026-03-12 16:09:03 [INF] HTTP GET /Account/ResetPassword responded 200 in 21.2843 ms
+2026-03-12 16:09:03 [INF] HTTP GET /client/assets/css/login.css responded 304 in 1.1128 ms
+2026-03-12 16:09:03 [INF] HTTP GET /common/css/bootstrap.min.css responded 304 in 3.3157 ms
+2026-03-12 16:09:03 [INF] HTTP GET /client/assets/css/register.css responded 304 in 0.9316 ms
+2026-03-12 16:09:03 [INF] HTTP GET /common/js/bootstrap.bundle.min.js responded 304 in 1.0810 ms
+2026-03-12 16:09:03 [INF] HTTP GET /client/assets/js/login-register.js responded 200 in 4.9019 ms
+2026-03-12 16:09:37 [INF] HTTP POST /Account/ResetPassword responded 302 in 263.5753 ms
+2026-03-12 16:09:37 [INF] HTTP GET /Account/ResetPasswordConfirmation responded 200 in 4.5573 ms
+2026-03-12 16:09:38 [INF] HTTP GET /Account/Login responded 200 in 2.9020 ms
+2026-03-12 16:10:05 [INF] HTTP POST /Account/Login responded 200 in 102.5788 ms
+2026-03-12 16:10:21 [INF] HTTP POST /Account/Login responded 302 in 170.3050 ms
+2026-03-12 16:10:21 [INF] HTTP GET /Admin responded 200 in 72.0238 ms
+2026-03-12 16:10:21 [INF] HTTP GET /admin/assets/js/script.js responded 200 in 3.5947 ms
+2026-03-12 16:10:21 [INF] HTTP GET /admin/assets/css/style.css responded 200 in 34.9494 ms
+2026-03-12 16:10:56 [INF] Entered the Index page
+2026-03-12 16:10:56 [INF] HTTP GET / responded 200 in 399.1483 ms
+2026-03-12 16:11:02 [INF] HTTP GET /Account/Login responded 200 in 103.2284 ms
+2026-03-12 16:11:10 [INF] HTTP POST /Account/Login responded 200 in 183.4852 ms
+2026-03-12 16:11:58 [INF] HTTP POST /Account/Login responded 302 in 192.5314 ms
+2026-03-12 16:11:58 [INF] HTTP GET /Admin responded 200 in 76.1222 ms
+2026-03-12 16:13:08 [INF] HTTP GET /Account/Logout responded 302 in 7.5131 ms
+2026-03-12 16:13:08 [INF] Entered the Index page
+2026-03-12 16:13:08 [INF] HTTP GET / responded 200 in 23.3620 ms
+2026-03-12 16:13:48 [INF] Entered the Index page
+2026-03-12 16:13:48 [INF] HTTP GET / responded 200 in 346.0578 ms
+2026-03-12 16:13:58 [INF] HTTP GET /Account/Login responded 200 in 95.7475 ms
+2026-03-12 16:13:58 [INF] HTTP GET /client/assets/js/login-register.js responded 304 in 3.7934 ms
+2026-03-12 16:14:04 [INF] HTTP GET /Account/Register responded 200 in 34.3176 ms
+2026-03-12 16:14:45 [INF] HTTP GET /Account/Login responded 200 in 5.6162 ms
+2026-03-12 16:14:48 [INF] Entered the Index page
+2026-03-12 16:14:48 [INF] HTTP GET / responded 200 in 38.4918 ms
+2026-03-12 16:16:17 [INF] Entered the Index page
+2026-03-12 16:16:18 [INF] HTTP GET / responded 200 in 432.7955 ms
+2026-03-12 16:16:19 [INF] HTTP GET /Account/Login responded 200 in 104.3568 ms
+2026-03-12 16:16:42 [INF] HTTP POST /Account/Login responded 302 in 194.1667 ms
+2026-03-12 16:16:42 [INF] HTTP GET /Admin responded 200 in 70.6429 ms
+2026-03-12 16:16:48 [INF] HTTP GET /Profile responded 200 in 19.9978 ms
+2026-03-12 16:16:51 [INF] Entered the Index page
+2026-03-12 16:16:51 [INF] HTTP GET / responded 200 in 29.4970 ms
+2026-03-12 16:17:47 [INF] Entered the Index page
+2026-03-12 16:17:48 [INF] HTTP GET / responded 200 in 522.7679 ms
+2026-03-12 16:18:07 [INF] Entered the Index page
+2026-03-12 16:18:07 [INF] HTTP GET / responded 200 in 379.4361 ms
+2026-03-12 16:18:30 [INF] Entered the Index page
+2026-03-12 16:18:30 [INF] HTTP GET / responded 200 in 441.3761 ms
+2026-03-12 16:18:43 [INF] Entered the Index page
+2026-03-12 16:18:43 [INF] HTTP GET / responded 200 in 463.0685 ms
+2026-03-12 16:19:31 [INF] Entered the Index page
+2026-03-12 16:19:32 [INF] HTTP GET / responded 200 in 400.8163 ms
+2026-03-12 16:19:34 [INF] HTTP GET /Account/Logout responded 302 in 15.8846 ms
+2026-03-12 16:19:34 [INF] Entered the Index page
+2026-03-12 16:19:34 [INF] HTTP GET / responded 200 in 42.6396 ms
+2026-03-12 16:19:34 [INF] HTTP GET /Account/Login responded 200 in 73.4962 ms
+2026-03-12 16:19:40 [INF] HTTP GET /Account/Register responded 200 in 25.3734 ms
+2026-03-12 16:22:07 [INF] HTTP GET /Account/Register responded 200 in 117.9327 ms
+2026-03-12 16:22:22 [INF] HTTP GET /Account/Register responded 200 in 109.2931 ms
+2026-03-12 16:22:28 [INF] HTTP GET /Account/Register responded 200 in 20.5038 ms
+2026-03-12 16:22:41 [INF] HTTP GET /Account/Register responded 200 in 108.3705 ms
+2026-03-12 16:22:43 [INF] HTTP GET /Account/Register responded 200 in 14.9423 ms
+2026-03-12 16:23:00 [INF] HTTP GET /Account/Register responded 200 in 127.3692 ms
+2026-03-12 16:23:17 [INF] HTTP POST /Account/Register responded 200 in 49.0924 ms
+2026-03-12 16:23:27 [INF] HTTP POST /Account/Register responded 200 in 15.5735 ms
+2026-03-12 16:23:31 [INF] HTTP POST /Account/Register responded 200 in 2.3744 ms
+2026-03-12 16:23:33 [INF] HTTP POST /Account/Register responded 200 in 3.1188 ms
+2026-03-12 16:23:48 [INF] HTTP POST /Account/Register responded 200 in 2.2896 ms
+2026-03-12 16:23:58 [INF] HTTP POST /Account/Register responded 200 in 140.6050 ms
+2026-03-12 16:24:50 [INF] HTTP POST /Account/Register responded 200 in 124.5589 ms
+2026-03-12 16:25:05 [INF] Entered the Index page
+2026-03-12 16:25:05 [INF] HTTP GET / responded 200 in 434.5008 ms
+2026-03-12 16:25:09 [INF] HTTP GET /Account/Login responded 200 in 109.9735 ms
+2026-03-12 16:25:13 [INF] HTTP GET /Account/Register responded 200 in 40.6336 ms
+2026-03-12 16:25:19 [INF] HTTP GET /Account/Login responded 200 in 6.0095 ms
+2026-03-12 16:25:22 [INF] HTTP GET /Account/Register responded 200 in 3.9265 ms
+2026-03-12 16:26:12 [INF] HTTP POST /Account/Register responded 200 in 24.6852 ms
+2026-03-12 16:26:34 [INF] HTTP POST /Account/Register responded 200 in 35.4059 ms
+2026-03-12 16:27:27 [INF] HTTP POST /Account/Register responded 302 in 2223.3255 ms
+2026-03-12 16:27:27 [INF] HTTP GET /Account/RegisterConfirmation responded 200 in 4.7047 ms
+2026-03-12 16:28:30 [INF] HTTP GET /Account/ConfirmEmail responded 200 in 39.3583 ms
+2026-03-12 16:28:31 [INF] HTTP GET /Account/Login responded 200 in 5.1282 ms
+2026-03-12 16:28:48 [INF] HTTP POST /Account/Login responded 302 in 175.6183 ms
+2026-03-12 16:28:48 [INF] Entered the Index page
+2026-03-12 16:28:48 [INF] HTTP GET / responded 200 in 32.3784 ms
+2026-03-12 16:28:53 [INF] HTTP GET /Profile responded 200 in 20.8282 ms
+2026-03-12 16:28:57 [INF] Entered the Index page
+2026-03-12 16:28:57 [INF] HTTP GET / responded 200 in 28.0156 ms
+2026-03-12 16:29:26 [INF] HTTP GET /admin responded 302 in 4.7525 ms
+2026-03-12 16:29:26 [WRN] 403 Forbidden. İstfadəçi icazəsiz yerə girməyə çalışdı. Path: /Error/403
+2026-03-12 16:29:26 [INF] HTTP GET /Error/403 responded 200 in 17.6675 ms
+2026-03-12 16:29:32 [INF] Entered the Index page
+2026-03-12 16:29:32 [INF] HTTP GET / responded 200 in 8.3488 ms
+2026-03-12 16:31:04 [INF] Entered the Index page
+2026-03-12 16:31:04 [INF] HTTP GET / responded 200 in 415.2541 ms
+2026-03-12 16:32:25 [INF] HTTP GET /Account/Logout responded 302 in 18.3329 ms
+2026-03-12 16:32:25 [INF] Entered the Index page
+2026-03-12 16:32:25 [INF] HTTP GET / responded 200 in 59.5171 ms
+2026-03-12 16:32:27 [INF] HTTP GET /Account/Login responded 200 in 99.2223 ms
+2026-03-12 16:32:39 [INF] HTTP POST /Account/Login responded 302 in 266.2630 ms
+2026-03-12 16:32:39 [INF] HTTP GET /Admin responded 200 in 98.7945 ms
+2026-03-12 16:32:41 [INF] HTTP GET /Admin/Users responded 200 in 32.2367 ms
+2026-03-12 16:32:45 [INF] HTTP GET /Admin/Users/EditRole/888f2151-cfcc-482e-bd9c-a9be64970521 responded 200 in 39.4662 ms
+2026-03-12 16:32:56 [INF] HTTP POST /Admin/Users/EditRole/888f2151-cfcc-482e-bd9c-a9be64970521 responded 200 in 15.0379 ms
+2026-03-12 16:33:01 [INF] HTTP POST /Admin/Users/EditRole/888f2151-cfcc-482e-bd9c-a9be64970521 responded 200 in 10.2413 ms
+2026-03-12 16:33:06 [INF] HTTP POST /Admin/Users/EditRole/888f2151-cfcc-482e-bd9c-a9be64970521 responded 200 in 7.9312 ms
+2026-03-12 16:33:08 [INF] HTTP GET /Admin/Users responded 200 in 8.7189 ms
+2026-03-12 16:33:10 [INF] HTTP GET /Admin/Users responded 200 in 9.3709 ms
+2026-03-12 16:33:10 [INF] HTTP GET /Admin/Users responded 200 in 5.4669 ms
+2026-03-12 16:33:11 [INF] HTTP GET /Admin/Users responded 200 in 7.7667 ms
+2026-03-12 16:33:11 [INF] HTTP GET /Admin/Users responded 200 in 5.1477 ms
+2026-03-12 16:33:11 [INF] HTTP GET /Admin/Users responded 200 in 8.2469 ms
+2026-03-12 16:33:11 [INF] HTTP GET /Admin/Users responded 200 in 16.8468 ms
+2026-03-12 16:33:11 [INF] HTTP GET /Admin/Users responded 200 in 7.0909 ms
+2026-03-12 16:33:11 [INF] HTTP GET /Admin/Users responded 200 in 6.2640 ms
+2026-03-12 16:33:12 [INF] HTTP GET /Admin/Users responded 200 in 5.7656 ms
+2026-03-12 16:33:12 [INF] HTTP GET /Admin/Users responded 200 in 7.9080 ms
+2026-03-12 16:33:19 [INF] HTTP GET /Admin/Users/EditRole/888f2151-cfcc-482e-bd9c-a9be64970521 responded 200 in 16.1399 ms
+2026-03-12 16:33:22 [INF] HTTP POST /Admin/Users/EditRole/888f2151-cfcc-482e-bd9c-a9be64970521 responded 200 in 23.5014 ms
+2026-03-12 16:40:24 [INF] HTTP POST /Admin/Users/EditRole/888f2151-cfcc-482e-bd9c-a9be64970521 responded 200 in 312.6831 ms
+2026-03-12 16:41:21 [INF] HTTP POST /Admin/Users/EditRole/888f2151-cfcc-482e-bd9c-a9be64970521 responded 200 in 213.9797 ms
+2026-03-12 16:42:11 [INF] HTTP POST /Admin/Users/EditRole/888f2151-cfcc-482e-bd9c-a9be64970521 responded 200 in 247.2273 ms
+2026-03-12 16:42:46 [INF] HTTP POST /Admin/Users/EditRole/888f2151-cfcc-482e-bd9c-a9be64970521 responded 200 in 214.8282 ms
+2026-03-12 16:43:00 [INF] HTTP POST /Admin/Users/EditRole/888f2151-cfcc-482e-bd9c-a9be64970521 responded 200 in 293.4397 ms
+2026-03-12 16:44:13 [INF] HTTP POST /Admin/Users/EditRole/888f2151-cfcc-482e-bd9c-a9be64970521 responded 200 in 209.4498 ms
+2026-03-12 16:44:20 [INF] Entered the Index page
+2026-03-12 16:44:20 [INF] HTTP GET / responded 200 in 362.7327 ms
+2026-03-12 16:44:22 [INF] Entered the Index page
+2026-03-12 16:44:22 [INF] HTTP GET / responded 200 in 54.6150 ms
+2026-03-12 16:44:29 [INF] HTTP POST /Admin/Users/EditRole/888f2151-cfcc-482e-bd9c-a9be64970521 responded 200 in 20.5959 ms
+2026-03-12 16:44:36 [INF] HTTP GET /Profile responded 200 in 18.5817 ms
+2026-03-12 16:44:40 [INF] HTTP GET /Profile/Edit responded 200 in 23.1354 ms
+2026-03-12 16:44:44 [INF] HTTP POST /Profile/Edit responded 302 in 155.5057 ms
+2026-03-12 16:44:44 [INF] HTTP GET /Profile responded 200 in 3.9905 ms
+2026-03-12 16:44:51 [INF] HTTP GET /Profile/ChangePassword responded 200 in 22.3812 ms
+2026-03-12 16:44:55 [INF] HTTP GET /Profile responded 200 in 4.1189 ms
+2026-03-12 16:45:00 [INF] Entered the Index page
+2026-03-12 16:45:00 [INF] HTTP GET / responded 200 in 31.6620 ms
+2026-03-12 16:45:05 [INF] HTTP GET /Profile responded 200 in 4.9159 ms
+2026-03-12 16:45:19 [INF] Entered the Index page
+2026-03-12 16:45:19 [INF] HTTP GET / responded 200 in 9.6197 ms
+2026-03-12 16:45:26 [INF] HTTP GET /admin responded 200 in 76.3658 ms
+2026-03-12 16:45:31 [INF] HTTP GET /Admin/Users responded 200 in 32.6695 ms
+2026-03-12 16:52:21 [INF] Entered the Index page
+2026-03-12 16:52:22 [INF] HTTP GET / responded 200 in 436.2582 ms
+2026-03-12 16:52:26 [INF] HTTP GET /Profile responded 200 in 37.7237 ms
+2026-03-12 16:52:31 [INF] Entered the Index page
+2026-03-12 16:52:31 [INF] HTTP GET / responded 200 in 33.1545 ms
+2026-03-12 16:52:37 [INF] HTTP GET /Account/Logout responded 302 in 13.2281 ms
+2026-03-12 16:52:37 [INF] Entered the Index page
+2026-03-12 16:52:37 [INF] HTTP GET / responded 200 in 16.1130 ms
+2026-03-12 16:52:40 [INF] HTTP GET /Account/Login responded 200 in 66.8750 ms
+2026-03-12 16:52:40 [INF] HTTP GET /client/assets/js/login-register.js responded 304 in 2.3364 ms
+2026-03-12 16:53:19 [INF] HTTP POST /Account/Login responded 302 in 197.7612 ms
+2026-03-12 16:53:19 [INF] HTTP GET /Admin responded 200 in 133.6774 ms
+2026-03-12 16:53:19 [INF] HTTP GET /admin/assets/js/script.js responded 200 in 6.6086 ms
+2026-03-12 16:53:21 [INF] HTTP GET /Admin/Users responded 200 in 19.8057 ms
+2026-03-12 16:53:37 [INF] HTTP GET /Admin/Users responded 200 in 10.8492 ms
+2026-03-12 16:53:37 [INF] HTTP GET /admin/assets/js/script.js responded 304 in 0.2890 ms
+2026-03-12 16:53:42 [INF] HTTP GET /Account/Logout responded 302 in 1.6565 ms
+2026-03-12 16:53:42 [INF] Entered the Index page
+2026-03-12 16:53:42 [INF] HTTP GET / responded 200 in 12.8043 ms
+2026-03-12 16:53:44 [INF] HTTP GET /Account/Login responded 200 in 2.6619 ms
+2026-03-12 16:53:54 [INF] HTTP GET /admin responded 302 in 1.7736 ms
+2026-03-12 16:53:54 [INF] HTTP GET /Account/Login responded 200 in 7.6834 ms
+2026-03-12 16:54:15 [INF] HTTP POST /Account/Login responded 200 in 145.0980 ms
+2026-03-12 16:54:25 [INF] HTTP POST /Account/Login responded 200 in 62.3678 ms
+2026-03-12 16:54:34 [INF] HTTP GET /Admin/Users responded 302 in 0.5723 ms
+2026-03-12 16:54:34 [INF] HTTP GET /Account/Login responded 200 in 1.9609 ms
+2026-03-12 16:54:45 [INF] HTTP POST /Account/Login responded 200 in 67.1702 ms
+2026-03-12 16:55:10 [INF] HTTP POST /Account/Login responded 302 in 73.7942 ms
+2026-03-12 16:55:10 [INF] HTTP GET /Admin responded 200 in 6.9839 ms
+2026-03-12 16:55:10 [INF] HTTP GET /admin/assets/js/script.js responded 304 in 0.2850 ms
+2026-03-12 16:55:13 [INF] HTTP GET /Admin/Users responded 200 in 9.3642 ms
+2026-03-12 16:55:30 [INF] HTTP POST /Admin/Users/ChangeRole responded 200 in 75.7098 ms
+2026-03-12 16:55:31 [INF] HTTP GET /Admin/Users responded 200 in 6.5233 ms
+2026-03-12 16:55:31 [INF] HTTP GET /admin/assets/js/script.js responded 304 in 0.4007 ms
+2026-03-12 16:55:44 [INF] HTTP GET /Admin/Users responded 200 in 5.3927 ms
+2026-03-12 16:55:52 [INF] HTTP GET /Account/Logout responded 302 in 0.7687 ms
+2026-03-12 16:55:52 [INF] Entered the Index page
+2026-03-12 16:55:52 [INF] HTTP GET / responded 200 in 15.5058 ms
+2026-03-12 16:55:54 [INF] HTTP GET /Account/Login responded 200 in 3.1816 ms
+2026-03-12 16:56:01 [INF] HTTP POST /Account/Login responded 302 in 65.5042 ms
+2026-03-12 16:56:01 [INF] HTTP GET /Admin responded 200 in 4.8497 ms
+2026-03-12 16:56:01 [INF] HTTP GET /admin/assets/js/script.js responded 304 in 0.2796 ms
+2026-03-12 16:56:21 [INF] HTTP GET /Account/Logout responded 302 in 0.7838 ms
+2026-03-12 16:56:21 [INF] Entered the Index page
+2026-03-12 16:56:21 [INF] HTTP GET / responded 200 in 5.5584 ms
+2026-03-12 16:56:22 [INF] HTTP GET /Account/Login responded 200 in 2.2447 ms
+2026-03-12 16:56:36 [INF] HTTP POST /Account/Login responded 302 in 63.0076 ms
+2026-03-12 16:56:36 [INF] HTTP GET /Admin responded 200 in 4.4525 ms
+2026-03-12 16:56:36 [INF] HTTP GET /admin/assets/js/script.js responded 304 in 0.2214 ms
+2026-03-12 16:56:38 [INF] Entered the Index page
+2026-03-12 16:56:38 [INF] HTTP GET / responded 200 in 17.0950 ms
+2026-03-12 16:58:29 [INF] HTTP GET /Admin/Users responded 200 in 16.8971 ms
+2026-03-12 16:58:29 [INF] HTTP GET /admin/assets/js/script.js responded 304 in 0.2143 ms
+2026-03-12 16:58:47 [INF] HTTP GET /Admin responded 200 in 14.6801 ms
+2026-03-12 16:58:52 [INF] HTTP GET /Profile responded 200 in 3.2753 ms
+2026-03-12 16:58:56 [INF] HTTP GET /Profile/Edit responded 200 in 18.3161 ms
+2026-03-12 16:59:02 [INF] HTTP POST /Profile/Edit responded 302 in 24.1373 ms
+2026-03-12 16:59:02 [INF] HTTP GET /Profile responded 200 in 3.2529 ms
+2026-03-12 16:59:11 [INF] HTTP GET /admin responded 200 in 5.9005 ms
+2026-03-12 16:59:11 [INF] HTTP GET /admin/assets/js/script.js responded 304 in 0.2128 ms
+2026-03-12 16:59:18 [INF] HTTP GET /Admin/Users responded 200 in 6.9076 ms
+2026-03-12 17:06:59 [INF] Entered the Index page
+2026-03-12 17:06:59 [INF] HTTP GET / responded 200 in 85.2805 ms

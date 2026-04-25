@@ -1,0 +1,264 @@
+@use "./partials/variables" as *;
+@use "./partials/theme" as *;
+
+main {
+    #wishlist {
+        padding-bottom: 80px;
+
+        .w-container {
+            max-width: 1440px;
+            margin: 0 auto;
+            padding: 0 100px;
+
+            @media (max-width: 1200px) {
+                padding: 0 40px;
+            }
+
+            @media (max-width: 768px) {
+                padding: 0 20px;
+            }
+
+            .breadcrumb-nav {
+                display: flex;
+                gap: 10px;
+                font-size: 13px;
+                padding: 25px 0;
+                color: var(--text-secondary);
+
+                a {
+                    color: var(--text-secondary);
+                    text-decoration: none;
+                    transition: color 0.2s ease;
+
+                    &:hover {
+                        color: var(--text-primary);
+                    }
+                }
+
+                p {
+                    color: var(--text-primary);
+                    margin: 0;
+                }
+            }
+
+            .page-title {
+                font-size: 28px;
+                font-weight: 700;
+                margin-bottom: 70px;
+                color: var(--text-primary);
+            }
+
+            .products-grid {
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+                column-gap: 25px;
+                row-gap: 85px;
+
+                @media (max-width: 1024px) {
+                    grid-template-columns: repeat(2, 1fr);
+                }
+
+                @media (max-width: 576px) {
+                    grid-template-columns: 1fr;
+                }
+
+                .item-card {
+                    background-color: var(--bg-secondary);
+                    border-radius: 24px;
+                    padding: 160px 18px 18px;
+                    position: relative;
+                    display: flex;
+                    flex-direction: column;
+                    height: 100%;
+                    transition: transform 0.3s ease;
+                    cursor: pointer;
+
+                    .card-media {
+                        position: absolute;
+                        top: -40px;
+                        left: 50%;
+                        transform: translateX(-50%);
+                        width: calc(100% - 40px);
+                        height: 185px;
+                        background-color: $bg-white;
+                        border: 1px solid #ededed;
+                        border-radius: 22px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        padding: 15px;
+                        z-index: 2;
+
+                        .image-link {
+                            width: 100%;
+                            height: 100%;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+
+                            img {
+                                max-width: 100%;
+                                max-height: 100%;
+                                object-fit: contain;
+                            }
+                        }
+
+                        .discount-label {
+                            position: absolute;
+                            top: 12px;
+                            left: 12px;
+                            background-color: $red-color;
+                            color: #fff;
+                            padding: 4px 10px;
+                            border-radius: 10px;
+                            font-size: 11px;
+                            font-weight: 700;
+                        }
+
+                        .compare-btn {
+                            position: absolute;
+                            top: 12px;
+                            right: 12px;
+                            background: $bg-white;
+                            border: none;
+                            width: 30px;
+                            height: 30px;
+                            border-radius: 50%;
+                            color: black;
+                            cursor: pointer;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.144);
+
+                            &:hover {
+                                color: $red-color;
+                                background-color: rgb(247, 180, 180);
+                            }
+                        }
+                    }
+
+                    .card-info {
+                        flex-grow: 1;
+                        margin-bottom: 15px;
+
+                        .rating-row {
+                            display: flex;
+                            gap: 12px;
+                            font-size: 12px;
+                            margin-bottom: 8px;
+
+                            .star-rating {
+                                color: $red-color;
+                                font-weight: 700;
+                            }
+
+                            .comment-count {
+                                color: var(--text-secondary);
+                                opacity: 0.7;
+                            }
+                        }
+
+                        .product-title {
+                            text-decoration: none;
+                            color: var(--text-primary);
+                            font-size: 14px;
+                            font-weight: 600;
+                            line-height: 1.4;
+                            display: block;
+                            height: 40px;
+                            overflow: hidden;
+                        }
+                    }
+
+                    .card-footer {
+                        border-top: 1px solid var(--border-color);
+                        padding-top: 15px;
+
+                        .price-container {
+                            display: flex;
+                            justify-content: space-between;
+                            align-items: flex-end;
+                            margin-bottom: 18px;
+
+                            .cash-price {
+                                display: flex;
+                                flex-direction: column;
+
+                                .old-price {
+                                    font-size: 12px;
+                                    color: #888;
+                                    text-decoration: line-through;
+                                }
+
+                                .new-price {
+                                    font-size: 19px;
+                                    font-weight: 800;
+                                    color: var(--text-primary);
+                                }
+                            }
+
+                            .credit-price {
+                                text-align: right;
+
+                                .period {
+                                    font-size: 11px;
+                                    color: #888;
+                                    display: block;
+                                }
+
+                                .month-val {
+                                    font-size: 16px;
+                                    font-weight: 700;
+                                    color: var(--text-primary);
+                                }
+                            }
+                        }
+
+                        .button-group {
+                            display: flex;
+                            gap: 8px;
+
+                            .add-to-cart-btn {
+                                flex-grow: 1;
+                                background-color: var(--icon-bg);
+                                border: none;
+                                height: 44px;
+                                border-radius: 12px;
+                                color: var(--text-primary);
+                                font-weight: 700;
+                                font-size: 13px;
+                                display: flex;
+                                align-items: center;
+                                justify-content: center;
+                                gap: 8px;
+                                transition: 0.3s;
+
+                                &:hover {
+                                    color: #ddd;
+                                    background-color: $red-color;
+                                }
+                            }
+
+                            .add-to-fav-btn {
+                                width: 44px;
+                                height: 44px;
+                                border-radius: 12px;
+                                border: none;
+                                background-color: var(--icon-bg);
+                                color: var(--text-primary);
+                                font-size: 18px;
+                                transition: 0.3s;
+
+                                &:hover {
+                                    color: #ddd;
+                                    background-color: $red-color;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,30 @@
+﻿@model IReadOnlyList<BrandUIVM>
+
+@if (Model is not null && Model.Any())
+{
+    <section id="brand-list">
+        <div class="container-fluid p-0">
+            <div class="logos-wrapper">
+
+                <div class="logos-slide">
+                    @foreach (var item in Model)
+                    {
+                        <div class="brand-card">
+                            <img src="~/@item.LogoPath" alt="@item.Name" draggable="false">
+                        </div>
+                    }
+                </div>
+
+                <div class="logos-slide">
+                    @foreach (var item in Model)
+                    {
+                        <div class="brand-card">
+                            <img src="~/@item.LogoPath" alt="@item.Name" draggable="false">
+                        </div>
+                    }
+                </div>
+
+            </div>
+        </div>
+    </section>
+}

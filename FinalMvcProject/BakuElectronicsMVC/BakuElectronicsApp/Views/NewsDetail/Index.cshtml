@@ -1,0 +1,36 @@
+﻿@model NewsClientDetailVM
+
+<main>
+    <section id="simple-detail-page" class="py-5">
+        <div class="detail-container">
+
+            <nav class="breadcrumb-nav mb-4">
+                <a asp-controller="Home" asp-action="Index">Ana səhifə</a>
+                <span>»</span>
+                <a asp-controller="News" asp-action="Index">Bloq və xəbərlər</a>
+                <span>»</span>
+                <span class="active-page">@Model.Title</span>
+            </nav>
+
+            <div class="content-wrapper">
+
+                <div class="content-header mb-4">
+                    <div class="date-badge">
+                        <span>@Model.PublishedDate.ToString("yyyy-MM-dd")</span>
+                    </div>
+                    <h1 class="main-title">@Model.Title</h1>
+                </div>
+
+                <div class="content-cover mb-5">
+                    <img src="~/@Model.CoverImage" alt="@Model.Title" class="img-fluid w-100">
+                </div>
+
+                <div class="content-body">
+                    @Html.Raw(Model.Description.Replace("\n", "<br />"))
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+</main>

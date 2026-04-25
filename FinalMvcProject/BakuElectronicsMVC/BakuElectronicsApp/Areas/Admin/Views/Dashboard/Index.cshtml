@@ -1,0 +1,114 @@
+﻿@model DashboardVM
+
+<div class="welcome-banner mb-4">
+    <div class="row align-items-center">
+        <div class="col-md-8">
+            <h2 class="fw-bold mb-2">Xoş gəldiniz, @Model.FullName! 👋</h2>
+            <p class="text-secondary mb-0">
+                Baku Electronics idarəetmə panelinə daxil oldunuz. Aşağıdakı
+                sürətli keçidlərdən istifadə edərək saytınızı idarə edə bilərsiniz.
+            </p>
+        </div>
+        <div class="col-md-4 text-md-end mt-3 mt-md-0">
+            <a asp-area="" asp-controller="Home" asp-action="Index" target="_blank" class="btn btn-dark px-4 py-2" style="border-radius: 10px;">
+                <i class="fa-solid fa-globe me-2"></i> Sayta Keç
+            </a>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4 mb-4">
+    <div class="col-12 col-md-6 col-lg-3">
+        <div class="card shadow-sm border-0 h-100" style="border-radius:14px;">
+            <div class="card-body">
+                <p class="text-secondary small mb-2">İstifadəçilər</p>
+                <h3 class="fw-bold mb-0">@Model.UserCount</h3>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-3">
+        <div class="card shadow-sm border-0 h-100" style="border-radius:14px;">
+            <div class="card-body">
+                <p class="text-secondary small mb-2">Məhsullar</p>
+                <h3 class="fw-bold mb-0">@Model.ProductCount</h3>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-3">
+        <div class="card shadow-sm border-0 h-100" style="border-radius:14px;">
+            <div class="card-body">
+                <p class="text-secondary small mb-2">Kateqoriyalar</p>
+                <h3 class="fw-bold mb-0">@Model.CategoryCount</h3>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-3">
+        <div class="card shadow-sm border-0 h-100" style="border-radius:14px;">
+            <div class="card-body">
+                <p class="text-secondary small mb-2">Sifarişlər</p>
+                <h3 class="fw-bold mb-0">@Model.OrderCount</h3>
+            </div>
+        </div>
+    </div>
+</div>
+
+<h5 class="fw-bold mb-3">Sürətli Əməliyyatlar</h5>
+<div class="row g-4 mb-4">
+    <div class="col-12 col-md-6 col-lg-3">
+        <div class="quick-card p-4">
+            <div class="icon-box bg-danger text-white mb-3">
+                <i class="fa-solid fa-plus"></i>
+            </div>
+            <h6 class="fw-bold">Yeni Məhsul</h6>
+            <p class="text-secondary small mb-3">Kataloqa yeni məhsul əlavə et</p>
+            <a asp-area="Admin" asp-controller="Product" asp-action="Create" class="text-danger text-decoration-none fw-bold small">
+                Əlavə et <i class="fa-solid fa-arrow-right ms-1"></i>
+            </a>
+        </div>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-3">
+        <div class="quick-card p-4">
+            <div class="icon-box bg-dark text-white mb-3">
+                <i class="fa-solid fa-list"></i>
+            </div>
+            <h6 class="fw-bold">Kateqoriyalar</h6>
+            <p class="text-secondary small mb-3">Mövcud kateqoriyaları tənzimlə</p>
+            <a asp-area="Admin" asp-controller="Categorie" asp-action="Index" class="text-dark text-decoration-none fw-bold small">
+                İdarə et <i class="fa-solid fa-arrow-right ms-1"></i>
+            </a>
+        </div>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-3">
+        <div class="quick-card p-4">
+            <div class="icon-box bg-success text-white mb-3">
+                <i class="fa-solid fa-image"></i>
+            </div>
+            <h6 class="fw-bold">Ana Səhifə (Slider)</h6>
+            <p class="text-secondary small mb-3">Ana səhifədəki bannerləri dəyiş</p>
+            <a asp-area="Admin" asp-controller="Slider" asp-action="Index" class="text-success text-decoration-none fw-bold small">
+                Dəyişdir <i class="fa-solid fa-arrow-right ms-1"></i>
+            </a>
+        </div>
+    </div>
+
+    @if (User.IsInRole(Role.SuperAdmin))
+    {
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="quick-card p-4">
+                <div class="icon-box bg-primary text-white mb-3">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+                <h6 class="fw-bold">İstifadəçilər</h6>
+                <p class="text-secondary small mb-3">Müştəri və Admin bazası</p>
+                <a asp-area="Admin" asp-controller="Users" asp-action="Index" class="text-primary text-decoration-none fw-bold small">
+                    Siyahıya bax <i class="fa-solid fa-arrow-right ms-1"></i>
+                </a>
+            </div>
+        </div>
+    }
+</div>

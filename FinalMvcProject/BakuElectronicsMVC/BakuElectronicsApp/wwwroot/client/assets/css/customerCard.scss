@@ -1,0 +1,175 @@
+@use "./partials/variables" as *;
+@use "./partials/theme" as *;
+
+#customer-card-section {
+    padding-bottom: 80px;
+
+    .cc-container {
+        max-width: 1440px;
+        margin: 0 auto;
+        padding: 0 100px;
+
+        @media (max-width: 1200px) {
+            padding: 0 40px;
+        }
+
+        @media (max-width: 768px) {
+            padding: 0 20px;
+        }
+
+        .breadcrumb-nav {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 13px;
+            padding: 25px 0;
+            color: var(--text-secondary);
+
+            a {
+                color: var(--text-secondary);
+                text-decoration: none;
+                transition: color 0.2s ease;
+
+                &:hover {
+                    color: var(--text-primary);
+                }
+            }
+
+            p {
+                color: var(--text-primary);
+                margin: 0;
+            }
+        }
+
+        .page-title {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 30px;
+            color: var(--text-primary);
+        }
+
+        .custom-tabs {
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 30px;
+            display: flex;
+            gap: 20px;
+
+            .nav-item {
+                margin-bottom: -1px;
+            }
+
+            .nav-link {
+                background: transparent;
+                border: none;
+                color: var(--text-secondary);
+                font-size: 16px;
+                font-weight: 600;
+                padding: 12px 10px;
+                position: relative;
+                transition: color 0.3s ease;
+
+                &:hover {
+                    color: var(--text-primary);
+                }
+
+                &.active {
+                    color: var(--text-primary);
+
+                    &::after {
+                        content: '';
+                        position: absolute;
+                        bottom: 0;
+                        left: 0;
+                        width: 100%;
+                        height: 2px;
+                        background-color: $red-color;
+                        border-radius: 2px 2px 0 0;
+                    }
+                }
+            }
+        }
+
+        .custom-tab-content {
+
+            .feature-box {
+                display: flex;
+                align-items: center;
+                gap: 16px;
+                background-color: var(--bg-secondary);
+                padding: 20px 24px;
+                border-radius: 16px;
+                margin-bottom: 30px;
+
+                .icon {
+                    width: 32px;
+                    height: 32px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    opacity: 0.6;
+
+                    img {
+                        width: 100%;
+                        height: auto;
+                        object-fit: contain;
+                    }
+                }
+
+                p {
+                    margin: 0;
+                    font-size: 15px;
+                    color: var(--text-primary);
+                    font-weight: 500;
+                }
+            }
+
+            .content-box {
+                background-color: var(--bg-secondary);
+                border-radius: 24px;
+                padding: 40px;
+
+                @media (max-width: 768px) {
+                    padding: 24px;
+                }
+
+                h3 {
+                    font-size: 18px;
+                    font-weight: 700;
+                    color: var(--text-primary);
+                    margin-bottom: 24px;
+                }
+
+                .red-dot-list {
+                    list-style: none;
+                    padding: 0;
+                    margin: 0;
+
+                    li {
+                        position: relative;
+                        padding-left: 20px;
+                        margin-bottom: 16px;
+                        font-size: 14px;
+                        color: var(--text-secondary);
+                        line-height: 1.6;
+
+                        strong {
+                            color: var(--text-primary);
+                            font-weight: 700;
+                        }
+
+                        &::before {
+                            content: '';
+                            position: absolute;
+                            left: 0;
+                            top: 7px; 
+                            width: 6px;
+                            height: 6px;
+                            background-color: $red-color;
+                            border-radius: 50%;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

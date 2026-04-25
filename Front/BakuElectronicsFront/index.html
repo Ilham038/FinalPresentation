@@ -1,0 +1,1777 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baku Electronics</title>
+    <link rel="icon" href="../common/logo/baku-electronics-logo_QJeQcxF.svg" type="png/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="../common/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <section id="header">
+            <div class="header-container">
+                <div class="header-wrapper">
+                    <nav class="top-navbar">
+                        <div class="headerTop-links">
+                            <a href="campaigns.html" class="nav-link active">Kampaniyalar</a>
+                            <a href="corporateSales.html" class="nav-link">Korporativ satışlar</a>
+                            <a href="shops.html" class="nav-link">Mağazalar</a>
+                            <a href="partners.html" class="nav-link">Partnyorlar</a>
+
+                            <div class="dropdown custom-dropdown-wrapper">
+                                <button class="dropdown-btn" type="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Digər <i class="fa-solid fa-chevron-down"></i>
+                                </button>
+
+                                <ul class="dropdown-menu custom-menu-style">
+                                    <li><a class="dropdown-item" href="buyer-protection.html">Arxayın al</a></li>
+                                    <li><a class="dropdown-item" href="customer-card.html">Müştəri kartı</a></li>
+                                    <li><a class="dropdown-item" href="guarantee.html">Zəmanət</a></li>
+                                </ul>
+                            </div>
+
+                        </div>
+                        <div class="theme-toggle">
+                            <div class="toggle-switch" id="themeToggle">
+                                <div class="toggle-thumb">
+                                    <i class="fa-solid fa-moon"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                    </nav>
+
+                    <nav class="main-navbar">
+                        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Menyu">
+                            <span class="hamburger-line"></span>
+                            <span class="hamburger-line"></span>
+                            <span class="hamburger-line"></span>
+                        </button>
+
+                        <a href="index.html" class="logo">
+                            <div class="logo-circle">
+                                <img src="../common/logo/baku-electronics-logo_QJeQcxF.svg" alt="logo">
+                            </div>
+                        </a>
+
+                        <button class="btn-catalog" id="catalogBtn">
+                            <svg class="btn-open" xmlns="http://www.w3.org/2000/svg" style="display: flex;"
+                                xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"
+                                fill="none">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M2.5 5.41667C2.5 3.22899 2.52342 2.5 5.41667 2.5C8.30991 2.5 8.33333 3.22899 8.33333 5.41667C8.33333 7.60434 8.34256 8.33333 5.41667 8.33333C2.49077 8.33333 2.5 7.60434 2.5 5.41667Z"
+                                    stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                </path>
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M11.667 5.41667C11.667 3.22899 11.6904 2.5 14.5837 2.5C17.4769 2.5 17.5003 3.22899 17.5003 5.41667C17.5003 7.60434 17.5096 8.33333 14.5837 8.33333C11.6578 8.33333 11.667 7.60434 11.667 5.41667Z"
+                                    stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                </path>
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M2.5 14.5833C2.5 12.3957 2.52342 11.6667 5.41667 11.6667C8.30991 11.6667 8.33333 12.3957 8.33333 14.5833C8.33333 16.771 8.34256 17.5 5.41667 17.5C2.49077 17.5 2.5 16.771 2.5 14.5833Z"
+                                    stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                </path>
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M11.667 14.5833C11.667 12.3957 11.6904 11.6667 14.5837 11.6667C17.4769 11.6667 17.5003 12.3957 17.5003 14.5833C17.5003 16.771 17.5096 17.5 14.5837 17.5C11.6578 17.5 11.667 16.771 11.667 14.5833Z"
+                                    stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                </path>
+                            </svg>
+                            <svg class="btn-close" xmlns="http://www.w3.org/2000/svg" style="display: none;"
+                                xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 13 13"
+                                fill="none">
+                                <path d="M1 1L12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                                </path>
+                                <path d="M12 1L1 12" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                                </path>
+                            </svg>
+                            <span class="btn-catalog-text">Kataloq</span>
+                        </button>
+
+                        <form class="search-form" action="/search" method="GET">
+                            <div class="search-bar">
+                                <input placeholder="Məhsul axtar..." autocomplete="off" class="search-input" value=""
+                                    id="input">
+                                <button type="submit" id="submitBtn" class="search-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="none"
+                                        viewBox="0 0 18 19" class="SearchBar_SearchBarButtonIcon__6xNk6">
+                                        <circle cx="8.805" cy="8.806" r="7.49" stroke="currentColor"
+                                            stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+                                        </circle>
+                                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                            stroke-width="2" d="m14.015 14.404 2.937 2.93"></path>
+                                    </svg>
+                                </button>
+                            </div>
+                        </form>
+
+                        <div class="nav-actions">
+                            <a href="basket.html" class="action-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="25" viewBox="0 0 26 25"
+                                    fill="none">
+                                    <path
+                                        d="M3.62061 3.38533L5.78727 3.76033L6.7904 15.7114C6.87061 16.6874 7.68623 17.4364 8.6654 17.4332H20.0289C20.9633 17.4353 21.756 16.7478 21.8883 15.8228L22.8769 8.99158C22.9873 8.22804 22.4571 7.51971 21.6946 7.40929C21.6279 7.39991 6.13519 7.39471 6.13519 7.39471"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round"></path>
+                                    <path d="M15.4702 11.2446H18.3588" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round"></path>
+                                    <path fill-rule="evenodd" clip-rule="evenodd"
+                                        d="M8.20924 21.0443C8.52279 21.0443 8.77591 21.2984 8.77591 21.6109C8.77591 21.9245 8.52279 22.1786 8.20924 22.1786C7.8957 22.1786 7.64258 21.9245 7.64258 21.6109C7.64258 21.2984 7.8957 21.0443 8.20924 21.0443Z"
+                                        fill="currentColor" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round"></path>
+                                    <path fill-rule="evenodd" clip-rule="evenodd"
+                                        d="M19.9602 21.0443C20.2738 21.0443 20.5279 21.2984 20.5279 21.6109C20.5279 21.9245 20.2738 22.1786 19.9602 22.1786C19.6467 22.1786 19.3936 21.9245 19.3936 21.6109C19.3936 21.2984 19.6467 21.0443 19.9602 21.0443Z"
+                                        fill="currentColor" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                                <span class="basket-count">0</span>
+                            </a>
+                            <a href="wishlist.html" class="action-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="25" viewBox="0 0 26 25"
+                                    fill="none">
+                                    <path fill-rule="evenodd" clip-rule="evenodd"
+                                        d="M3.8942 12.0816C2.77649 8.59201 4.08274 4.60347 7.74628 3.42326C9.67336 2.80138 11.8004 3.16805 13.4025 4.37326C14.9182 3.20138 17.1234 2.80555 19.0484 3.42326C22.7119 4.60347 24.0265 8.59201 22.9098 12.0816C21.1702 17.6128 13.4025 21.8733 13.4025 21.8733C13.4025 21.8733 5.69211 17.6774 3.8942 12.0816Z"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round"></path>
+                                    <path d="M17.5688 6.97917C18.6834 7.33959 19.4709 8.33438 19.5657 9.50209"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round"></path>
+                                </svg>
+                                <span class="wishlist-count">0</span>
+                            </a>
+                            <div class="user-account-wrapper">
+                                <a href="register.html" class="action-icon logged-in">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="20" viewBox="0 0 15 20"
+                                        fill="none">
+                                        <path
+                                            d="M1 16.9231C1 13.6519 3.65185 11 6.92308 11H8.07692C11.3481 11 14 13.6519 14 16.9231C14 18.0701 13.0701 19 11.9231 19H3.07692C1.92987 19 1 18.0701 1 16.9231Z"
+                                            stroke="currentColor" stroke-width="2"></path>
+                                        <rect x="4" y="1" width="7" height="7" rx="3.5" stroke="currentColor"
+                                            stroke-width="2"></rect>
+                                    </svg>
+                                </a>
+
+                                <div class="user-dropdown-menu">
+                                    <div class="user-info">
+                                        <span class="fullname">John Doe</span>
+                                        <span class="email">john@example.com</span>
+                                    </div>
+                                    <ul>
+                                        <li class="logout-li">
+                                            <a href="/logout">
+                                                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                                                Çıxış et
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+            <nav class="mega-menu" id="megaMenu">
+                <div class="mega-menu-container" id="megaMenuContainer">
+
+                    <ul class="menu-sidebar">
+                        <li class="menu-item active" data-target="cat-smartfonlar">
+                            <i class="fa-solid fa-mobile-screen"></i>
+                            <span>Smartfonlar və aksessuarlar</span>
+                        </li>
+                        <li class="menu-item" data-target="cat-notbuklar">
+                            <i class="fa-solid fa-laptop"></i>
+                            <span>Notbuklar və kompüter texnikası</span>
+                        </li>
+                    </ul>
+
+                    <div class="menu-content">
+
+                        <div class="content-panel active" id="cat-smartfonlar">
+                            <div class="links-wrapper">
+
+                                <div class="link-column">
+                                    <h4>Smartfonlar</h4>
+                                    <a href="product-page.html">Apple</a>
+                                    <a href="product-page.html">Samsung</a>
+                                    <a href="product-page.html">Xiaomi</a>
+                                    <a href="product-page.html">Huawei</a>
+                                    <a href="product-page.html">Honor</a>
+                                    <a href="product-page.html">Poco</a>
+                                </div>
+
+                                <div class="link-column">
+                                    <h4>Düyməli telefonlar</h4>
+                                    <a href="#">Nokia</a>
+                                    <a href="#">Energizer</a>
+                                    <a href="#">Panasonic</a>
+
+                                    <h4 class="mt-4">Planşetlər</h4>
+                                    <a href="#">Apple (iPad)</a>
+                                    <a href="#">Samsung</a>
+                                    <a href="#">Lenovo</a>
+                                </div>
+
+                                <div class="link-column">
+                                    <h4>Smart saatlar</h4>
+                                    <a href="#">Apple Watch</a>
+                                    <a href="#">Samsung Galaxy Watch</a>
+                                    <a href="#">Garmin</a>
+                                    <a href="#">Amazfit</a>
+                                </div>
+
+                                <div class="link-column">
+                                    <h4>Qulaqlıqlar</h4>
+                                    <a href="#">Simsiz qulaqlıqlar</a>
+                                    <a href="#">Simli qulaqlıqlar</a>
+                                    <a href="#">Oyun üçün qulaqlıqlar</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-panel" id="cat-notbuklar">
+                            <div class="links-wrapper">
+                                <div class="link-column">
+                                    <h4>Notbuklar</h4>
+                                    <a href="#">MacBook</a>
+                                    <a href="#">Asus</a>
+                                    <a href="#">Lenovo</a>
+                                    <a href="#">HP</a>
+                                </div>
+                                <div class="link-column">
+                                    <h4>Aksessuarlar</h4>
+                                    <a href="#">Maus</a>
+                                    <a href="#">Klaviatura</a>
+                                    <a href="#">Çanta</a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </nav>
+            <aside class="sidebar" id="sidebar">
+                <div class="sidebar-header">
+                    <a href="index.html" class="logo">
+                        <div class="logo-circle">
+                            <img src="../common/logo/baku-electronics-logo_QJeQcxF.svg" alt="logo">
+                        </div>
+                    </a>
+                    <button class="sidebar-close" id="sidebarClose" aria-label="Bağla">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+                <nav class="sidebar-nav">
+                    <a href="campaigns.html" class="sidebar-link active">
+                        <i class="fa-solid fa-tag"></i> Kampaniyalar
+                    </a>
+                    <a href="corporateSales.html" class="sidebar-link">
+                        <i class="fa-solid fa-building"></i> Korporativ satışlar
+                    </a>
+                    <a href="shops.html" class="sidebar-link">
+                        <i class="fa-solid fa-location-dot"></i> Mağazalar
+                    </a>
+                    <a href="partners.html" class="sidebar-link">
+                        <i class="fa-solid fa-handshake"></i> Partnyorlar
+                    </a>
+                    <a href="buyer-protection.html" class="sidebar-link">
+                        <i class="fa-solid fa-shield"></i> Arxayın al
+                    </a>
+                    <a href="customer-card.html" class="sidebar-link">
+                        <i class="fa-solid fa-id-card"></i> Müştəri kartı
+                    </a>
+                    <a href="guarantee.html" class="sidebar-link">
+                        <i class="fa-solid fa-certificate"></i> Zəmanət
+                    </a>
+                </nav>
+                <div class="sidebar-footer">
+                    <div class="sidebar-actions">
+                        <a href="basket.html" class="sidebar-action">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="25" viewBox="0 0 26 25"
+                                fill="none">
+                                <path
+                                    d="M3.62061 3.38533L5.78727 3.76033L6.7904 15.7114C6.87061 16.6874 7.68623 17.4364 8.6654 17.4332H20.0289C20.9633 17.4353 21.756 16.7478 21.8883 15.8228L22.8769 8.99158C22.9873 8.22804 22.4571 7.51971 21.6946 7.40929C21.6279 7.39991 6.13519 7.39471 6.13519 7.39471"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round"></path>
+                                <path d="M15.4702 11.2446H18.3588" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round"></path>
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M8.20924 21.0443C8.52279 21.0443 8.77591 21.2984 8.77591 21.6109C8.77591 21.9245 8.52279 22.1786 8.20924 22.1786C7.8957 22.1786 7.64258 21.9245 7.64258 21.6109C7.64258 21.2984 7.8957 21.0443 8.20924 21.0443Z"
+                                    fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round"></path>
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M19.9602 21.0443C20.2738 21.0443 20.5279 21.2984 20.5279 21.6109C20.5279 21.9245 20.2738 22.1786 19.9602 22.1786C19.6467 22.1786 19.3936 21.9245 19.3936 21.6109C19.3936 21.2984 19.6467 21.0443 19.9602 21.0443Z"
+                                    fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round"></path>
+                            </svg>
+                            <span>Səbət</span>
+                        </a>
+                        <a href="wishlist.html" class="sidebar-action">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="25" viewBox="0 0 26 25"
+                                fill="none">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M3.8942 12.0816C2.77649 8.59201 4.08274 4.60347 7.74628 3.42326C9.67336 2.80138 11.8004 3.16805 13.4025 4.37326C14.9182 3.20138 17.1234 2.80555 19.0484 3.42326C22.7119 4.60347 24.0265 8.59201 22.9098 12.0816C21.1702 17.6128 13.4025 21.8733 13.4025 21.8733C13.4025 21.8733 5.69211 17.6774 3.8942 12.0816Z"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round"></path>
+                                <path d="M17.5688 6.97917C18.6834 7.33959 19.4709 8.33438 19.5657 9.50209"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round"></path>
+                            </svg>
+                            <span>Sevimlilərim</span>
+                        </a>
+                        <div class="sidebar-user-profile">
+                            <div class="profile-header">
+                                <div class="avatar">
+                                    <i class="fa-solid fa-user"></i>
+                                </div>
+                                <div class="info">
+                                    <span class="name">John Doe</span>
+                                </div>
+                            </div>
+                            <a href="/logout" class="logout-btn" title="Çıxış et">
+                                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="sidebar-theme">
+                        <span>Qaranlıq rejim</span>
+                        <div class="toggle-switch" id="sidebarThemeToggle">
+                            <div class="toggle-thumb">
+                                <i class="fa-solid fa-moon"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <div class="overlay" id="overlay"></div>
+        </section>
+    </header>
+
+
+    <main>
+        <section id="slider-section">
+            <div class="slider-container">
+
+                <button class="slider-nav-btn prev" id="sliderPrevBtn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="none" viewBox="0 0 29 29">
+                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                            d="M12.629 21.627l-6.915-6.885 6.915-6.886M5.715 14.742h17.142"></path>
+                    </svg>
+                </button>
+
+                <div class="slider-track" id="sliderTrack">
+
+                    <div class="slide-item">
+                        <a href="#">
+                            <img src="./assets/images/slider/dark-flash-923x520.jpg" alt="Slide 1" draggable="false">
+                        </a>
+                    </div>
+
+                    <div class="slide-item">
+                        <a href="#">
+                            <img src="./assets/images/slider/macbook-923x520.jpg" alt="Slide 2" draggable="false">
+                        </a>
+                    </div>
+
+                    <div class="slide-item">
+                        <a href="#">
+                            <img src="./assets/images/slider/whatsapp-channel-923x520.jpg" alt="Slide 3"
+                                draggable="false">
+                        </a>
+                    </div>
+
+                    <div class="slide-item">
+                        <a href="#">
+                            <img src="./assets/images/slider/xerox-923x520.jpg" alt="Slide 4" draggable="false">
+                        </a>
+                    </div>
+
+                    <div class="slide-item">
+                        <a href="#">
+                            <img src="./assets/images/slider/17-pro-923x520.jpg" alt="Slide 5" draggable="false">
+                        </a>
+                    </div>
+
+                </div>
+
+                <button class="slider-nav-btn next" id="sliderNextBtn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="none" viewBox="0 0 29 29">
+                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                            d="M16.371 7.373l6.915 6.885-6.915 6.886M23.285 14.258H6.143"></path>
+                    </svg>
+                </button>
+
+            </div>
+        </section>
+        <section id="info-card">
+            <div class="info-container">
+                <div class="card-list">
+                    <a href="buyer-protection.html" class="card-box">
+                        <div class="icon-wrapper">
+                            <img alt="Arxayın al!" src="./assets/images/card-info-icons/arxayin-al.svg"
+                                draggable="false">
+                        </div>
+                        <div class="content">
+                            <h3 class="title">Arxayın al!</h3>
+                            <span class="description">30 günə qədər dəyiş, qaytar.</span>
+                        </div>
+                    </a>
+
+                    <a href="installment.html" class="card-box">
+                        <div class="icon-wrapper">
+                            <img alt="Hissə-hissə ödəniş"
+                                src="./assets/images/card-info-icons/endirimli-qiymeti-6ay.svg" draggable="false">
+                        </div>
+                        <div class="content">
+                            <h3 class="title">Hissə-hissə ödəniş</h3>
+                            <span class="description">Endirimli qiyməti 6 aya bölmək imkanı.</span>
+                        </div>
+                    </a>
+
+                    <a href="delivery-payment.html" class="card-box">
+                        <div class="icon-wrapper">
+                            <img alt="Sürətli çatdırılma" src="./assets/images/card-info-icons/suretli-catdirilma.svg"
+                                draggable="false">
+                        </div>
+                        <div class="content">
+                            <h3 class="title">Sürətli çatdırılma</h3>
+                            <span class="description">24 saata Bakı, Sumqayıt və Xırdalana çatdırılma.</span>
+                        </div>
+                    </a>
+
+                    <a href="delivery-payment.html" class="card-box">
+                        <div class="icon-wrapper">
+                            <img alt="Ödəniş rahatlığı" src="./assets/images/card-info-icons/odenis-rahatligi.svg"
+                                draggable="false">
+                        </div>
+                        <div class="content">
+                            <h3 class="title">Ödəniş rahatlığı</h3>
+                            <span class="description">Kart, nağd, taksit və ya qapıda ödəmə.</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section id="best-seller">
+            <div class="bs-container">
+                <div class="products-header">
+                    <p class="subtitle">Ən çox satılanlar</p>
+                    <h2 class="title">Bu məhsullar hər kəsin sevimlisidir!</h2>
+                </div>
+
+                <div class="products-grid">
+
+                    <div class="item-card">
+                        <div class="card-media">
+                            <div class="discount-label">- 200 ₼</div>
+
+                            <a href="product-detail.html" class="image-link">
+                                <img src="./assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp"
+                                    alt="Motosiklet" draggable="false">
+                            </a>
+                        </div>
+
+                        <div class="card-info">
+                            <div class="rating-row">
+                                <span class="star-rating"><i class="fa-solid fa-star"></i> 0</span>
+                                <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> 0 rəy</span>
+                            </div>
+                            <a href="product-detail.html" class="product-title">Motosiklet MINSK D4 125 GREY</a>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="price-container">
+                                <div class="cash-price">
+                                    <span class="old-price">2699 ₼</span>
+                                    <span class="new-price">2499 ₼</span>
+                                </div>
+                                <div class="credit-price">
+                                    <span class="period">6 ay</span>
+                                    <span class="month-val">416.5 ₼</span>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                <button class="add-to-cart-btn">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span>Səbətə əlavə et</span>
+                                </button>
+                                <button class="add-to-fav-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-card">
+                        <div class="card-media">
+                            <div class="discount-label">- 200 ₼</div>
+
+                            <a href="product-detail.html" class="image-link">
+                                <img src="./assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp"
+                                    alt="Motosiklet" draggable="false">
+                            </a>
+                        </div>
+
+                        <div class="card-info">
+                            <div class="rating-row">
+                                <span class="star-rating"><i class="fa-solid fa-star"></i> 0</span>
+                                <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> 0 rəy</span>
+                            </div>
+                            <a href="product-detail.html" class="product-title">Motosiklet MINSK D4 125 GREY</a>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="price-container">
+                                <div class="cash-price">
+                                    <span class="old-price">2699 ₼</span>
+                                    <span class="new-price">2499 ₼</span>
+                                </div>
+                                <div class="credit-price">
+                                    <span class="period">6 ay</span>
+                                    <span class="month-val">416.5 ₼</span>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                <button class="add-to-cart-btn">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span>Səbətə əlavə et</span>
+                                </button>
+                                <button class="add-to-fav-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-card">
+                        <div class="card-media">
+                            <div class="discount-label">- 200 ₼</div>
+
+                            <a href="product-detail.html" class="image-link">
+                                <img src="./assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp"
+                                    alt="Motosiklet" draggable="false">
+                            </a>
+                        </div>
+
+                        <div class="card-info">
+                            <div class="rating-row">
+                                <span class="star-rating"><i class="fa-solid fa-star"></i> 0</span>
+                                <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> 0 rəy</span>
+                            </div>
+                            <a href="product-detail.html" class="product-title">Motosiklet MINSK D4 125 GREY</a>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="price-container">
+                                <div class="cash-price">
+                                    <span class="old-price">2699 ₼</span>
+                                    <span class="new-price">2499 ₼</span>
+                                </div>
+                                <div class="credit-price">
+                                    <span class="period">6 ay</span>
+                                    <span class="month-val">416.5 ₼</span>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                <button class="add-to-cart-btn">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span>Səbətə əlavə et</span>
+                                </button>
+                                <button class="add-to-fav-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-card">
+                        <div class="card-media">
+                            <div class="discount-label">- 200 ₼</div>
+
+                            <a href="product-detail.html" class="image-link">
+                                <img src="./assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp"
+                                    alt="Motosiklet" draggable="false">
+                            </a>
+                        </div>
+
+                        <div class="card-info">
+                            <div class="rating-row">
+                                <span class="star-rating"><i class="fa-solid fa-star"></i> 0</span>
+                                <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> 0 rəy</span>
+                            </div>
+                            <a href="product-detail.html" class="product-title">Motosiklet MINSK D4 125 GREY</a>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="price-container">
+                                <div class="cash-price">
+                                    <span class="old-price">2699 ₼</span>
+                                    <span class="new-price">2499 ₼</span>
+                                </div>
+                                <div class="credit-price">
+                                    <span class="period">6 ay</span>
+                                    <span class="month-val">416.5 ₼</span>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                <button class="add-to-cart-btn">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span>Səbətə əlavə et</span>
+                                </button>
+                                <button class="add-to-fav-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-card">
+                        <div class="card-media">
+                            <div class="discount-label">- 200 ₼</div>
+
+                            <a href="product-detail.html" class="image-link">
+                                <img src="./assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp"
+                                    alt="Motosiklet" draggable="false">
+                            </a>
+                        </div>
+
+                        <div class="card-info">
+                            <div class="rating-row">
+                                <span class="star-rating"><i class="fa-solid fa-star"></i> 0</span>
+                                <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> 0 rəy</span>
+                            </div>
+                            <a href="product-detail.html" class="product-title">Motosiklet MINSK D4 125 GREY</a>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="price-container">
+                                <div class="cash-price">
+                                    <span class="old-price">2699 ₼</span>
+                                    <span class="new-price">2499 ₼</span>
+                                </div>
+                                <div class="credit-price">
+                                    <span class="period">6 ay</span>
+                                    <span class="month-val">416.5 ₼</span>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                <button class="add-to-cart-btn">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span>Səbətə əlavə et</span>
+                                </button>
+                                <button class="add-to-fav-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-card">
+                        <div class="card-media">
+                            <div class="discount-label">- 200 ₼</div>
+
+                            <a href="product-detail.html" class="image-link">
+                                <img src="./assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp"
+                                    alt="Motosiklet" draggable="false">
+                            </a>
+                        </div>
+
+                        <div class="card-info">
+                            <div class="rating-row">
+                                <span class="star-rating"><i class="fa-solid fa-star"></i> 0</span>
+                                <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> 0 rəy</span>
+                            </div>
+                            <a href="product-detail.html" class="product-title">Motosiklet MINSK D4 125 GREY</a>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="price-container">
+                                <div class="cash-price">
+                                    <span class="old-price">2699 ₼</span>
+                                    <span class="new-price">2499 ₼</span>
+                                </div>
+                                <div class="credit-price">
+                                    <span class="period">6 ay</span>
+                                    <span class="month-val">416.5 ₼</span>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                <button class="add-to-cart-btn">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span>Səbətə əlavə et</span>
+                                </button>
+                                <button class="add-to-fav-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-card">
+                        <div class="card-media">
+                            <div class="discount-label">- 200 ₼</div>
+
+                            <a href="product-detail.html" class="image-link">
+                                <img src="./assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp"
+                                    alt="Motosiklet" draggable="false">
+                            </a>
+                        </div>
+
+                        <div class="card-info">
+                            <div class="rating-row">
+                                <span class="star-rating"><i class="fa-solid fa-star"></i> 0</span>
+                                <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> 0 rəy</span>
+                            </div>
+                            <a href="product-detail.html" class="product-title">Motosiklet MINSK D4 125 GREY</a>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="price-container">
+                                <div class="cash-price">
+                                    <span class="old-price">2699 ₼</span>
+                                    <span class="new-price">2499 ₼</span>
+                                </div>
+                                <div class="credit-price">
+                                    <span class="period">6 ay</span>
+                                    <span class="month-val">416.5 ₼</span>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                <button class="add-to-cart-btn">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span>Səbətə əlavə et</span>
+                                </button>
+                                <button class="add-to-fav-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-card">
+                        <div class="card-media">
+                            <div class="discount-label">- 200 ₼</div>
+
+                            <a href="product-detail.html" class="image-link">
+                                <img src="./assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp"
+                                    alt="Motosiklet" draggable="false">
+                            </a>
+                        </div>
+
+                        <div class="card-info">
+                            <div class="rating-row">
+                                <span class="star-rating"><i class="fa-solid fa-star"></i> 0</span>
+                                <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> 0 rəy</span>
+                            </div>
+                            <a href="product-detail.html" class="product-title">Motosiklet MINSK D4 125 GREY</a>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="price-container">
+                                <div class="cash-price">
+                                    <span class="old-price">2699 ₼</span>
+                                    <span class="new-price">2499 ₼</span>
+                                </div>
+                                <div class="credit-price">
+                                    <span class="period">6 ay</span>
+                                    <span class="month-val">416.5 ₼</span>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                <button class="add-to-cart-btn">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span>Səbətə əlavə et</span>
+                                </button>
+                                <button class="add-to-fav-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-card">
+                        <div class="card-media">
+                            <div class="discount-label">- 200 ₼</div>
+
+                            <a href="product-detail.html" class="image-link">
+                                <img src="./assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp"
+                                    alt="Motosiklet" draggable="false">
+                            </a>
+                        </div>
+
+                        <div class="card-info">
+                            <div class="rating-row">
+                                <span class="star-rating"><i class="fa-solid fa-star"></i> 0</span>
+                                <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> 0 rəy</span>
+                            </div>
+                            <a href="product-detail.html" class="product-title">Motosiklet MINSK D4 125 GREY</a>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="price-container">
+                                <div class="cash-price">
+                                    <span class="old-price">2699 ₼</span>
+                                    <span class="new-price">2499 ₼</span>
+                                </div>
+                                <div class="credit-price">
+                                    <span class="period">6 ay</span>
+                                    <span class="month-val">416.5 ₼</span>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                <button class="add-to-cart-btn">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span>Səbətə əlavə et</span>
+                                </button>
+                                <button class="add-to-fav-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-card">
+                        <div class="card-media">
+                            <div class="discount-label">- 200 ₼</div>
+
+                            <a href="product-detail.html" class="image-link">
+                                <img src="./assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp"
+                                    alt="Motosiklet" draggable="false">
+                            </a>
+                        </div>
+
+                        <div class="card-info">
+                            <div class="rating-row">
+                                <span class="star-rating"><i class="fa-solid fa-star"></i> 0</span>
+                                <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> 0 rəy</span>
+                            </div>
+                            <a href="product-detail.html" class="product-title">Motosiklet MINSK D4 125 GREY</a>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="price-container">
+                                <div class="cash-price">
+                                    <span class="old-price">2699 ₼</span>
+                                    <span class="new-price">2499 ₼</span>
+                                </div>
+                                <div class="credit-price">
+                                    <span class="period">6 ay</span>
+                                    <span class="month-val">416.5 ₼</span>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                <button class="add-to-cart-btn">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span>Səbətə əlavə et</span>
+                                </button>
+                                <button class="add-to-fav-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-card">
+                        <div class="card-media">
+                            <div class="discount-label">- 200 ₼</div>
+
+                            <a href="product-detail.html" class="image-link">
+                                <img src="./assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp"
+                                    alt="Motosiklet" draggable="false">
+                            </a>
+                        </div>
+
+                        <div class="card-info">
+                            <div class="rating-row">
+                                <span class="star-rating"><i class="fa-solid fa-star"></i> 0</span>
+                                <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> 0 rəy</span>
+                            </div>
+                            <a href="product-detail.html" class="product-title">Motosiklet MINSK D4 125 GREY</a>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="price-container">
+                                <div class="cash-price">
+                                    <span class="old-price">2699 ₼</span>
+                                    <span class="new-price">2499 ₼</span>
+                                </div>
+                                <div class="credit-price">
+                                    <span class="period">6 ay</span>
+                                    <span class="month-val">416.5 ₼</span>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                <button class="add-to-cart-btn">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span>Səbətə əlavə et</span>
+                                </button>
+                                <button class="add-to-fav-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-card">
+                        <div class="card-media">
+                            <div class="discount-label">- 200 ₼</div>
+
+                            <a href="product-detail.html" class="image-link">
+                                <img src="./assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp"
+                                    alt="Motosiklet" draggable="false">
+                            </a>
+                        </div>
+
+                        <div class="card-info">
+                            <div class="rating-row">
+                                <span class="star-rating"><i class="fa-solid fa-star"></i> 0</span>
+                                <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> 0 rəy</span>
+                            </div>
+                            <a href="product-detail.html" class="product-title">Motosiklet MINSK D4 125 GREY</a>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="price-container">
+                                <div class="cash-price">
+                                    <span class="old-price">2699 ₼</span>
+                                    <span class="new-price">2499 ₼</span>
+                                </div>
+                                <div class="credit-price">
+                                    <span class="period">6 ay</span>
+                                    <span class="month-val">416.5 ₼</span>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                <button class="add-to-cart-btn">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span>Səbətə əlavə et</span>
+                                </button>
+                                <button class="add-to-fav-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-card">
+                        <div class="card-media">
+                            <div class="discount-label">- 200 ₼</div>
+
+                            <a href="product-detail.html" class="image-link">
+                                <img src="./assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp"
+                                    alt="Motosiklet" draggable="false">
+                            </a>
+                        </div>
+
+                        <div class="card-info">
+                            <div class="rating-row">
+                                <span class="star-rating"><i class="fa-solid fa-star"></i> 0</span>
+                                <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> 0 rəy</span>
+                            </div>
+                            <a href="product-detail.html" class="product-title">Motosiklet MINSK D4 125 GREY</a>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="price-container">
+                                <div class="cash-price">
+                                    <span class="old-price">2699 ₼</span>
+                                    <span class="new-price">2499 ₼</span>
+                                </div>
+                                <div class="credit-price">
+                                    <span class="period">6 ay</span>
+                                    <span class="month-val">416.5 ₼</span>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                <button class="add-to-cart-btn">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span>Səbətə əlavə et</span>
+                                </button>
+                                <button class="add-to-fav-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-card">
+                        <div class="card-media">
+                            <div class="discount-label">- 200 ₼</div>
+
+                            <a href="product-detail.html" class="image-link">
+                                <img src="./assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp"
+                                    alt="Motosiklet" draggable="false">
+                            </a>
+                        </div>
+
+                        <div class="card-info">
+                            <div class="rating-row">
+                                <span class="star-rating"><i class="fa-solid fa-star"></i> 0</span>
+                                <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> 0 rəy</span>
+                            </div>
+                            <a href="product-detail.html" class="product-title">Motosiklet MINSK D4 125 GREY</a>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="price-container">
+                                <div class="cash-price">
+                                    <span class="old-price">2699 ₼</span>
+                                    <span class="new-price">2499 ₼</span>
+                                </div>
+                                <div class="credit-price">
+                                    <span class="period">6 ay</span>
+                                    <span class="month-val">416.5 ₼</span>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                <button class="add-to-cart-btn">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span>Səbətə əlavə et</span>
+                                </button>
+                                <button class="add-to-fav-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-card">
+                        <div class="card-media">
+                            <div class="discount-label">- 200 ₼</div>
+
+                            <a href="product-detail.html" class="image-link">
+                                <img src="./assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp"
+                                    alt="Motosiklet" draggable="false">
+                            </a>
+                        </div>
+
+                        <div class="card-info">
+                            <div class="rating-row">
+                                <span class="star-rating"><i class="fa-solid fa-star"></i> 0</span>
+                                <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> 0 rəy</span>
+                            </div>
+                            <a href="product-detail.html" class="product-title">Motosiklet MINSK D4 125 GREY</a>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="price-container">
+                                <div class="cash-price">
+                                    <span class="old-price">2699 ₼</span>
+                                    <span class="new-price">2499 ₼</span>
+                                </div>
+                                <div class="credit-price">
+                                    <span class="period">6 ay</span>
+                                    <span class="month-val">416.5 ₼</span>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                <button class="add-to-cart-btn">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span>Səbətə əlavə et</span>
+                                </button>
+                                <button class="add-to-fav-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-card">
+                        <div class="card-media">
+                            <div class="discount-label">- 200 ₼</div>
+
+                            <a href="product-detail.html" class="image-link">
+                                <img src="./assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp"
+                                    alt="Motosiklet" draggable="false">
+                            </a>
+                        </div>
+
+                        <div class="card-info">
+                            <div class="rating-row">
+                                <span class="star-rating"><i class="fa-solid fa-star"></i> 0</span>
+                                <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> 0 rəy</span>
+                            </div>
+                            <a href="product-detail.html" class="product-title">Motosiklet MINSK D4 125 GREY</a>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="price-container">
+                                <div class="cash-price">
+                                    <span class="old-price">2699 ₼</span>
+                                    <span class="new-price">2499 ₼</span>
+                                </div>
+                                <div class="credit-price">
+                                    <span class="period">6 ay</span>
+                                    <span class="month-val">416.5 ₼</span>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                <button class="add-to-cart-btn">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span>Səbətə əlavə et</span>
+                                </button>
+                                <button class="add-to-fav-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <section id="special-offers">
+            <div class="so-container">
+
+                <div class="offers-header d-flex justify-content-between align-items-end flex-wrap mb-5">
+                    <div class="header-text">
+                        <p class="subtitle text-secondary mb-1">Özəl təkliflər</p>
+                        <h4 class="title fw-bold">Şərtlər indi daha da sadələşdi!</h4>
+                    </div>
+
+                    <div class="filter-navigation">
+                        <ul class="nav nav-underline offer-tabs">
+                            <li class="nav-item filter-item active" data-filter="valentines">
+                                <button class="nav-link active">Smartfonlar</button>
+                            </li>
+                            <li class="nav-item filter-item" data-filter="smartphones">
+                                <button class="nav-link">Televizorlar</button>
+                            </li>
+                            <li class="nav-item filter-item" data-filter="tvs">
+                                <button class="nav-link">Notbuklar</button>
+                            </li>
+                            <li class="nav-item filter-item" data-filter="laptops">
+                                <button class="nav-link">Soyuducular</button>
+                            </li>
+                            <li class="nav-item filter-item" data-filter="refrigerators">
+                                <button class="nav-link">Qabyuyan maşın</button>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="products-grid">
+
+                    <div class="item-card">
+                        <div class="card-media">
+                            <div class="discount-label">- 200 ₼</div>
+
+                            <a href="product-detail.html" class="image-link">
+                                <img src="./assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp"
+                                    alt="Motosiklet" draggable="false">
+                            </a>
+                        </div>
+
+                        <div class="card-info">
+                            <div class="rating-row">
+                                <span class="star-rating"><i class="fa-solid fa-star"></i> 0</span>
+                                <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> 0 rəy</span>
+                            </div>
+                            <a href="product-detail.html" class="product-title">Motosiklet MINSK D4 125 GREY</a>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="price-container">
+                                <div class="cash-price">
+                                    <span class="old-price">2699 ₼</span>
+                                    <span class="new-price">2499 ₼</span>
+                                </div>
+                                <div class="credit-price">
+                                    <span class="period">6 ay</span>
+                                    <span class="month-val">416.5 ₼</span>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                <button class="add-to-cart-btn">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span>Səbətə əlavə et</span>
+                                </button>
+                                <button class="add-to-fav-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-card">
+                        <div class="card-media">
+                            <div class="discount-label">- 200 ₼</div>
+
+                            <a href="product-detail.html" class="image-link">
+                                <img src="./assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp"
+                                    alt="Motosiklet" draggable="false">
+                            </a>
+                        </div>
+
+                        <div class="card-info">
+                            <div class="rating-row">
+                                <span class="star-rating"><i class="fa-solid fa-star"></i> 0</span>
+                                <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> 0 rəy</span>
+                            </div>
+                            <a href="product-detail.html" class="product-title">Motosiklet MINSK D4 125 GREY</a>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="price-container">
+                                <div class="cash-price">
+                                    <span class="old-price">2699 ₼</span>
+                                    <span class="new-price">2499 ₼</span>
+                                </div>
+                                <div class="credit-price">
+                                    <span class="period">6 ay</span>
+                                    <span class="month-val">416.5 ₼</span>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                <button class="add-to-cart-btn">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span>Səbətə əlavə et</span>
+                                </button>
+                                <button class="add-to-fav-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-card">
+                        <div class="card-media">
+                            <div class="discount-label">- 200 ₼</div>
+
+                            <a href="product-detail.html" class="image-link">
+                                <img src="./assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp"
+                                    alt="Motosiklet" draggable="false">
+                            </a>
+                        </div>
+
+                        <div class="card-info">
+                            <div class="rating-row">
+                                <span class="star-rating"><i class="fa-solid fa-star"></i> 0</span>
+                                <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> 0 rəy</span>
+                            </div>
+                            <a href="product-detail.html" class="product-title">Motosiklet MINSK D4 125 GREY</a>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="price-container">
+                                <div class="cash-price">
+                                    <span class="old-price">2699 ₼</span>
+                                    <span class="new-price">2499 ₼</span>
+                                </div>
+                                <div class="credit-price">
+                                    <span class="period">6 ay</span>
+                                    <span class="month-val">416.5 ₼</span>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                <button class="add-to-cart-btn">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span>Səbətə əlavə et</span>
+                                </button>
+                                <button class="add-to-fav-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-card">
+                        <div class="card-media">
+                            <div class="discount-label">- 200 ₼</div>
+
+                            <a href="product-detail.html" class="image-link">
+                                <img src="./assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp"
+                                    alt="Motosiklet" draggable="false">
+                            </a>
+                        </div>
+
+                        <div class="card-info">
+                            <div class="rating-row">
+                                <span class="star-rating"><i class="fa-solid fa-star"></i> 0</span>
+                                <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> 0 rəy</span>
+                            </div>
+                            <a href="product-detail.html" class="product-title">Motosiklet MINSK D4 125 GREY</a>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="price-container">
+                                <div class="cash-price">
+                                    <span class="old-price">2699 ₼</span>
+                                    <span class="new-price">2499 ₼</span>
+                                </div>
+                                <div class="credit-price">
+                                    <span class="period">6 ay</span>
+                                    <span class="month-val">416.5 ₼</span>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                <button class="add-to-cart-btn">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span>Səbətə əlavə et</span>
+                                </button>
+                                <button class="add-to-fav-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-card">
+                        <div class="card-media">
+                            <div class="discount-label">- 200 ₼</div>
+
+                            <a href="product-detail.html" class="image-link">
+                                <img src="./assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp"
+                                    alt="Motosiklet" draggable="false">
+                            </a>
+                        </div>
+
+                        <div class="card-info">
+                            <div class="rating-row">
+                                <span class="star-rating"><i class="fa-solid fa-star"></i> 0</span>
+                                <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> 0 rəy</span>
+                            </div>
+                            <a href="product-detail.html" class="product-title">Motosiklet MINSK D4 125 GREY</a>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="price-container">
+                                <div class="cash-price">
+                                    <span class="old-price">2699 ₼</span>
+                                    <span class="new-price">2499 ₼</span>
+                                </div>
+                                <div class="credit-price">
+                                    <span class="period">6 ay</span>
+                                    <span class="month-val">416.5 ₼</span>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                <button class="add-to-cart-btn">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span>Səbətə əlavə et</span>
+                                </button>
+                                <button class="add-to-fav-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-card">
+                        <div class="card-media">
+                            <div class="discount-label">- 200 ₼</div>
+
+                            <a href="product-detail.html" class="image-link">
+                                <img src="./assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp"
+                                    alt="Motosiklet" draggable="false">
+                            </a>
+                        </div>
+
+                        <div class="card-info">
+                            <div class="rating-row">
+                                <span class="star-rating"><i class="fa-solid fa-star"></i> 0</span>
+                                <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> 0 rəy</span>
+                            </div>
+                            <a href="product-detail.html" class="product-title">Motosiklet MINSK D4 125 GREY</a>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="price-container">
+                                <div class="cash-price">
+                                    <span class="old-price">2699 ₼</span>
+                                    <span class="new-price">2499 ₼</span>
+                                </div>
+                                <div class="credit-price">
+                                    <span class="period">6 ay</span>
+                                    <span class="month-val">416.5 ₼</span>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                <button class="add-to-cart-btn">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span>Səbətə əlavə et</span>
+                                </button>
+                                <button class="add-to-fav-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-card">
+                        <div class="card-media">
+                            <div class="discount-label">- 200 ₼</div>
+
+                            <a href="product-detail.html" class="image-link">
+                                <img src="./assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp"
+                                    alt="Motosiklet" draggable="false">
+                            </a>
+                        </div>
+
+                        <div class="card-info">
+                            <div class="rating-row">
+                                <span class="star-rating"><i class="fa-solid fa-star"></i> 0</span>
+                                <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> 0 rəy</span>
+                            </div>
+                            <a href="product-detail.html" class="product-title">Motosiklet MINSK D4 125 GREY</a>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="price-container">
+                                <div class="cash-price">
+                                    <span class="old-price">2699 ₼</span>
+                                    <span class="new-price">2499 ₼</span>
+                                </div>
+                                <div class="credit-price">
+                                    <span class="period">6 ay</span>
+                                    <span class="month-val">416.5 ₼</span>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                <button class="add-to-cart-btn">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span>Səbətə əlavə et</span>
+                                </button>
+                                <button class="add-to-fav-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-card">
+                        <div class="card-media">
+                            <div class="discount-label">- 200 ₼</div>
+
+                            <a href="product-detail.html" class="image-link">
+                                <img src="./assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp"
+                                    alt="Motosiklet" draggable="false">
+                            </a>
+                        </div>
+
+                        <div class="card-info">
+                            <div class="rating-row">
+                                <span class="star-rating"><i class="fa-solid fa-star"></i> 0</span>
+                                <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> 0 rəy</span>
+                            </div>
+                            <a href="product-detail.html" class="product-title">Motosiklet MINSK D4 125 GREY</a>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="price-container">
+                                <div class="cash-price">
+                                    <span class="old-price">2699 ₼</span>
+                                    <span class="new-price">2499 ₼</span>
+                                </div>
+                                <div class="credit-price">
+                                    <span class="period">6 ay</span>
+                                    <span class="month-val">416.5 ₼</span>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                <button class="add-to-cart-btn">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span>Səbətə əlavə et</span>
+                                </button>
+                                <button class="add-to-fav-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <section id="youtube-reviews">
+            <div class="reviews-container">
+                <div class="reviews-header">
+                    <div class="header-left">
+                        <p class="subtitle">Youtube kanalımız</p>
+                        <h2 class="title fw-bold">Texno icmallarla düzgün seçim et!</h2>
+                    </div>
+                    <a href="https://www.youtube.com/user/BakuElectronicsMMC" target="_blank" class="btn-go-channel">
+                        Kanalımıza keçid et
+                    </a>
+                </div>
+
+                <div class="videos-grid">
+                    <div class="video-card" data-bs-toggle="modal" data-bs-target="#videoPopup"
+                        data-video-url="https://www.youtube.com/embed/oAqbttd2oGc">
+                        <div class="video-thumb">
+                            <img src="./assets/images/video-reviews/Notbuk_Asus_ROG_STRIX_G16.jpg" alt=" ">
+                            <div class="play-btn">
+                                <i class="fa-solid fa-play"></i>
+                            </div>
+                        </div>
+                        <h5 class="video-title">Notbuk Asus ROG STRIX G16</h5>
+                    </div>
+
+                    <div class="video-card" data-bs-toggle="modal" data-bs-target="#videoPopup"
+                        data-video-url="https://www.youtube.com/embed/uVo-qnYGiFY">
+                        <div class="video-thumb">
+                            <img src="./assets/images/video-reviews/Soyuducu_Samsung_Bespoke_AI.jpg" alt="">
+                            <div class="play-btn">
+                                <i class="fa-solid fa-play"></i>
+                            </div>
+                        </div>
+                        <h5 class="video-title">Samsung Bespoke AI - mətbəxinə uyğun ağıllı soyuducu</h5>
+                    </div>
+
+                    <div class="video-card" data-bs-toggle="modal" data-bs-target="#videoPopup"
+                        data-video-url="https://www.youtube.com/embed/wWvdN5mZsfA">
+                        <div class="video-thumb">
+                            <img src="./assets/images/video-reviews/TV_Samsung_OLED_S95F.jpg" alt="">
+                            <div class="play-btn">
+                                <i class="fa-solid fa-play"></i>
+                            </div>
+                        </div>
+                        <h5 class="video-title">Samsung OLED S95F isə hər səhnəni canlandırır.</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="videoPopup" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-lg">
+                    <div class="modal-content bg-transparent border-0">
+                        <div class="modal-header border-0 p-0 justify-content-end">
+                            <button type="button" class="btn-close btn-close-white mb-2" data-bs-dismiss="modal"
+                                aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body p-0">
+                            <div class="ratio ratio-16x9 shadow-lg"
+                                style="border-radius: 15px; overflow: hidden; background: #000;">
+                                <iframe id="videoIframe" src="" allow="autoplay; encrypted-media"
+                                    allowfullscreen></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="pre-order-cards">
+            <div class="po-container">
+                <div class="cards-contnent">
+                    <div class="card-item">
+                        <div class="left">
+                            <span class="title">Uşaqlar üçün inhalyatorlar</span>
+                            <div class="text">
+                                <p>Uşaqlar üçün təhlükəsiz və effektiv inhalyatorlar</p>
+                            </div>
+                            <div class="button">
+                                <a href="product-page.html"> İndi al </a>
+                            </div>
+                        </div>
+                        <div class="right">
+                            <div class="r-img">
+                                <img src="./assets/images/inhalyator/inhalyator-main.webp" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-item">
+                        <div class="left">
+                            <span class="title">Günə bir az oyun qat</span>
+                            <div class="text">
+                                <p>Əyləncə, sevinc və oyun bir yerdə.</p>
+                            </div>
+                            <div class="button">
+                                <a href="product-page.html"> İndi al </a>
+                            </div>
+                        </div>
+                        <div class="right">
+                            <div class="r-img">
+                                <img src="./assets/images/Sony_PlayStation_5_Slim_Blue-Ray_with_FC26_PS5SLIMFC26.webp"
+                                    alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="news-blog">
+            <div class="nb-container">
+
+                <div class="blog-header d-flex justify-content-between align-items-end">
+                    <div class="header-left">
+                        <p class="subtitle">Bloq və xəbərlər</p>
+                        <h2 class="title">Ən son yeniliklərdən xəbərdar ol!</h2>
+                    </div>
+                    <a href="news.html" class="btn-all-news">Xəbərlərə keçid et</a>
+                </div>
+
+                <div class="row g-4 mt-2">
+
+                    <div class="col-12 col-md-6">
+                        <a href="news-detail.html" class="blog-card">
+                            <div class="card-img">
+                                <img src="./assets/images/blogs/televizorlar-2026.png" alt="14 Fevral">
+                                <div class="badge-overlay">Ətraflı</div>
+                            </div>
+                            <h5 class="blog-title">14 Fevralda nə almaq olar? – Elektronika hədiyyə fikirləri 2026</h5>
+                        </a>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <a href="news-detail.html" class="blog-card">
+                            <div class="card-img">
+                                <img src="./assets/images/blogs/ipad-modelleri-ve-qiymetleri.png" alt="Televizorlar">
+                                <div class="badge-overlay">Ətraflı</div>
+                            </div>
+                            <h5 class="blog-title">Televizorlar 2026 – Hansı televizoru almaq daha məqsədəuyğundur?</h5>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <section id="brand-list">
+            <div class="container-fluid p-0">
+                <div class="logos-wrapper">
+
+                    <div class="logos-slide">
+                        <div class="brand-card"><img src="./assets/images/brands/apple.jpg" alt=""></div>
+                        <div class="brand-card"><img src="./assets/images/brands/bosch.jpg" alt=""></div>
+                        <div class="brand-card"><img src="./assets/images/brands/delonghi.jpg" alt=""></div>
+                        <div class="brand-card"><img src="./assets/images/brands/Karcher-Logo.png" alt=""></div>
+                        <div class="brand-card"><img src="./assets/images/brands/midea.jpg" alt=""></div>
+                        <div class="brand-card"><img src="./assets/images/brands/Moulinex.jpg" alt=""></div>
+                        <div class="brand-card"><img src="./assets/images/brands/Samsung-Symbol.png" alt=""></div>
+                        <div class="brand-card"><img src="./assets/images/brands/Sony.jpg" alt=""></div>
+                        <div class="brand-card"><img src="./assets/images/brands/TTEC.jpg" alt=""></div>
+                    </div>
+
+                    <div class="logos-slide">
+                        <div class="brand-card"><img src="./assets/images/brands/apple.jpg" alt=""></div>
+                        <div class="brand-card"><img src="./assets/images/brands/bosch.jpg" alt=""></div>
+                        <div class="brand-card"><img src="./assets/images/brands/delonghi.jpg" alt=""></div>
+                        <div class="brand-card"><img src="./assets/images/brands/Karcher-Logo.png" alt=""></div>
+                        <div class="brand-card"><img src="./assets/images/brands/midea.jpg" alt=""></div>
+                        <div class="brand-card"><img src="./assets/images/brands/Moulinex.jpg" alt=""></div>
+                        <div class="brand-card"><img src="./assets/images/brands/Samsung-Symbol.png" alt=""></div>
+                        <div class="brand-card"><img src="./assets/images/brands/Sony.jpg" alt=""></div>
+                        <div class="brand-card"><img src="./assets/images/brands/TTEC.jpg" alt=""></div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <section id="footer-section">
+            <div class="footer-container">
+
+                <div class="footer-top">
+
+                    <div class="subscribe-box">
+                        <span class="subscribe-title">Yeniliklərdən ilk sən xəbərdar ol!</span>
+                        <form id="subscribeForm" class="email-form" autocomplete="off">
+                            <input type="email" id="subscribeEmail" placeholder="E-poçt" class="form-input" name="email"
+                                required>
+                            <button type="submit" class="form-submit">Abunə ol</button>
+                        </form>
+                    </div>
+
+                    <div class="top-menu">
+                        <div class="top-menu-group">
+                            <h6 class="group-title">Alıcılara</h6>
+                            <div class="group-links">
+                                <a href="installment.html">Nisyə alış</a>
+                                <a href="shops.html">Mağazalar</a>
+                                <a href="delivery-payment.html">Çatdırılma və ödəniş</a>
+                                <a href="buyer-protection.html">Arxayın al</a>
+                            </div>
+                        </div>
+
+                        <div class="top-menu-group">
+                            <h6 class="group-title">Məlumat</h6>
+                            <div class="group-links">
+                                <a href="campaigns.html">Kampaniyalar</a>
+                                <a href="customer-card.html">Müştəri kartı</a>
+                                <a href="news.html">Bloq və xəbərlər</a>
+                                <a href="guarantee.html">Zәmanәt</a>
+                            </div>
+                        </div>
+
+                        <div class="top-menu-group">
+                            <h6 class="group-title">Haqqımızda</h6>
+                            <div class="group-links">
+                                <a href="about.html">Haqqımızda</a>
+                                <a href="corporateSales.html">Korporativ satışlar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-main">
+                    <div class="social-media">
+                        <span class="social-media-title">Bizi sosial mediada izləyin:</span>
+                        <div class="social-media-icons">
+                            <a target="_blank" href="https://www.facebook.com/bakuelectronics.mmc"><i
+                                    class="fa-brands fa-facebook-f"></i></a>
+                            <a target="_blank" href="https://www.youtube.com/user/BakuElectronicsMMC"><i
+                                    class="fa-brands fa-youtube"></i></a>
+                            <a target="_blank" href="https://www.instagram.com/bakuelectronics.az/"><i
+                                    class="fa-brands fa-instagram"></i></a>
+                            <a target="_blank" href="https://www.linkedin.com/company/bakuelectronics/"><i
+                                    class="fa-brands fa-linkedin-in"></i></a>
+                            <a target="_blank" href="https://t.me/baku_electronics"><i
+                                    class="fa-brands fa-telegram"></i></a>
+                            <a target="_blank" href="https://www.tiktok.com/@bakuelectronics"><i
+                                    class="fa-brands fa-tiktok"></i></a>
+                            <a target="_blank" href="https://whatsapp.com/channel/0029Vb4c8tl0lwgzdt5Lup0O"><i
+                                    class="fa-brands fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-call">
+                        <i class="fa-solid fa-phone-volume me-2"></i>
+                        <span>143</span>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p class="bottom-copyright">Copyright © 2026 Baku Electronics. Bütün hüquqlar
+                        qorunur.</p>
+                </div>
+
+            </div>
+        </section>
+    </footer>
+
+    <script src="../common/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>

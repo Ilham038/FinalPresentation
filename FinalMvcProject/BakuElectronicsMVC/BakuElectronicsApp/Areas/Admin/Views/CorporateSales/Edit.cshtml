@@ -1,0 +1,93 @@
+﻿@model CorporateSalesEditVM
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h4 class="fw-bold mb-0">Edit Corporate Sales Content</h4>
+    <a asp-area="Admin" asp-controller="CorporateSales" asp-action="Index" class="btn btn-secondary">Back</a>
+</div>
+
+<div class="card shadow-sm border-0" style="border-radius:14px;">
+    <div class="card-body">
+        <form method="post" enctype="multipart/form-data">
+            @Html.AntiForgeryToken()
+
+            <input type="hidden" asp-for="Id" />
+            <input type="hidden" asp-for="ExistingImage" />
+
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Current Banner</label><br />
+                <img src="~/@Model.ExistingImage"
+                     style="width:260px;height:140px;object-fit:cover;border-radius:12px;" />
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Photo" class="form-label fw-semibold">New Banner Image</label>
+                <input asp-for="Photo" type="file" class="form-control" accept="image/*" />
+                <span asp-validation-for="Photo" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Title" class="form-label fw-semibold">Title</label>
+                <input asp-for="Title" class="form-control" />
+                <span asp-validation-for="Title" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="MainHighlightText" class="form-label fw-semibold">Main Highlight Text</label>
+                <input asp-for="MainHighlightText" class="form-control" />
+                <span asp-validation-for="MainHighlightText" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="FirstDescription" class="form-label fw-semibold">First Description</label>
+                <textarea asp-for="FirstDescription" class="form-control" rows="5"></textarea>
+                <span asp-validation-for="FirstDescription" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="AdvantagesTitle" class="form-label fw-semibold">Advantages Title</label>
+                <input asp-for="AdvantagesTitle" class="form-control" />
+                <span asp-validation-for="AdvantagesTitle" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="FirstAdvantage" class="form-label fw-semibold">First Advantage</label>
+                <input asp-for="FirstAdvantage" class="form-control" />
+                <span asp-validation-for="FirstAdvantage" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="SecondAdvantage" class="form-label fw-semibold">Second Advantage</label>
+                <input asp-for="SecondAdvantage" class="form-control" />
+                <span asp-validation-for="SecondAdvantage" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="ThirdAdvantage" class="form-label fw-semibold">Third Advantage</label>
+                <input asp-for="ThirdAdvantage" class="form-control" />
+                <span asp-validation-for="ThirdAdvantage" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="BottomDescription" class="form-label fw-semibold">Bottom Description</label>
+                <textarea asp-for="BottomDescription" class="form-control" rows="4"></textarea>
+                <span asp-validation-for="BottomDescription" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="ContactTitle" class="form-label fw-semibold">Contact Title</label>
+                <input asp-for="ContactTitle" class="form-control" />
+                <span asp-validation-for="ContactTitle" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="FooterHighlightText" class="form-label fw-semibold">Footer Highlight Text</label>
+                <input asp-for="FooterHighlightText" class="form-control" />
+                <span asp-validation-for="FooterHighlightText" class="text-danger"></span>
+            </div>
+
+            <button class="btn btn-warning" type="submit">Update</button>
+        </form>
+    </div>
+</div>

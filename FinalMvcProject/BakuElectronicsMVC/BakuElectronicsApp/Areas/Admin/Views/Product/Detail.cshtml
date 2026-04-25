@@ -1,0 +1,156 @@
+﻿@model ProductDetailVM
+
+<div class="card shadow-sm border-0" style="border-radius:14px;">
+    <div class="card-body p-4">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h4 class="fw-bold mb-0">Product Detail</h4>
+            <a asp-area="Admin" asp-controller="Product" asp-action="Index" class="btn btn-secondary">Back</a>
+        </div>
+
+        <div class="row">
+            <div class="col-lg-4 mb-4">
+                <img src="~/@Model.MainImage" style="width:100%;max-width:260px;height:220px;object-fit:contain;border:1px solid #ddd;padding:10px;border-radius:12px;" />
+            </div>
+
+            <div class="col-lg-8">
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">Name</label>
+                    <div class="form-control bg-light">@Model.Name</div>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">Slug</label>
+                    <div class="form-control bg-light">@Model.Slug</div>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label fw-semibold">Category</label>
+                        <div class="form-control bg-light">@Model.CategoryName</div>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label fw-semibold">SubCategory</label>
+                        <div class="form-control bg-light">@Model.SubCategoryName</div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <label class="form-label fw-semibold">Price</label>
+                        <div class="form-control bg-light">@Model.Price.ToString("0.##") ₼</div>
+                    </div>
+
+                    <div class="col-md-4 mb-3">
+                        <label class="form-label fw-semibold">Old Price</label>
+                        <div class="form-control bg-light">@(Model.OldPrice?.ToString("0.##") + " ₼" ?? "-")</div>
+                    </div>
+
+                    <div class="col-md-4 mb-3">
+                        <label class="form-label fw-semibold">Stock</label>
+                        <div class="form-control bg-light">@Model.StockQuantity</div>
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">Rating</label>
+                    <div class="form-control bg-light">@Model.Rating (@Model.ReviewCount reviews)</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mb-4">
+            <label class="form-label fw-semibold">Description</label>
+            <div class="form-control bg-light" style="min-height:120px;">@Model.Description</div>
+        </div>
+
+        <div class="mb-4">
+            <label class="form-label fw-semibold">Additional Images</label>
+            <div class="d-flex flex-wrap gap-3">
+                @if (Model.Images is not null && Model.Images.Any())
+                {
+                    foreach (var image in Model.Images)
+                    {
+                        <div class="border rounded p-2 text-center">
+                            <img src="~/@image.ImagePath" style="width:100px;height:90px;object-fit:contain;" />
+                            @if (image.IsMain)
+                            {
+                                <div class="mt-2">
+                                    <span class="badge bg-primary">Main</span>
+                                </div>
+                            }
+                        </div>
+                    }
+                }
+                else
+                {
+                    <p class="text-muted mb-0">No images found.</p>
+                }
+            </div>
+        </div>
+
+        <div class="mb-4">
+            <label class="form-label fw-semibold">Specifications</label>
+            @if (Model.Specifications is not null && Model.Specifications.Any())
+            {
+                <div class="table-responsive">
+                    <table class="table table-bordered mb-0">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Value</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var spec in Model.Specifications)
+                            {
+                                <tr>
+                                    <td>@spec.Name</td>
+                                    <td>@spec.Value</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+            else
+            {
+                <p class="text-muted mb-0">No specifications found.</p>
+            }
+        </div>
+
+        <div>
+            <label class="form-label fw-semibold">Recent Reviews</label>
+            @if (Model.Reviews is not null && Model.Reviews.Any())
+            {
+                <div class="table-responsive">
+                    <table class="table table-bordered mb-0">
+                        <thead>
+                            <tr>
+                                <th>User</th>
+                                <th>Rating</th>
+                                <th>Comment</th>
+                                <th>Date</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var review in Model.Reviews.Take(10))
+                            {
+                                <tr>
+                                    <td>@review.UserFullName</td>
+                                    <td>@review.Rating</td>
+                                    <td>@review.Comment</td>
+                                    <td>@review.CreateDate.ToString("dd.MM.yyyy HH:mm")</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+            else
+            {
+                <p class="text-muted mb-0">No reviews found.</p>
+            }
+        </div>
+    </div>
+</div>

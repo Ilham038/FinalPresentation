@@ -1,0 +1,25 @@
+﻿@model IReadOnlyList<InfoCardUIVM>
+
+@if (Model is not null && Model.Any())
+{
+    <section id="info-card">
+        <div class="info-container">
+            <div class="card-list">
+
+                @foreach (var item in Model)
+                {
+                    <a href="@item.Url" class="card-box">
+                        <div class="icon-wrapper">
+                            <img alt="@item.Title" src="~/@item.IconPath" draggable="false">
+                        </div>
+                        <div class="content">
+                            <h3 class="title">@item.Title</h3>
+                            <span class="description">@item.Description</span>
+                        </div>
+                    </a>
+                }
+
+            </div>
+        </div>
+    </section>
+}

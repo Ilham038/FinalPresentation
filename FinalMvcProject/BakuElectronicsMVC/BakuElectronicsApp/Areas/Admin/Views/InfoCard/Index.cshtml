@@ -1,0 +1,77 @@
+﻿@model IReadOnlyList<InfoCardVM>
+
+@Html.AntiForgeryToken()
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h4 class="fw-bold mb-0">Info Cards</h4>
+    <a asp-area="Admin" asp-controller="InfoCard" asp-action="Create" class="btn btn-success">
+        <i class="fa-solid fa-plus me-2"></i> New Card
+    </a>
+</div>
+
+<div class="card shadow-sm border-0" style="border-radius:14px;">
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table align-middle mb-0">
+                <thead>
+                    <tr class="text-secondary">
+                        <th>Card</th>
+                        <th style="width:240px;">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model is not null && Model.Any())
+                    {
+                        foreach (var item in Model)
+                        {
+                            <tr id="infocard-row-@item.Id">
+                                <td>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <img src="~/@item.IconPath" style="width:34px;height:34px;object-fit:contain;" />
+                                        <div>
+                                            <div class="fw-semibold">@item.Title</div>
+                                            <div class="text-muted small text-break">@item.Url</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <a asp-area="Admin"
+                                       asp-controller="InfoCard"
+                                       asp-action="Detail"
+                                       asp-route-id="@item.Id"
+                                       class="btn btn-sm btn-outline-primary me-1">
+                                        Detail
+                                    </a>
+
+                                    <a asp-area="Admin"
+                                       asp-controller="InfoCard"
+                                       asp-action="Edit"
+                                       asp-route-id="@item.Id"
+                                       class="btn btn-sm btn-outline-warning me-1">
+                                        Edit
+                                    </a>
+
+                                    <button type="button"
+                                            class="btn btn-sm btn-outline-danger js-infocard-delete"
+                                            data-id="@item.Id">
+                                        Delete
+                                    </button>
+                                </td>
+                            </tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="2" class="text-center text-muted py-4">
+                                No info cards found.
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+
+        <div class="text-muted small mt-3">Max 4 cards.</div>
+    </div>
+</div>

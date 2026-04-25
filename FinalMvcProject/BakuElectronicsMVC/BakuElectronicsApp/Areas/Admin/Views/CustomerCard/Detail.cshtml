@@ -1,0 +1,46 @@
+﻿@model CustomerCardDetailVM
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h4 class="fw-bold mb-0">Customer Card Details</h4>
+    <a asp-area="Admin" asp-controller="CustomerCard" asp-action="Index" class="btn btn-secondary">
+        Back
+    </a>
+</div>
+
+<div class="card shadow-sm border-0 mb-4" style="border-radius:14px;">
+    <div class="card-body">
+        <div class="row g-4 align-items-start">
+            <div class="col-md-3">
+                <img src="~/@Model.FeatureIcon"
+                     style="width:100%;max-width:90px;height:90px;object-fit:contain;border-radius:12px;" />
+            </div>
+
+            <div class="col-md-9">
+                <p class="mb-2"><strong>ID:</strong> @Model.Id</p>
+                <p class="mb-2"><strong>Page Title:</strong> @Model.Title</p>
+                <p class="mb-2"><strong>Terms Tab Title:</strong> @Model.TermsTabTitle</p>
+                <p class="mb-2"><strong>General Tab Title:</strong> @Model.GeneralTabTitle</p>
+                <p class="mb-2"><strong>Feature Text:</strong> @Model.FeatureText</p>
+                <p class="mb-0"><strong>Created:</strong> @Model.CreateDate.ToString("dd.MM.yyyy HH:mm")</p>
+            </div>
+        </div>
+
+        <hr />
+
+        <div class="mb-4">
+            <strong>Terms Content Title:</strong>
+            <p class="mb-2 mt-2">@Model.TermsContentTitle</p>
+
+            <strong>Terms Items:</strong>
+            <div class="mt-2 border rounded p-3" style="white-space: pre-line;">@Model.TermsItems</div>
+        </div>
+
+        <div>
+            <strong>General Content Title:</strong>
+            <p class="mb-2 mt-2">@Model.GeneralContentTitle</p>
+
+            <strong>General Items:</strong>
+            <div class="mt-2 border rounded p-3" style="white-space: pre-line;">@Model.GeneralItems</div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,80 @@
+﻿@model IReadOnlyList<ProductVM>
+
+@Html.AntiForgeryToken()
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h4 class="fw-bold mb-0">Products</h4>
+    <a asp-area="Admin" asp-controller="Product" asp-action="Create" class="btn btn-success">
+        <i class="fa-solid fa-plus me-2"></i> New Product
+    </a>
+</div>
+
+<div class="card shadow-sm border-0" style="border-radius:14px;">
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table align-middle mb-0">
+                <thead>
+                    <tr class="text-secondary">
+                        <th>Image</th>
+                        <th>Name</th>
+                        <th>Category</th>
+                        <th>SubCategory</th>
+                        <th>Price</th>
+                        <th>Stock</th>
+                        <th>Status</th>
+                        <th style="width:220px;">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model is not null && Model.Any())
+                    {
+                        foreach (var item in Model)
+                        {
+                            <tr id="product-row-@item.Id">
+                                <td>
+                                    <img src="~/@item.MainImage" style="width:80px;height:60px;object-fit:contain;" />
+                                </td>
+                                <td class="fw-semibold">@item.Name</td>
+                                <td>@item.CategoryName</td>
+                                <td>@item.SubCategoryName</td>
+                                <td>
+                                    <div class="d-flex flex-column">
+                                        <span>@item.Price.ToString("0.##") ₼</span>
+                                        @if (item.OldPrice.HasValue)
+                                        {
+                                            <small class="text-muted text-decoration-line-through">@item.OldPrice.Value.ToString("0.##") ₼</small>
+                                        }
+                                    </div>
+                                </td>
+                                <td>@item.StockQuantity</td>
+                                <td>
+                                    @if (item.IsPublished)
+                                    {
+                                        <span class="badge bg-success">Published</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-secondary">Hidden</span>
+                                    }
+                                </td>
+                                <td>
+                                    <a asp-area="Admin" asp-controller="Product" asp-action="Detail" asp-route-id="@item.Id" class="btn btn-sm btn-outline-primary me-1">Detail</a>
+                                    <a asp-area="Admin" asp-controller="Product" asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-outline-warning me-1">Edit</a>
+                                    <button type="button" class="btn btn-sm btn-outline-danger js-product-delete" data-id="@item.Id">
+                                        Delete
+                                    </button>
+                                </td>
+                            </tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr id="product-empty-row">
+                            <td colspan="8" class="text-center text-muted py-4">No products found.</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

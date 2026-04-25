@@ -1,0 +1,54 @@
+﻿@model ShopCreateVM
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h4 class="fw-bold mb-0">Create Shop</h4>
+    <a asp-area="Admin" asp-controller="Shop" asp-action="Index" class="btn btn-secondary">Back</a>
+</div>
+
+<div class="card shadow-sm border-0" style="border-radius:14px;">
+    <div class="card-body">
+        <form method="post">
+            @Html.AntiForgeryToken()
+
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <div class="mb-3">
+                <label asp-for="Name" class="form-label fw-semibold">Name</label>
+                <input asp-for="Name" class="form-control" />
+                <span asp-validation-for="Name" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Region" class="form-label fw-semibold">Region</label>
+                <input asp-for="Region" class="form-control" />
+                <span asp-validation-for="Region" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Address" class="form-label fw-semibold">Address</label>
+                <textarea asp-for="Address" class="form-control" rows="4"></textarea>
+                <span asp-validation-for="Address" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="PhoneNumber" class="form-label fw-semibold">Phone Number</label>
+                <input asp-for="PhoneNumber" class="form-control" type="tel" inputmode="numeric" />
+                <span asp-validation-for="PhoneNumber" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="WorkingHours" class="form-label fw-semibold">Working Hours</label>
+                <input asp-for="WorkingHours" class="form-control" />
+                <span asp-validation-for="WorkingHours" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="MapUrl" class="form-label fw-semibold">Map Url</label>
+                <input asp-for="MapUrl" class="form-control" type="text" />
+                <span asp-validation-for="MapUrl" class="text-danger"></span>
+            </div>
+
+            <button class="btn btn-success" type="submit">Save</button>
+        </form>
+    </div>
+</div>

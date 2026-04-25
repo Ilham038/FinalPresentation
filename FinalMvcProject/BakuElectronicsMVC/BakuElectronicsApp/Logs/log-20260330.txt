@@ -1,0 +1,1270 @@
+2026-03-30 04:30:49 [INF] Entered the Index page
+2026-03-30 04:30:49 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 04:30:49 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 04:30:49 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 04:30:49 [INF] HTTP GET / responded 200 in 855.7129 ms
+2026-03-30 04:30:49 [INF] HTTP GET /uploads/products/24f78162-9cbb-4d1f-b8e9-cde48ca96489-8d2879a3-aefa-4b85-9d10-53018a6ad7e2_size1920_cropCenter - Copy.webp responded 304 in 2.2978 ms
+2026-03-30 04:30:49 [INF] HTTP GET /uploads/products/39add538-b399-4875-b7ba-aef28329f94b-8d2879a3-aefa-4b85-9d10-53018a6ad7e2_size1920_cropCenter.webp responded 304 in 2.4868 ms
+2026-03-30 04:30:49 [INF] HTTP GET /uploads/products/99e5fabc-eed1-4a65-9dbf-b84234f098ae-670020-Product-0-I-638350035006951201.webp responded 304 in 2.3789 ms
+2026-03-30 04:30:49 [INF] HTTP GET /uploads/products/d36ce1b3-fe30-48f4-b626-1a349d62a42c-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 304 in 2.4575 ms
+2026-03-30 04:30:49 [INF] HTTP GET /uploads/products/6a254afe-47af-4a9d-ba7f-54b6924fd02e-anbernic-rg353vs-1.webp responded 304 in 2.5638 ms
+2026-03-30 04:30:49 [INF] HTTP GET /uploads/products/5a8c2016-7418-4c02-825b-3f2f3fc47c0c-8d2879a3-aefa-4b85-9d10-53018a6ad7e2_size1920_cropCenter - Copy.webp responded 304 in 2.2850 ms
+2026-03-30 04:30:57 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 04:30:57 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 04:30:57 [INF] HTTP GET /client/assets/css/shop-map.css.map responded 200 in 18.5265 ms
+2026-03-30 04:30:57 [INF] HTTP GET /client/assets/css/byr-protection.css.map responded 200 in 19.8155 ms
+2026-03-30 04:30:57 [INF] HTTP GET /client/assets/css/guarantee.css.map responded 200 in 21.2182 ms
+2026-03-30 04:30:57 [INF] HTTP GET /client/assets/css/installment.css.map responded 200 in 20.2588 ms
+2026-03-30 04:30:57 [INF] HTTP GET /client/assets/css/shops.css.map responded 200 in 21.3241 ms
+2026-03-30 04:30:57 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 04:30:57 [INF] HTTP GET /client/assets/css/product-details.css.map responded 200 in 25.0776 ms
+2026-03-30 04:30:57 [INF] HTTP GET /client/assets/css/corporate.css.map responded 200 in 22.7722 ms
+2026-03-30 04:30:57 [INF] HTTP GET /client/assets/css/customerCard.css.map responded 200 in 25.7921 ms
+2026-03-30 04:30:57 [INF] HTTP GET /client/assets/css/campaigns.css.map responded 200 in 15.8273 ms
+2026-03-30 04:30:57 [INF] HTTP GET /client/assets/css/news.css.map responded 200 in 13.8026 ms
+2026-03-30 04:30:57 [INF] HTTP GET /client/assets/css/news-detail.css.map responded 200 in 30.3065 ms
+2026-03-30 04:30:57 [INF] HTTP GET /client/assets/css/about.css.map responded 200 in 13.0289 ms
+2026-03-30 04:30:57 [INF] HTTP GET /client/assets/css/style.css.map responded 200 in 46.5988 ms
+2026-03-30 04:30:57 [INF] HTTP GET /client/assets/css/partners.css.map responded 200 in 10.9157 ms
+2026-03-30 04:30:57 [INF] HTTP GET /client/assets/css/delivery-payment.css.map responded 200 in 11.5670 ms
+2026-03-30 04:30:57 [INF] HTTP GET /client/assets/css/product-pages.css.map responded 200 in 26.9130 ms
+2026-03-30 04:30:57 [INF] HTTP GET /client/assets/css/basket.css.map responded 200 in 12.5815 ms
+2026-03-30 04:30:57 [INF] HTTP GET /client/assets/css/wish.css.map responded 200 in 10.9901 ms
+2026-03-30 04:30:57 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 76.4511 ms
+2026-03-30 04:30:57 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 120.4247 ms
+2026-03-30 04:30:57 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 46.8055 ms
+2026-03-30 04:49:15 [WRN] 401 Unauthorized. Path: /Basket/Add
+2026-03-30 04:49:15 [INF] HTTP POST /Basket/Add responded 401 in 89.0546 ms
+2026-03-30 04:49:16 [INF] HTTP GET /Account/Login responded 200 in 48.8004 ms
+2026-03-30 04:49:18 [INF] Entered the Index page
+2026-03-30 04:49:18 [INF] HTTP GET / responded 200 in 49.2532 ms
+2026-03-30 04:49:43 [WRN] 401 Unauthorized. Path: /Basket/Add
+2026-03-30 04:49:43 [INF] HTTP POST /Basket/Add responded 401 in 12.7706 ms
+2026-03-30 04:49:43 [INF] HTTP GET /Account/Login responded 200 in 4.2660 ms
+2026-03-30 04:49:45 [INF] Entered the Index page
+2026-03-30 04:49:45 [INF] HTTP GET / responded 200 in 51.1676 ms
+2026-03-30 04:49:47 [INF] HTTP GET /Wishlist responded 302 in 1.4513 ms
+2026-03-30 04:49:47 [INF] HTTP GET /Account/Login responded 200 in 8.4290 ms
+2026-03-30 04:49:48 [INF] Entered the Index page
+2026-03-30 04:49:48 [INF] HTTP GET / responded 200 in 36.3510 ms
+2026-03-30 04:55:00 [INF] HTTP GET /Account/Login responded 200 in 2.6287 ms
+2026-03-30 04:55:13 [INF] HTTP POST /Account/Login responded 302 in 181.3909 ms
+2026-03-30 04:55:13 [INF] HTTP GET /Admin responded 200 in 128.0046 ms
+2026-03-30 04:55:15 [INF] Entered the Index page
+2026-03-30 04:55:15 [INF] HTTP GET / responded 200 in 172.3008 ms
+2026-03-30 04:55:18 [INF] HTTP GET /Admin/Product responded 200 in 55.9589 ms
+2026-03-30 04:55:19 [INF] HTTP GET /Admin/Product/Create responded 200 in 74.0996 ms
+2026-03-30 04:56:52 [INF] HTTP GET /Admin/Product/GetSubCategories responded 200 in 25.4297 ms
+2026-03-30 04:57:32 [INF] HTTP POST /Admin/Product/Create responded 302 in 374.5499 ms
+2026-03-30 04:57:32 [INF] HTTP GET /Admin/Product responded 200 in 20.1027 ms
+2026-03-30 04:57:32 [INF] HTTP GET /uploads/products/287063a2-7896-4093-893c-f966c5b581f6-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 200 in 7.1690 ms
+2026-03-30 04:57:34 [INF] Entered the Index page
+2026-03-30 04:57:35 [INF] HTTP GET / responded 200 in 55.0122 ms
+2026-03-30 04:57:35 [INF] HTTP GET /uploads/products/287063a2-7896-4093-893c-f966c5b581f6-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 304 in 0.6886 ms
+2026-03-30 04:58:05 [INF] HTTP GET /News responded 200 in 17.5473 ms
+2026-03-30 04:58:05 [INF] HTTP GET /client/assets/images/news & blog Pictures/sima img.jpg responded 200 in 21.7843 ms
+2026-03-30 04:58:05 [INF] HTTP GET /client/assets/images/news & blog Pictures/ipad-modelleri-ve-qiymetleri.png responded 200 in 22.7609 ms
+2026-03-30 04:58:05 [INF] HTTP GET /client/assets/images/news & blog Pictures/skaner.png responded 200 in 22.4459 ms
+2026-03-30 04:58:05 [INF] HTTP GET /client/assets/images/news & blog Pictures/hediyye_1.png responded 200 in 24.9944 ms
+2026-03-30 04:58:05 [INF] HTTP GET /client/assets/images/news & blog Pictures/robot_tozsoran.png responded 200 in 24.5121 ms
+2026-03-30 04:58:05 [INF] HTTP GET /client/assets/images/news & blog Pictures/televizorlar-2026.png responded 200 in 25.9394 ms
+2026-03-30 04:58:26 [INF] HTTP GET /DeliveryPayment responded 200 in 16.9137 ms
+2026-03-30 04:58:26 [INF] HTTP GET /client/assets/images/delivery and payments/1.jpg responded 200 in 19.6439 ms
+2026-03-30 04:58:26 [INF] HTTP GET /client/assets/images/delivery and payments/WhatsApp_Image_2025-10-08_at_12.09.jpg responded 200 in 21.4795 ms
+2026-03-30 04:58:26 [INF] HTTP GET /client/assets/images/delivery and payments/delivery and payments.jpg responded 200 in 33.8171 ms
+2026-03-30 04:58:26 [INF] HTTP GET /client/assets/images/delivery and payments/credit_card_statement_review.png responded 200 in 28.5535 ms
+2026-03-30 04:58:26 [INF] HTTP GET /client/assets/images/delivery and payments/3160.png responded 200 in 32.6390 ms
+2026-03-30 04:58:26 [INF] HTTP GET /client/assets/images/delivery and payments/takePackage.png responded 200 in 48.6464 ms
+2026-03-30 05:00:57 [WRN] The query uses the 'First'/'FirstOrDefault' operator without 'OrderBy' and filter operators. This may lead to unpredictable results.
+2026-03-30 05:00:57 [INF] HTTP GET /About responded 200 in 51.7419 ms
+2026-03-30 05:00:57 [INF] HTTP GET /uploads/about/19379b7a-1071-495a-a3d8-64be60811cd4-Bakuelectrinics-ofis.jpg responded 200 in 16.9017 ms
+2026-03-30 05:01:02 [INF] HTTP GET /Admin/About/Edit responded 200 in 30.7929 ms
+2026-03-30 05:01:07 [INF] HTTP GET /Admin responded 200 in 6.3181 ms
+2026-03-30 05:01:23 [INF] HTTP GET /Campaign responded 200 in 40.3504 ms
+2026-03-30 05:01:28 [INF] Entered the Index page
+2026-03-30 05:01:28 [INF] HTTP GET / responded 200 in 40.5224 ms
+2026-03-30 05:01:29 [INF] HTTP GET /uploads/products/287063a2-7896-4093-893c-f966c5b581f6-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 304 in 0.2150 ms
+2026-03-30 05:01:32 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 05:01:32 [INF] HTTP GET /ProductPage responded 200 in 83.1527 ms
+2026-03-30 05:02:40 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 05:02:41 [INF] HTTP GET /ProductPage responded 200 in 779.7387 ms
+2026-03-30 05:02:50 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 05:02:50 [INF] HTTP GET /ProductPage responded 200 in 73.4434 ms
+2026-03-30 05:02:53 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 05:02:53 [INF] HTTP GET /ProductPage responded 200 in 110.8174 ms
+2026-03-30 05:02:54 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 05:02:54 [INF] HTTP GET /ProductPage responded 200 in 71.0511 ms
+2026-03-30 05:03:46 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 05:03:46 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 05:03:46 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 47.2391 ms
+2026-03-30 05:03:46 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 39.8051 ms
+2026-03-30 05:03:46 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 05:03:46 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 7.7077 ms
+2026-03-30 05:03:51 [INF] HTTP GET /ProductPage responded 200 in 28.8266 ms
+2026-03-30 05:03:51 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 05:03:51 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 10.2086 ms
+2026-03-30 05:03:51 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 05:03:51 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 7.5986 ms
+2026-03-30 05:03:51 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 05:03:51 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 18.8261 ms
+2026-03-30 05:04:26 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 05:04:26 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 05:04:26 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 21.4158 ms
+2026-03-30 05:04:26 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 6.9288 ms
+2026-03-30 05:04:26 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 05:04:26 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 7.2169 ms
+2026-03-30 05:04:32 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 05:04:32 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 5.9290 ms
+2026-03-30 05:04:32 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 05:04:32 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 05:04:32 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 14.3593 ms
+2026-03-30 05:04:32 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 15.5415 ms
+2026-03-30 05:13:14 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 05:13:14 [INF] HTTP GET /ProductPage responded 200 in 656.9067 ms
+2026-03-30 05:14:15 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 05:14:15 [INF] HTTP GET /ProductPage responded 200 in 714.0894 ms
+2026-03-30 05:14:18 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 05:14:18 [INF] HTTP GET /ProductPage responded 200 in 80.4557 ms
+2026-03-30 05:14:18 [INF] HTTP GET /uploads/products/287063a2-7896-4093-893c-f966c5b581f6-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 304 in 2.7221 ms
+2026-03-30 05:14:22 [INF] HTTP GET /ProductPage responded 200 in 57.6618 ms
+2026-03-30 05:14:30 [INF] HTTP GET /ProductPage responded 200 in 10.3745 ms
+2026-03-30 05:16:46 [INF] HTTP GET /ProductPage responded 200 in 41.6459 ms
+2026-03-30 05:16:46 [INF] HTTP GET /uploads/products/287063a2-7896-4093-893c-f966c5b581f6-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 304 in 0.7624 ms
+2026-03-30 05:21:42 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 05:21:42 [INF] HTTP GET /ProductPage responded 200 in 594.7911 ms
+2026-03-30 05:21:42 [INF] HTTP GET /uploads/products/287063a2-7896-4093-893c-f966c5b581f6-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 304 in 1.7491 ms
+2026-03-30 05:21:47 [INF] HTTP GET /ProductPage responded 200 in 46.6234 ms
+2026-03-30 05:21:49 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 05:21:49 [INF] HTTP GET /ProductPage responded 200 in 82.8093 ms
+2026-03-30 05:21:52 [INF] HTTP GET /ProductPage responded 200 in 10.8944 ms
+2026-03-30 05:21:54 [INF] HTTP GET /ProductPage responded 200 in 14.5408 ms
+2026-03-30 05:21:56 [INF] HTTP GET /ProductPage responded 200 in 10.3684 ms
+2026-03-30 05:21:58 [INF] HTTP GET /ProductPage responded 200 in 9.4648 ms
+2026-03-30 05:22:00 [INF] HTTP GET /ProductPage responded 200 in 9.3380 ms
+2026-03-30 05:22:02 [INF] HTTP GET /ProductPage responded 200 in 22.1649 ms
+2026-03-30 05:26:04 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 05:26:05 [INF] HTTP GET /ProductPage responded 200 in 658.1760 ms
+2026-03-30 05:26:05 [INF] HTTP GET /uploads/products/287063a2-7896-4093-893c-f966c5b581f6-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 304 in 2.2878 ms
+2026-03-30 05:26:08 [INF] HTTP GET /ProductPage responded 200 in 65.8803 ms
+2026-03-30 05:26:57 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 05:26:58 [INF] HTTP GET /ProductPage responded 200 in 637.2131 ms
+2026-03-30 05:27:03 [INF] HTTP GET /ProductPage responded 200 in 52.4381 ms
+2026-03-30 05:27:44 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 05:27:44 [INF] HTTP GET /ProductPage responded 200 in 577.7107 ms
+2026-03-30 05:27:51 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 05:27:51 [INF] HTTP GET /ProductPage responded 200 in 94.3501 ms
+2026-03-30 06:03:50 [INF] HTTP GET /Admin/Product responded 200 in 152.7678 ms
+2026-03-30 06:03:50 [INF] HTTP GET /uploads/products/287063a2-7896-4093-893c-f966c5b581f6-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 304 in 2.5405 ms
+2026-03-30 06:03:50 [INF] HTTP GET /uploads/products/6a254afe-47af-4a9d-ba7f-54b6924fd02e-anbernic-rg353vs-1.webp responded 304 in 2.5397 ms
+2026-03-30 06:03:50 [INF] HTTP GET /uploads/products/d36ce1b3-fe30-48f4-b626-1a349d62a42c-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 304 in 1.9937 ms
+2026-03-30 06:03:50 [INF] HTTP GET /uploads/products/39add538-b399-4875-b7ba-aef28329f94b-8d2879a3-aefa-4b85-9d10-53018a6ad7e2_size1920_cropCenter.webp responded 304 in 1.5343 ms
+2026-03-30 06:03:54 [INF] HTTP GET /Admin/Product/Create responded 200 in 87.6099 ms
+2026-03-30 06:03:59 [INF] HTTP GET /Admin/Product responded 200 in 8.1057 ms
+2026-03-30 06:04:05 [INF] HTTP GET /ProductPage responded 200 in 36.1490 ms
+2026-03-30 06:04:09 [INF] HTTP GET /ProductPage responded 200 in 11.0810 ms
+2026-03-30 06:09:14 [INF] HTTP GET /ProductPage responded 200 in 82.5287 ms
+2026-03-30 06:09:20 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 06:09:20 [INF] HTTP GET /Admin/Product/Edit/12 responded 200 in 92.2473 ms
+2026-03-30 06:09:20 [INF] HTTP GET /uploads/products/86e859c4-13f4-4f81-ac94-b754fa69889e-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ - Copy.jpg responded 200 in 7.1586 ms
+2026-03-30 06:09:25 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 06:09:25 [INF] HTTP POST /Admin/Product/Edit/12 responded 302 in 328.4744 ms
+2026-03-30 06:09:25 [INF] HTTP GET /Admin/Product responded 200 in 10.6908 ms
+2026-03-30 06:09:29 [INF] Entered the Index page
+2026-03-30 06:09:30 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 06:09:30 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 06:09:30 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 06:09:30 [INF] HTTP GET / responded 200 in 192.5110 ms
+2026-03-30 06:09:40 [INF] HTTP GET /Admin/Product/Edit/10 responded 200 in 11.3158 ms
+2026-03-30 06:09:40 [INF] HTTP GET /uploads/products/24bcc16f-9730-45b2-854f-6e09ad7b2b82-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 304 in 0.2506 ms
+2026-03-30 06:09:44 [INF] HTTP POST /Admin/Product/Edit/10 responded 302 in 33.7874 ms
+2026-03-30 06:09:44 [INF] HTTP GET /Admin/Product responded 200 in 17.2191 ms
+2026-03-30 06:09:53 [INF] HTTP GET /ProductPage responded 200 in 27.2253 ms
+2026-03-30 06:09:55 [INF] HTTP GET /ProductPage responded 200 in 9.0117 ms
+2026-03-30 06:10:09 [INF] HTTP GET /Admin/Product/Edit/6 responded 200 in 14.6203 ms
+2026-03-30 06:10:13 [INF] HTTP POST /Admin/Product/Edit/6 responded 302 in 19.4611 ms
+2026-03-30 06:10:13 [INF] HTTP GET /Admin/Product responded 200 in 10.7785 ms
+2026-03-30 06:10:15 [INF] HTTP GET /ProductPage responded 200 in 9.1522 ms
+2026-03-30 06:10:26 [INF] HTTP GET /Admin/Product/Edit/1 responded 200 in 9.6100 ms
+2026-03-30 06:10:26 [INF] HTTP GET /uploads/products/38b0c326-886f-4f11-892c-59dde2acbbff-BDFN36730GB_1_2.webp responded 200 in 11.1519 ms
+2026-03-30 06:10:26 [INF] HTTP GET /uploads/products/dbdec539-5306-4902-a222-a91c0bb18226-beko-bdfn26430x-5.webp responded 200 in 9.3533 ms
+2026-03-30 06:10:26 [INF] HTTP GET /uploads/products/6d318082-f9eb-43d8-9b0f-edd74606667f-BZ2X6EA_1.webp responded 200 in 9.3534 ms
+2026-03-30 06:10:26 [INF] HTTP GET /uploads/products/41a02a2f-ab47-4623-b456-52a83b51bbee-CV5713_Elite_2200W_Qara_1830008455_8.webp responded 200 in 9.8515 ms
+2026-03-30 06:10:31 [INF] HTTP POST /Admin/Product/Edit/1 responded 302 in 11.1001 ms
+2026-03-30 06:10:31 [INF] HTTP GET /Admin/Product responded 200 in 5.2778 ms
+2026-03-30 06:10:31 [INF] HTTP GET /uploads/products/287063a2-7896-4093-893c-f966c5b581f6-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 304 in 0.7701 ms
+2026-03-30 06:10:34 [INF] HTTP GET /ProductPage responded 200 in 7.5837 ms
+2026-03-30 06:10:34 [INF] HTTP GET /uploads/products/287063a2-7896-4093-893c-f966c5b581f6-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 304 in 0.3206 ms
+2026-03-30 06:10:37 [INF] HTTP GET /ProductPage responded 200 in 8.5265 ms
+2026-03-30 06:10:50 [INF] HTTP GET /ProductPage responded 200 in 35.6218 ms
+2026-03-30 06:12:35 [INF] HTTP GET /ProductPage responded 200 in 38.0839 ms
+2026-03-30 06:12:35 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 06:12:35 [INF] HTTP GET /ProductPage responded 200 in 35.5406 ms
+2026-03-30 06:12:39 [INF] HTTP GET /ProductPage responded 200 in 8.0435 ms
+2026-03-30 06:12:42 [INF] HTTP GET /ProductPage responded 200 in 10.0324 ms
+2026-03-30 06:12:43 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 06:12:43 [INF] HTTP GET /ProductPage responded 200 in 34.6683 ms
+2026-03-30 06:12:44 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 06:12:44 [INF] HTTP GET /ProductPage responded 200 in 34.1867 ms
+2026-03-30 06:12:47 [INF] Entered the Index page
+2026-03-30 06:12:47 [INF] HTTP GET / responded 200 in 40.2934 ms
+2026-03-30 06:14:35 [INF] Entered the Index page
+2026-03-30 06:14:36 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 06:14:36 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 06:14:36 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 06:14:36 [INF] HTTP GET / responded 200 in 632.8334 ms
+2026-03-30 06:14:40 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 06:14:40 [INF] HTTP GET /ProductPage responded 200 in 149.3082 ms
+2026-03-30 06:14:45 [INF] HTTP GET /ProductPage responded 200 in 45.6888 ms
+2026-03-30 06:14:59 [INF] HTTP GET /Admin/Product responded 200 in 78.8570 ms
+2026-03-30 06:15:01 [INF] HTTP GET /Admin/Product/Create responded 200 in 75.4178 ms
+2026-03-30 06:15:06 [INF] HTTP GET /Admin/Product/GetSubCategories responded 200 in 21.1808 ms
+2026-03-30 06:15:27 [INF] HTTP POST /Admin/Product/Create responded 302 in 324.7321 ms
+2026-03-30 06:15:27 [INF] HTTP GET /Admin/Product responded 200 in 18.5371 ms
+2026-03-30 06:15:27 [INF] HTTP GET /uploads/products/60c73ff3-e87d-4b7e-8c8f-b56f39e82357-670020-Product-0-I-638350035006951201.webp responded 200 in 11.3596 ms
+2026-03-30 06:15:30 [INF] HTTP GET /Admin/Product/Create responded 200 in 10.1358 ms
+2026-03-30 06:15:51 [INF] HTTP GET /Admin/Product/GetSubCategories responded 200 in 3.6047 ms
+2026-03-30 06:16:03 [INF] HTTP POST /Admin/Product/Create responded 302 in 14.3460 ms
+2026-03-30 06:16:03 [INF] HTTP GET /Admin/Product responded 200 in 11.0583 ms
+2026-03-30 06:16:03 [INF] HTTP GET /uploads/products/9d613765-e927-45bb-978a-b057a4459de9-670020-Product-0-I-638350035006951201.webp responded 200 in 1.9061 ms
+2026-03-30 06:16:03 [INF] HTTP GET /uploads/products/60c73ff3-e87d-4b7e-8c8f-b56f39e82357-670020-Product-0-I-638350035006951201.webp responded 304 in 0.5858 ms
+2026-03-30 06:16:06 [INF] HTTP GET /ProductPage responded 200 in 26.9515 ms
+2026-03-30 06:16:06 [INF] HTTP GET /uploads/products/9d613765-e927-45bb-978a-b057a4459de9-670020-Product-0-I-638350035006951201.webp responded 304 in 0.2614 ms
+2026-03-30 06:16:15 [INF] HTTP GET /ProductPage responded 200 in 9.9106 ms
+2026-03-30 06:16:18 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 06:16:18 [INF] HTTP GET /ProductPage responded 200 in 66.7729 ms
+2026-03-30 06:16:18 [INF] HTTP GET /uploads/products/60c73ff3-e87d-4b7e-8c8f-b56f39e82357-670020-Product-0-I-638350035006951201.webp responded 304 in 0.2959 ms
+2026-03-30 06:16:18 [INF] HTTP GET /uploads/products/9d613765-e927-45bb-978a-b057a4459de9-670020-Product-0-I-638350035006951201.webp responded 304 in 0.2999 ms
+2026-03-30 06:16:20 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 06:16:20 [INF] HTTP GET /ProductPage responded 200 in 52.9183 ms
+2026-03-30 06:16:23 [INF] HTTP GET /ProductPage responded 200 in 25.3239 ms
+2026-03-30 06:16:23 [INF] HTTP GET /uploads/products/9d613765-e927-45bb-978a-b057a4459de9-670020-Product-0-I-638350035006951201.webp responded 304 in 0.2921 ms
+2026-03-30 06:16:23 [INF] HTTP GET /uploads/products/60c73ff3-e87d-4b7e-8c8f-b56f39e82357-670020-Product-0-I-638350035006951201.webp responded 304 in 0.2882 ms
+2026-03-30 06:17:14 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 06:17:14 [INF] HTTP GET /ProductPage responded 200 in 557.8385 ms
+2026-03-30 06:17:14 [INF] HTTP GET /uploads/products/60c73ff3-e87d-4b7e-8c8f-b56f39e82357-670020-Product-0-I-638350035006951201.webp responded 304 in 2.9819 ms
+2026-03-30 06:17:14 [INF] HTTP GET /uploads/products/9d613765-e927-45bb-978a-b057a4459de9-670020-Product-0-I-638350035006951201.webp responded 304 in 2.9819 ms
+2026-03-30 06:17:33 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 06:17:34 [INF] HTTP GET /ProductPage responded 200 in 683.3583 ms
+2026-03-30 06:17:34 [INF] HTTP GET /uploads/products/9d613765-e927-45bb-978a-b057a4459de9-670020-Product-0-I-638350035006951201.webp responded 304 in 1.8870 ms
+2026-03-30 06:17:34 [INF] HTTP GET /uploads/products/60c73ff3-e87d-4b7e-8c8f-b56f39e82357-670020-Product-0-I-638350035006951201.webp responded 304 in 1.8865 ms
+2026-03-30 06:17:35 [INF] HTTP GET /ProductPage responded 200 in 37.4741 ms
+2026-03-30 06:17:38 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 06:17:38 [INF] HTTP GET /ProductPage responded 200 in 73.0444 ms
+2026-03-30 06:17:40 [INF] HTTP GET /ProductPage responded 200 in 17.5623 ms
+2026-03-30 06:17:45 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 06:17:45 [INF] HTTP GET /ProductPage responded 200 in 42.2139 ms
+2026-03-30 06:17:45 [INF] HTTP GET /uploads/products/9d613765-e927-45bb-978a-b057a4459de9-670020-Product-0-I-638350035006951201.webp responded 304 in 0.5635 ms
+2026-03-30 06:17:54 [INF] HTTP GET /Admin/Product responded 200 in 78.9470 ms
+2026-03-30 06:17:54 [INF] HTTP GET /uploads/products/9d613765-e927-45bb-978a-b057a4459de9-670020-Product-0-I-638350035006951201.webp responded 304 in 0.2236 ms
+2026-03-30 06:17:54 [INF] HTTP GET /uploads/products/60c73ff3-e87d-4b7e-8c8f-b56f39e82357-670020-Product-0-I-638350035006951201.webp responded 304 in 0.1549 ms
+2026-03-30 06:17:54 [INF] HTTP GET /uploads/products/287063a2-7896-4093-893c-f966c5b581f6-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 304 in 0.1164 ms
+2026-03-30 06:17:56 [INF] HTTP GET /Admin/Product/Create responded 200 in 75.6132 ms
+2026-03-30 06:18:00 [INF] HTTP GET /Admin/Product/GetSubCategories responded 200 in 18.9775 ms
+2026-03-30 06:18:28 [INF] HTTP POST /Admin/Product/Create responded 200 in 80.9371 ms
+2026-03-30 06:18:49 [INF] HTTP POST /Admin/Product/Create responded 302 in 265.7222 ms
+2026-03-30 06:18:49 [INF] HTTP GET /Admin/Product responded 200 in 16.6966 ms
+2026-03-30 06:18:49 [INF] HTTP GET /uploads/products/60c73ff3-e87d-4b7e-8c8f-b56f39e82357-670020-Product-0-I-638350035006951201.webp responded 304 in 0.3446 ms
+2026-03-30 06:18:49 [INF] HTTP GET /uploads/products/9d613765-e927-45bb-978a-b057a4459de9-670020-Product-0-I-638350035006951201.webp responded 304 in 0.3446 ms
+2026-03-30 06:18:49 [INF] HTTP GET /uploads/products/e9e2cfa8-a1e6-4b98-8b4b-a9821c07b8f8-sony-playstation-5-slim-blue-ray-ps5-slim_4.webp responded 200 in 8.7265 ms
+2026-03-30 06:18:52 [INF] HTTP GET /ProductPage responded 200 in 26.7725 ms
+2026-03-30 06:18:52 [INF] HTTP GET /uploads/products/9d613765-e927-45bb-978a-b057a4459de9-670020-Product-0-I-638350035006951201.webp responded 304 in 0.2580 ms
+2026-03-30 06:18:52 [INF] HTTP GET /uploads/products/e9e2cfa8-a1e6-4b98-8b4b-a9821c07b8f8-sony-playstation-5-slim-blue-ray-ps5-slim_4.webp responded 304 in 0.5438 ms
+2026-03-30 06:18:52 [INF] HTTP GET /uploads/products/60c73ff3-e87d-4b7e-8c8f-b56f39e82357-670020-Product-0-I-638350035006951201.webp responded 304 in 0.2433 ms
+2026-03-30 06:18:52 [INF] HTTP GET /uploads/products/287063a2-7896-4093-893c-f966c5b581f6-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 304 in 0.3535 ms
+2026-03-30 06:19:05 [INF] HTTP GET /ProductPage responded 200 in 7.2241 ms
+2026-03-30 06:19:07 [INF] HTTP GET /ProductPage responded 200 in 20.2240 ms
+2026-03-30 06:19:07 [INF] HTTP GET /uploads/products/e9e2cfa8-a1e6-4b98-8b4b-a9821c07b8f8-sony-playstation-5-slim-blue-ray-ps5-slim_4.webp responded 304 in 0.7496 ms
+2026-03-30 06:19:12 [INF] HTTP GET /ProductPage responded 200 in 17.1906 ms
+2026-03-30 06:19:14 [INF] HTTP GET /ProductPage responded 200 in 14.0474 ms
+2026-03-30 06:19:14 [INF] HTTP GET /uploads/products/e9e2cfa8-a1e6-4b98-8b4b-a9821c07b8f8-sony-playstation-5-slim-blue-ray-ps5-slim_4.webp responded 304 in 0.3648 ms
+2026-03-30 06:19:14 [INF] HTTP GET /uploads/products/9d613765-e927-45bb-978a-b057a4459de9-670020-Product-0-I-638350035006951201.webp responded 304 in 0.2714 ms
+2026-03-30 06:19:14 [INF] HTTP GET /uploads/products/60c73ff3-e87d-4b7e-8c8f-b56f39e82357-670020-Product-0-I-638350035006951201.webp responded 304 in 0.1437 ms
+2026-03-30 06:19:20 [ERR] Exception occurred: Product is out of stock.
+System.InvalidOperationException: Product is out of stock.
+   at BakuElectronicsApp.Services.BasketService.AddAsync(String userId, Int32 productId) in C:\Users\ASUS\OneDrive\Desktop\Final\BakuElectronicsMVC\BakuElectronicsApp\Services\BasketService.cs:line 63
+   at BakuElectronicsApp.Controllers.BasketController.Add(Int32 productId) in C:\Users\ASUS\OneDrive\Desktop\Final\BakuElectronicsMVC\BakuElectronicsApp\Controllers\BasketController.cs:line 37
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at BakuElectronicsApp.Middlewares.GlobalExceptionHandlerMiddleware.InvokeAsync(HttpContext context) in C:\Users\ASUS\OneDrive\Desktop\Final\BakuElectronicsMVC\BakuElectronicsApp\Middlewares\GlobalExceptionHandlerMiddleware.cs:line 20
+2026-03-30 06:19:20 [INF] HTTP POST /Basket/Add responded 302 in 42.1384 ms
+2026-03-30 06:19:20 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-30 06:19:20 [INF] HTTP GET /Error/500 responded 200 in 17.0621 ms
+2026-03-30 06:19:20 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-30 06:19:20 [INF] HTTP GET /Error/500 responded 200 in 5.6763 ms
+2026-03-30 06:19:23 [INF] HTTP GET /ProductPage responded 200 in 7.5352 ms
+2026-03-30 06:19:31 [INF] Entered the Index page
+2026-03-30 06:19:31 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 06:19:31 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 06:19:31 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 06:19:31 [INF] HTTP GET / responded 200 in 177.9356 ms
+2026-03-30 06:19:31 [INF] HTTP GET /uploads/products/e9e2cfa8-a1e6-4b98-8b4b-a9821c07b8f8-sony-playstation-5-slim-blue-ray-ps5-slim_4.webp responded 304 in 0.4616 ms
+2026-03-30 06:19:37 [INF] HTTP GET /Order responded 200 in 49.6008 ms
+2026-03-30 06:19:39 [INF] HTTP GET /Order/Detail/3 responded 200 in 41.3670 ms
+2026-03-30 06:20:14 [INF] Entered the Index page
+2026-03-30 06:20:14 [INF] HTTP GET / responded 200 in 51.9550 ms
+2026-03-30 06:20:14 [INF] HTTP GET /uploads/products/e9e2cfa8-a1e6-4b98-8b4b-a9821c07b8f8-sony-playstation-5-slim-blue-ray-ps5-slim_4.webp responded 304 in 0.5369 ms
+2026-03-30 06:20:14 [INF] HTTP GET /uploads/products/9d613765-e927-45bb-978a-b057a4459de9-670020-Product-0-I-638350035006951201.webp responded 304 in 0.2729 ms
+2026-03-30 06:20:14 [INF] HTTP GET /uploads/products/60c73ff3-e87d-4b7e-8c8f-b56f39e82357-670020-Product-0-I-638350035006951201.webp responded 304 in 0.1738 ms
+2026-03-30 12:23:09 [INF] Entered the Index page
+2026-03-30 12:23:09 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 12:23:09 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 12:23:09 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 12:23:10 [INF] HTTP GET / responded 200 in 977.2565 ms
+2026-03-30 12:23:10 [INF] HTTP GET /client/assets/css/shops.css responded 304 in 1.5022 ms
+2026-03-30 12:23:10 [INF] HTTP GET /client/assets/css/corporate.css responded 304 in 2.6152 ms
+2026-03-30 12:23:10 [INF] HTTP GET /client/assets/css/byr-protection.css responded 304 in 0.8675 ms
+2026-03-30 12:23:10 [INF] HTTP GET /client/assets/css/campaigns.css responded 304 in 2.6695 ms
+2026-03-30 12:23:10 [INF] HTTP GET /client/assets/css/shop-map.css responded 304 in 0.4521 ms
+2026-03-30 12:23:10 [INF] HTTP GET /client/assets/css/style.css responded 304 in 3.0110 ms
+2026-03-30 12:23:10 [INF] HTTP GET /client/assets/css/partners.css responded 304 in 1.3621 ms
+2026-03-30 12:23:10 [INF] HTTP GET /common/css/bootstrap.min.css responded 304 in 3.3372 ms
+2026-03-30 12:23:10 [INF] HTTP GET /client/assets/css/customerCard.css responded 304 in 0.1582 ms
+2026-03-30 12:23:10 [INF] HTTP GET /client/assets/css/guarantee.css responded 304 in 0.1671 ms
+2026-03-30 12:23:10 [INF] HTTP GET /client/assets/css/news.css responded 304 in 0.1782 ms
+2026-03-30 12:23:10 [INF] HTTP GET /client/assets/css/about.css responded 304 in 0.1579 ms
+2026-03-30 12:23:10 [INF] HTTP GET /client/assets/css/delivery-payment.css responded 304 in 0.2063 ms
+2026-03-30 12:23:10 [INF] HTTP GET /client/assets/css/basket.css responded 304 in 0.1730 ms
+2026-03-30 12:23:10 [INF] HTTP GET /client/assets/css/installment.css responded 304 in 0.1884 ms
+2026-03-30 12:23:10 [INF] HTTP GET /client/assets/css/news-detail.css responded 304 in 0.1530 ms
+2026-03-30 12:23:10 [INF] HTTP GET /client/assets/css/wish.css responded 304 in 0.1448 ms
+2026-03-30 12:23:10 [INF] HTTP GET /client/assets/css/product-details.css responded 304 in 0.2014 ms
+2026-03-30 12:23:10 [INF] HTTP GET /client/assets/css/product-pages.css responded 304 in 0.1788 ms
+2026-03-30 12:23:10 [INF] HTTP GET /common/logo/baku-electronics-logo_QJeQcxF.svg responded 304 in 0.2332 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/sliders/192dbbbb-21cf-4f86-b2f2-2d09302a70d8-iphone-air-923x520.jpg responded 304 in 0.2444 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/sliders/55a15f7f-3707-4e62-ba1a-3b57d778207a-dark-flash-923x520.jpg responded 304 in 0.2875 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/sliders/42084065-7248-4f8b-9802-4d557358f8df-Samsung_Galaxy_Buds4_pro.jfif responded 304 in 0.2875 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/sliders/0d130d9d-a44a-415c-a32e-c04d921b47cb-whatsapp-channel-923x520.jpg responded 304 in 0.2840 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/sliders/113c9341-2aca-49d8-a391-9d538720d31a-DellNoutbuk-923_x_520.jpg responded 304 in 0.2817 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/campaigns/3977d2d4-728d-4578-b999-7077413298f4-923_x_5201asus.jpg responded 304 in 0.1841 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/infocards/cf57106a-d0fd-430a-95ec-20fc47151463-endirimli-qiymeti-6ay.svg responded 304 in 0.2025 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/infocards/e704a41f-ac6a-4fa3-867d-7b8ab62af038-suretli-catdirilma.svg responded 304 in 0.1450 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/infocards/51d7ee5d-ca71-44f6-83db-d796377c5611-odenis-rahatligi.svg responded 304 in 0.1681 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/infocards/abf13137-f0d8-4a0f-9ec0-df5b2aca2b3f-arxayin-al.svg responded 304 in 0.3161 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/products/99e5fabc-eed1-4a65-9dbf-b84234f098ae-670020-Product-0-I-638350035006951201.webp responded 304 in 0.1727 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/products/5a8c2016-7418-4c02-825b-3f2f3fc47c0c-8d2879a3-aefa-4b85-9d10-53018a6ad7e2_size1920_cropCenter - Copy.webp responded 304 in 0.1639 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/products/84bf2baa-0e00-4384-a229-8904655fd4f8-khiaomi-redmi-pad-7-8gb256gb-3.webp responded 304 in 0.1624 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/products/24f78162-9cbb-4d1f-b8e9-cde48ca96489-8d2879a3-aefa-4b85-9d10-53018a6ad7e2_size1920_cropCenter - Copy.webp responded 304 in 0.2624 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/products/e9e2cfa8-a1e6-4b98-8b4b-a9821c07b8f8-sony-playstation-5-slim-blue-ray-ps5-slim_4.webp responded 200 in 18.4782 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/youtube/b9fb36d4-6f2d-4f68-bd23-d11dba0f3e6d-Soyuducu_Samsung_Bespoke_AI.jpg responded 304 in 0.2863 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/products/bd4b89e5-3a62-4a7e-a44f-3f094a914524-32-43-S5K_h_a2e522af-5948-4208-b4b9-99129afee4d2_800x.webp responded 304 in 0.1806 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/youtube/4467209b-a9a1-40b8-98ea-da44646e55d9-Notbuk_Asus_ROG_STRIX_G16.jpg responded 304 in 0.1631 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/youtube/1fdc66f3-acfc-4ed6-bc3a-c11f79d91ab9-TV_Samsung_OLED_S95F.jpg responded 304 in 0.1792 ms
+2026-03-30 12:23:10 [INF] HTTP GET /client/assets/images/blogs/ipad-modelleri-ve-qiymetleri.png responded 304 in 0.1863 ms
+2026-03-30 12:23:10 [INF] HTTP GET /client/assets/images/blogs/televizorlar-2026.png responded 304 in 0.1646 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/brands/269bb205-2427-4b7d-9895-bccbca9ec152-TTEC.jpg responded 304 in 0.1664 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/brands/58397432-fd6c-4749-a824-21ac7b15e615-Sony.jpg responded 304 in 0.1629 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/brands/489842e8-14e6-4c5f-ac61-38f82269f6c2-Samsung-Symbol.png responded 304 in 0.1548 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/brands/baacd69d-68a9-40a8-b616-b21785d25d57-Moulinex.jpg responded 304 in 0.3060 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/brands/f92d04ce-4452-4b96-999f-0bee460dbf28-midea.jpg responded 304 in 0.2137 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/brands/dbc58499-6781-4127-a076-f44c32ad5bd0-Karcher-Logo.png responded 304 in 0.1985 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/brands/8cdd6c9b-00bf-4541-8ad2-c9b4cc488913-delonghi.jpg responded 304 in 0.2206 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/brands/39f22995-df88-4df0-96fe-789db8565a3d-bosch.jpg responded 304 in 0.1814 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/brands/b3a115fe-270a-4c93-a11e-d260c7dea538-apple.jpg responded 304 in 0.1631 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/products/60c73ff3-e87d-4b7e-8c8f-b56f39e82357-670020-Product-0-I-638350035006951201.webp responded 200 in 41.2825 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/products/9d613765-e927-45bb-978a-b057a4459de9-670020-Product-0-I-638350035006951201.webp responded 200 in 43.2611 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/products/6a254afe-47af-4a9d-ba7f-54b6924fd02e-anbernic-rg353vs-1.webp responded 200 in 37.4955 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/products/39add538-b399-4875-b7ba-aef28329f94b-8d2879a3-aefa-4b85-9d10-53018a6ad7e2_size1920_cropCenter.webp responded 200 in 39.8175 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/products/d36ce1b3-fe30-48f4-b626-1a349d62a42c-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 200 in 48.3648 ms
+2026-03-30 12:23:10 [INF] HTTP GET /uploads/products/287063a2-7896-4093-893c-f966c5b581f6-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 200 in 51.5014 ms
+2026-03-30 12:23:10 [INF] HTTP GET /client/assets/js/script.js responded 304 in 0.2878 ms
+2026-03-30 12:23:10 [INF] HTTP GET /client/assets/js/product-detail.js responded 304 in 0.2879 ms
+2026-03-30 12:23:10 [INF] HTTP GET /client/assets/js/partners.js responded 304 in 0.2877 ms
+2026-03-30 12:23:10 [INF] HTTP GET /common/js/bootstrap.bundle.min.js responded 304 in 0.2877 ms
+2026-03-30 12:24:07 [ERR] Exception occurred: Product is out of stock.
+System.InvalidOperationException: Product is out of stock.
+   at BakuElectronicsApp.Services.BasketService.AddAsync(String userId, Int32 productId) in C:\Users\ASUS\OneDrive\Desktop\Final\BakuElectronicsMVC\BakuElectronicsApp\Services\BasketService.cs:line 63
+   at BakuElectronicsApp.Controllers.BasketController.Add(Int32 productId) in C:\Users\ASUS\OneDrive\Desktop\Final\BakuElectronicsMVC\BakuElectronicsApp\Controllers\BasketController.cs:line 37
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at BakuElectronicsApp.Middlewares.GlobalExceptionHandlerMiddleware.InvokeAsync(HttpContext context) in C:\Users\ASUS\OneDrive\Desktop\Final\BakuElectronicsMVC\BakuElectronicsApp\Middlewares\GlobalExceptionHandlerMiddleware.cs:line 20
+2026-03-30 12:24:07 [INF] HTTP POST /Basket/Add responded 302 in 186.7531 ms
+2026-03-30 12:24:07 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-30 12:24:07 [INF] HTTP GET /Error/500 responded 200 in 72.2367 ms
+2026-03-30 12:24:07 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-30 12:24:07 [INF] HTTP GET /Error/500 responded 200 in 22.3020 ms
+2026-03-30 12:24:12 [INF] Entered the Index page
+2026-03-30 12:24:12 [INF] HTTP GET / responded 200 in 83.9985 ms
+2026-03-30 12:24:48 [INF] HTTP GET /Order responded 200 in 84.1454 ms
+2026-03-30 12:25:22 [INF] Entered the Index page
+2026-03-30 12:25:22 [INF] HTTP GET / responded 200 in 68.2043 ms
+2026-03-30 12:25:25 [INF] Entered the Index page
+2026-03-30 12:25:25 [INF] HTTP GET / responded 200 in 24.4004 ms
+2026-03-30 12:25:35 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 12:25:35 [INF] HTTP GET /ProductPage responded 200 in 157.9280 ms
+2026-03-30 12:25:35 [INF] HTTP GET /uploads/products/2de02322-f112-4d8e-95c8-a9ba4799d38d-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 304 in 0.5658 ms
+2026-03-30 12:25:35 [INF] HTTP GET /uploads/products/22aa7156-0625-4c45-90fa-7f8488d6b32f-beko-bdfn26430x-5.webp responded 304 in 0.2755 ms
+2026-03-30 12:25:39 [INF] HTTP POST /Wishlist/Toggle responded 200 in 246.6321 ms
+2026-03-30 12:25:41 [INF] HTTP POST /Wishlist/Toggle responded 200 in 44.5124 ms
+2026-03-30 12:25:43 [INF] HTTP POST /Wishlist/Toggle responded 200 in 34.1390 ms
+2026-03-30 12:25:43 [INF] HTTP POST /Wishlist/Toggle responded 200 in 9.3878 ms
+2026-03-30 12:25:47 [INF] HTTP POST /Wishlist/Toggle responded 200 in 14.7565 ms
+2026-03-30 12:25:57 [INF] HTTP GET /Basket responded 200 in 63.2847 ms
+2026-03-30 12:26:00 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 12:26:00 [INF] HTTP GET /Wishlist responded 200 in 60.3192 ms
+2026-03-30 12:26:09 [INF] HTTP POST /Wishlist/Toggle responded 200 in 13.1775 ms
+2026-03-30 12:26:25 [INF] HTTP GET /Wishlist responded 200 in 10.6128 ms
+2026-03-30 12:26:29 [INF] Entered the Index page
+2026-03-30 12:26:29 [INF] HTTP GET / responded 200 in 56.2290 ms
+2026-03-30 12:27:08 [INF] HTTP GET /admin responded 200 in 91.2414 ms
+2026-03-30 12:27:08 [INF] HTTP GET /admin/assets/css/style.css responded 304 in 0.3507 ms
+2026-03-30 12:27:08 [INF] HTTP GET /admin/assets/js/script.js responded 304 in 0.3037 ms
+2026-03-30 12:27:25 [INF] HTTP GET /Admin/Users responded 200 in 40.8648 ms
+2026-03-30 12:27:30 [INF] HTTP GET /Admin/Slider responded 200 in 48.1367 ms
+2026-03-30 12:27:47 [INF] HTTP GET /Admin/Campaign responded 200 in 66.9019 ms
+2026-03-30 12:27:54 [INF] HTTP GET /Admin/Product responded 200 in 78.1911 ms
+2026-03-30 12:27:54 [INF] HTTP GET /uploads/products/2339c364-040b-4424-9655-c915b051fb05-8d2879a3-aefa-4b85-9d10-53018a6ad7e2_size1920_cropCenter.webp responded 304 in 0.2705 ms
+2026-03-30 12:28:02 [INF] HTTP GET /Admin responded 200 in 14.0264 ms
+2026-03-30 12:28:04 [INF] HTTP GET /Admin responded 200 in 8.9887 ms
+2026-03-30 12:28:06 [INF] Entered the Index page
+2026-03-30 12:28:07 [INF] HTTP GET / responded 200 in 78.4685 ms
+2026-03-30 12:28:38 [ERR] Exception occurred: Product is out of stock.
+System.InvalidOperationException: Product is out of stock.
+   at BakuElectronicsApp.Services.BasketService.AddAsync(String userId, Int32 productId) in C:\Users\ASUS\OneDrive\Desktop\Final\BakuElectronicsMVC\BakuElectronicsApp\Services\BasketService.cs:line 63
+   at BakuElectronicsApp.Controllers.BasketController.Add(Int32 productId) in C:\Users\ASUS\OneDrive\Desktop\Final\BakuElectronicsMVC\BakuElectronicsApp\Controllers\BasketController.cs:line 37
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at BakuElectronicsApp.Middlewares.GlobalExceptionHandlerMiddleware.InvokeAsync(HttpContext context) in C:\Users\ASUS\OneDrive\Desktop\Final\BakuElectronicsMVC\BakuElectronicsApp\Middlewares\GlobalExceptionHandlerMiddleware.cs:line 20
+2026-03-30 12:28:38 [INF] HTTP POST /Basket/Add responded 302 in 18.0686 ms
+2026-03-30 12:28:38 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-30 12:28:38 [INF] HTTP GET /Error/500 responded 200 in 10.0361 ms
+2026-03-30 12:28:38 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-30 12:28:38 [INF] HTTP GET /Error/500 responded 200 in 9.1161 ms
+2026-03-30 12:28:54 [INF] Entered the Index page
+2026-03-30 12:28:54 [INF] HTTP GET / responded 200 in 96.9748 ms
+2026-03-30 12:30:24 [INF] HTTP GET /Shops responded 200 in 88.5905 ms
+2026-03-30 12:30:32 [INF] HTTP GET /Shops responded 200 in 25.2948 ms
+2026-03-30 12:30:36 [INF] HTTP GET /ShopMap/Index/3 responded 200 in 40.1908 ms
+2026-03-30 12:30:40 [INF] HTTP GET /ShopMap responded 200 in 14.6646 ms
+2026-03-30 12:31:08 [INF] HTTP GET /Shops responded 200 in 47.5322 ms
+2026-03-30 12:31:50 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 12:31:50 [INF] HTTP GET /search responded 200 in 112.7240 ms
+2026-03-30 12:31:58 [INF] HTTP GET /search responded 200 in 10.3995 ms
+2026-03-30 12:32:09 [INF] HTTP GET /search responded 200 in 11.5863 ms
+2026-03-30 12:32:11 [INF] HTTP GET /search responded 200 in 61.1380 ms
+2026-03-30 12:32:47 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 12:32:47 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 62.9133 ms
+2026-03-30 12:32:47 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 12:32:47 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 19.9839 ms
+2026-03-30 12:32:47 [INF] HTTP GET /client/assets/css/product-pages.css.map responded 304 in 0.3953 ms
+2026-03-30 12:32:47 [INF] HTTP GET /client/assets/css/delivery-payment.css.map responded 304 in 0.4173 ms
+2026-03-30 12:32:47 [INF] HTTP GET /client/assets/css/shop-map.css.map responded 304 in 0.4019 ms
+2026-03-30 12:32:47 [INF] HTTP GET /client/assets/css/news.css.map responded 304 in 0.2365 ms
+2026-03-30 12:32:47 [INF] HTTP GET /client/assets/css/style.css.map responded 304 in 0.4031 ms
+2026-03-30 12:32:47 [INF] HTTP GET /client/assets/css/product-details.css.map responded 304 in 0.5487 ms
+2026-03-30 12:32:47 [INF] HTTP GET /client/assets/css/byr-protection.css.map responded 304 in 0.2481 ms
+2026-03-30 12:32:47 [INF] HTTP GET /client/assets/css/installment.css.map responded 304 in 0.2962 ms
+2026-03-30 12:32:47 [INF] HTTP GET /client/assets/css/guarantee.css.map responded 304 in 0.1893 ms
+2026-03-30 12:32:47 [INF] HTTP GET /client/assets/css/customerCard.css.map responded 304 in 0.3238 ms
+2026-03-30 12:32:47 [INF] HTTP GET /client/assets/css/shops.css.map responded 304 in 0.3459 ms
+2026-03-30 12:32:47 [INF] HTTP GET /client/assets/css/news-detail.css.map responded 304 in 0.2623 ms
+2026-03-30 12:32:47 [INF] HTTP GET /client/assets/css/partners.css.map responded 304 in 0.6284 ms
+2026-03-30 12:32:47 [INF] HTTP GET /client/assets/css/corporate.css.map responded 304 in 0.4010 ms
+2026-03-30 12:32:47 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 12:32:47 [INF] HTTP GET /client/assets/css/about.css.map responded 304 in 0.3998 ms
+2026-03-30 12:32:47 [INF] HTTP GET /client/assets/css/campaigns.css.map responded 304 in 0.3171 ms
+2026-03-30 12:32:47 [INF] HTTP GET /client/assets/css/basket.css.map responded 304 in 0.4827 ms
+2026-03-30 12:32:47 [INF] HTTP GET /client/assets/css/wish.css.map responded 304 in 0.3378 ms
+2026-03-30 12:32:47 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 69.1854 ms
+2026-03-30 13:23:42 [INF] Entered the Index page
+2026-03-30 13:23:42 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 13:23:42 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 13:23:42 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 13:23:43 [INF] HTTP GET / responded 200 in 830.9851 ms
+2026-03-30 13:23:43 [INF] HTTP GET /uploads/products/287063a2-7896-4093-893c-f966c5b581f6-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 304 in 2.6976 ms
+2026-03-30 13:23:43 [INF] HTTP GET /uploads/products/60c73ff3-e87d-4b7e-8c8f-b56f39e82357-670020-Product-0-I-638350035006951201.webp responded 304 in 2.6977 ms
+2026-03-30 13:23:43 [INF] HTTP GET /uploads/products/e9e2cfa8-a1e6-4b98-8b4b-a9821c07b8f8-sony-playstation-5-slim-blue-ray-ps5-slim_4.webp responded 304 in 2.6976 ms
+2026-03-30 13:23:43 [INF] HTTP GET /uploads/products/9d613765-e927-45bb-978a-b057a4459de9-670020-Product-0-I-638350035006951201.webp responded 304 in 2.6984 ms
+2026-03-30 13:24:05 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 13:24:05 [INF] HTTP GET /search responded 200 in 82.1982 ms
+2026-03-30 13:24:35 [INF] HTTP GET /search responded 200 in 22.1962 ms
+2026-03-30 13:24:45 [INF] HTTP GET /search responded 200 in 6.9604 ms
+2026-03-30 13:24:58 [INF] HTTP GET /search responded 200 in 21.9797 ms
+2026-03-30 13:25:02 [INF] HTTP GET /search responded 200 in 6.8697 ms
+2026-03-30 13:43:26 [INF] Entered the Index page
+2026-03-30 13:43:26 [INF] HTTP GET / responded 200 in 95.1523 ms
+2026-03-30 13:43:35 [INF] HTTP GET /admin responded 200 in 86.9497 ms
+2026-03-30 13:43:40 [INF] Entered the Index page
+2026-03-30 13:43:40 [INF] HTTP GET / responded 200 in 49.6145 ms
+2026-03-30 13:56:56 [INF] HTTP GET /search responded 200 in 80.3829 ms
+2026-03-30 13:57:00 [INF] HTTP GET /search responded 200 in 6.1565 ms
+2026-03-30 13:57:01 [INF] HTTP GET /search responded 200 in 4.7319 ms
+2026-03-30 13:57:01 [INF] HTTP GET /search responded 200 in 6.5114 ms
+2026-03-30 13:57:01 [INF] HTTP GET /search responded 200 in 6.4637 ms
+2026-03-30 13:57:01 [INF] HTTP GET /search responded 200 in 7.9109 ms
+2026-03-30 13:57:02 [INF] HTTP GET /search responded 200 in 7.1743 ms
+2026-03-30 13:57:02 [INF] HTTP GET /search responded 200 in 7.8934 ms
+2026-03-30 13:57:04 [INF] HTTP GET /search responded 200 in 6.1009 ms
+2026-03-30 13:57:05 [INF] HTTP GET /search responded 200 in 4.6099 ms
+2026-03-30 13:57:05 [INF] HTTP GET /search responded 200 in 5.9730 ms
+2026-03-30 13:57:05 [INF] HTTP GET /search responded 200 in 7.0796 ms
+2026-03-30 13:57:46 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 13:57:46 [INF] HTTP GET /search responded 200 in 441.9927 ms
+2026-03-30 14:01:54 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 14:01:55 [INF] HTTP GET /search responded 200 in 439.6639 ms
+2026-03-30 14:02:52 [INF] HTTP GET /search responded 200 in 58.4672 ms
+2026-03-30 14:02:55 [INF] HTTP GET /search responded 200 in 34.9410 ms
+2026-03-30 14:02:59 [INF] HTTP GET /search responded 200 in 10.8759 ms
+2026-03-30 14:11:14 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 14:11:15 [INF] HTTP GET /search responded 200 in 446.0891 ms
+2026-03-30 14:11:15 [INF] HTTP GET /uploads/products/60c73ff3-e87d-4b7e-8c8f-b56f39e82357-670020-Product-0-I-638350035006951201.webp responded 304 in 2.5876 ms
+2026-03-30 14:11:24 [INF] HTTP GET /search responded 200 in 33.1791 ms
+2026-03-30 14:11:24 [INF] HTTP GET /uploads/products/e9e2cfa8-a1e6-4b98-8b4b-a9821c07b8f8-sony-playstation-5-slim-blue-ray-ps5-slim_4.webp responded 304 in 0.5993 ms
+2026-03-30 14:11:26 [INF] HTTP GET /search responded 200 in 27.4623 ms
+2026-03-30 14:11:38 [WRN] 404 Not Found. Path: /Product
+2026-03-30 14:11:38 [INF] HTTP GET /Product responded 404 in 31.3758 ms
+2026-03-30 14:11:39 [INF] Entered the Index page
+2026-03-30 14:11:39 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 14:11:39 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 14:11:39 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 14:11:39 [INF] HTTP GET / responded 200 in 240.4863 ms
+2026-03-30 14:11:39 [INF] HTTP GET /uploads/products/9d613765-e927-45bb-978a-b057a4459de9-670020-Product-0-I-638350035006951201.webp responded 304 in 0.4516 ms
+2026-03-30 14:11:43 [INF] Entered the Index page
+2026-03-30 14:11:43 [INF] HTTP GET / responded 200 in 20.2635 ms
+2026-03-30 14:11:45 [INF] Entered the Index page
+2026-03-30 14:11:45 [INF] HTTP GET / responded 200 in 21.1458 ms
+2026-03-30 14:11:49 [INF] HTTP GET /search responded 200 in 6.7970 ms
+2026-03-30 14:12:34 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 14:12:34 [INF] HTTP GET /search responded 200 in 450.0297 ms
+2026-03-30 14:16:58 [INF] Entered the Index page
+2026-03-30 14:16:58 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 14:16:58 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 14:16:58 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 14:16:58 [INF] HTTP GET / responded 200 in 557.2800 ms
+2026-03-30 14:16:58 [INF] HTTP GET /uploads/products/9d613765-e927-45bb-978a-b057a4459de9-670020-Product-0-I-638350035006951201.webp responded 304 in 2.3661 ms
+2026-03-30 14:16:58 [INF] HTTP GET /uploads/products/39add538-b399-4875-b7ba-aef28329f94b-8d2879a3-aefa-4b85-9d10-53018a6ad7e2_size1920_cropCenter.webp responded 304 in 1.9999 ms
+2026-03-30 14:16:58 [INF] HTTP GET /uploads/products/6a254afe-47af-4a9d-ba7f-54b6924fd02e-anbernic-rg353vs-1.webp responded 304 in 2.1865 ms
+2026-03-30 14:16:58 [INF] HTTP GET /uploads/products/d36ce1b3-fe30-48f4-b626-1a349d62a42c-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 304 in 1.7066 ms
+2026-03-30 14:16:58 [INF] HTTP GET /uploads/products/287063a2-7896-4093-893c-f966c5b581f6-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 304 in 2.3640 ms
+2026-03-30 14:16:58 [INF] HTTP GET /uploads/products/e9e2cfa8-a1e6-4b98-8b4b-a9821c07b8f8-sony-playstation-5-slim-blue-ray-ps5-slim_4.webp responded 304 in 2.3645 ms
+2026-03-30 14:16:58 [INF] HTTP GET /uploads/products/60c73ff3-e87d-4b7e-8c8f-b56f39e82357-670020-Product-0-I-638350035006951201.webp responded 304 in 2.3707 ms
+2026-03-30 14:17:05 [INF] HTTP GET /admin responded 200 in 67.9385 ms
+2026-03-30 14:17:07 [INF] Entered the Index page
+2026-03-30 14:17:07 [INF] HTTP GET / responded 200 in 47.0617 ms
+2026-03-30 14:17:10 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 14:17:10 [INF] HTTP GET /search responded 200 in 63.0031 ms
+2026-03-30 14:17:10 [INF] HTTP GET /search responded 200 in 37.2089 ms
+2026-03-30 14:17:45 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 14:17:45 [INF] HTTP GET /search responded 200 in 439.7731 ms
+2026-03-30 14:17:51 [INF] HTTP GET /search responded 200 in 42.3183 ms
+2026-03-30 14:18:59 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 14:18:59 [INF] HTTP GET /search responded 200 in 400.5345 ms
+2026-03-30 14:20:38 [INF] HTTP GET /Admin/Shop responded 200 in 94.0803 ms
+2026-03-30 14:21:04 [INF] HTTP GET /Admin/Campaign responded 200 in 68.5180 ms
+2026-03-30 14:21:06 [INF] HTTP GET /Admin/Campaign/Expired responded 200 in 25.1318 ms
+2026-03-30 14:21:53 [INF] HTTP GET /Admin/Campaign responded 200 in 9.2934 ms
+2026-03-30 14:21:55 [INF] HTTP GET /Admin/Campaign/Expired responded 200 in 6.7176 ms
+2026-03-30 14:22:11 [INF] HTTP GET /Admin/Campaign/Edit/13 responded 200 in 54.0646 ms
+2026-03-30 14:22:14 [INF] HTTP GET /Admin/Campaign responded 200 in 6.7659 ms
+2026-03-30 14:22:17 [INF] HTTP GET /Admin/Campaign/Scheduled responded 200 in 15.9972 ms
+2026-03-30 14:22:23 [INF] HTTP GET /Admin/Campaign/Expired responded 200 in 6.0888 ms
+2026-03-30 14:22:28 [INF] HTTP POST /Admin/Campaign/DeleteAllExpired responded 200 in 102.2111 ms
+2026-03-30 14:22:30 [INF] HTTP GET /Admin/Campaign/Expired responded 200 in 4.7957 ms
+2026-03-30 14:22:31 [INF] HTTP GET /Admin/Campaign/Expired responded 200 in 3.6476 ms
+2026-03-30 14:22:31 [INF] HTTP GET /Admin/Campaign/Expired responded 200 in 4.0381 ms
+2026-03-30 14:22:31 [INF] HTTP GET /Admin/Campaign/Expired responded 200 in 3.7616 ms
+2026-03-30 14:22:31 [INF] HTTP GET /Admin/Campaign/Expired responded 200 in 4.1573 ms
+2026-03-30 14:22:32 [INF] HTTP GET /Admin/Campaign responded 200 in 3.8843 ms
+2026-03-30 14:22:34 [INF] HTTP GET /Admin/Campaign/Scheduled responded 200 in 3.8646 ms
+2026-03-30 14:22:35 [INF] HTTP GET /Admin/Campaign/Expired responded 200 in 3.8208 ms
+2026-03-30 14:22:46 [INF] HTTP GET /Admin/Campaign responded 200 in 4.7576 ms
+2026-03-30 14:22:54 [INF] HTTP GET /Admin/Campaign/Expired responded 200 in 5.1251 ms
+2026-03-30 14:23:43 [INF] HTTP GET /Admin/Campaign responded 200 in 10.3586 ms
+2026-03-30 14:23:45 [INF] HTTP GET /Admin/Campaign/Expired responded 200 in 5.4605 ms
+2026-03-30 14:23:50 [INF] HTTP GET /Admin/Campaign responded 200 in 4.4687 ms
+2026-03-30 14:23:51 [INF] HTTP GET /Admin/Campaign/Create responded 200 in 18.0289 ms
+2026-03-30 14:26:16 [INF] HTTP GET /Admin responded 200 in 26.8328 ms
+2026-03-30 14:29:35 [INF] HTTP GET /Admin responded 200 in 175.9346 ms
+2026-03-30 14:29:36 [INF] HTTP GET /Admin responded 200 in 18.0664 ms
+2026-03-30 14:29:39 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 14:29:39 [INF] HTTP GET /search responded 200 in 364.0037 ms
+2026-03-30 14:32:12 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 14:32:12 [INF] HTTP GET /search responded 200 in 414.1908 ms
+2026-03-30 14:32:21 [INF] HTTP GET /search responded 200 in 29.5040 ms
+2026-03-30 14:36:13 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 14:36:13 [INF] HTTP GET /search responded 200 in 407.2274 ms
+2026-03-30 14:36:25 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 14:36:25 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 61.3443 ms
+2026-03-30 14:36:25 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 14:36:25 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 14:36:25 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 14.5337 ms
+2026-03-30 14:36:25 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 28.7460 ms
+2026-03-30 14:37:17 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 14:37:17 [INF] HTTP GET /search responded 200 in 403.7335 ms
+2026-03-30 14:37:42 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 14:37:42 [INF] HTTP GET /search responded 200 in 402.8237 ms
+2026-03-30 14:38:31 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 14:38:31 [INF] HTTP GET /search responded 200 in 408.3453 ms
+2026-03-30 14:39:45 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 14:39:45 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 14:39:45 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 14:39:45 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 71.1445 ms
+2026-03-30 14:39:45 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 20.1856 ms
+2026-03-30 14:39:45 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 42.5670 ms
+2026-03-30 14:43:29 [INF] HTTP GET /search responded 200 in 31.0222 ms
+2026-03-30 14:54:31 [INF] HTTP GET /Admin/ responded 200 in 204.1227 ms
+2026-03-30 14:54:32 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 14:54:32 [INF] HTTP GET /search responded 200 in 308.4043 ms
+2026-03-30 14:54:45 [INF] HTTP GET /search responded 200 in 23.9765 ms
+2026-03-30 14:54:50 [INF] HTTP GET /search responded 200 in 14.9083 ms
+2026-03-30 14:55:41 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 14:55:41 [INF] HTTP GET /search responded 200 in 406.7747 ms
+2026-03-30 14:55:52 [INF] Entered the Index page
+2026-03-30 14:55:52 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 14:55:52 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 14:55:52 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 14:55:52 [INF] HTTP GET / responded 200 in 225.1641 ms
+2026-03-30 14:55:56 [INF] HTTP GET /search responded 200 in 32.5057 ms
+2026-03-30 14:56:01 [INF] HTTP GET /search responded 200 in 22.9836 ms
+2026-03-30 14:57:13 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 14:57:13 [INF] HTTP GET /search responded 200 in 471.2533 ms
+2026-03-30 14:59:19 [INF] HTTP GET /search responded 200 in 49.1890 ms
+2026-03-30 15:00:33 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:00:33 [INF] HTTP GET /ProductPage responded 200 in 132.7367 ms
+2026-03-30 15:00:37 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:00:37 [INF] HTTP GET /ProductPage responded 200 in 36.4864 ms
+2026-03-30 15:00:38 [INF] HTTP GET /ProductPage responded 200 in 28.8046 ms
+2026-03-30 15:00:49 [INF] HTTP GET /ProductPage responded 200 in 25.9142 ms
+2026-03-30 15:00:53 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:00:53 [INF] HTTP GET /ProductPage responded 200 in 31.5565 ms
+2026-03-30 15:01:12 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:01:12 [INF] HTTP GET /ProductDetail responded 200 in 85.2001 ms
+2026-03-30 15:01:12 [INF] HTTP GET /uploads/products/dcf5cdd1-7865-4865-9588-0868e3fdce5a-kombi-radiatorlar-vicenza-50_1.webp responded 200 in 13.9961 ms
+2026-03-30 15:01:12 [INF] HTTP GET /uploads/products/344825ec-1d1b-436d-953f-1667f231eb60-infinikh-hot-60i-4128gb-titanium-silver-1.webp responded 200 in 16.7240 ms
+2026-03-30 15:01:12 [INF] HTTP GET /uploads/products/a9a41f8b-cc82-4a9e-9cdb-e25966dfcfdb-Nobuk_Lenovo_LOQ_15IRX983DV01CGRK_13.webp responded 200 in 12.7537 ms
+2026-03-30 15:01:12 [INF] HTTP GET /uploads/products/348e0164-8e25-47c8-9597-b62c97d95f52-khiaomi-redmi-pad-7-8gb256gb-3.webp responded 200 in 14.0502 ms
+2026-03-30 15:01:12 [INF] HTTP GET /uploads/products/6d35ba53-8c45-4041-8536-0a3acaa218d3-iPhone_17_ProDeep_Blue_1_HRuJmWW.webp responded 200 in 14.2659 ms
+2026-03-30 15:01:12 [INF] HTTP GET /uploads/products/60d81b8a-0594-4011-9b0f-e73ffdbbd950-New_Project_14_1.webp responded 200 in 13.6743 ms
+2026-03-30 15:01:29 [INF] HTTP POST /ProductReview/Create responded 302 in 154.7222 ms
+2026-03-30 15:01:29 [INF] HTTP GET /ProductDetail responded 200 in 14.4315 ms
+2026-03-30 15:01:46 [INF] HTTP POST /ProductReview/Create responded 302 in 12.6768 ms
+2026-03-30 15:01:46 [INF] HTTP GET /ProductDetail responded 200 in 24.3052 ms
+2026-03-30 15:02:20 [INF] HTTP POST /Wishlist/Toggle responded 200 in 36.3621 ms
+2026-03-30 15:02:21 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:02:21 [INF] HTTP GET /Wishlist responded 200 in 45.4318 ms
+2026-03-30 15:02:23 [INF] HTTP POST /Wishlist/Toggle responded 200 in 17.9491 ms
+2026-03-30 15:02:25 [INF] HTTP GET /Basket responded 200 in 33.7904 ms
+2026-03-30 15:02:26 [INF] Entered the Index page
+2026-03-30 15:02:27 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:02:27 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:02:27 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:02:27 [INF] HTTP GET / responded 200 in 159.8270 ms
+2026-03-30 15:02:34 [INF] Entered the Index page
+2026-03-30 15:02:34 [INF] HTTP GET / responded 200 in 17.7547 ms
+2026-03-30 15:06:43 [INF] HTTP GET /search responded 200 in 62.7326 ms
+2026-03-30 15:06:57 [INF] HTTP GET /Basket responded 200 in 9.2586 ms
+2026-03-30 15:06:58 [INF] HTTP GET /Wishlist responded 200 in 9.6632 ms
+2026-03-30 15:07:05 [INF] HTTP GET /Admin/Users responded 200 in 50.0886 ms
+2026-03-30 15:09:02 [INF] Entered the Index page
+2026-03-30 15:09:03 [INF] HTTP GET / responded 200 in 51.0146 ms
+2026-03-30 15:09:03 [INF] HTTP GET /uploads/products/e9e2cfa8-a1e6-4b98-8b4b-a9821c07b8f8-sony-playstation-5-slim-blue-ray-ps5-slim_4.webp responded 304 in 0.6590 ms
+2026-03-30 15:09:03 [INF] HTTP GET /uploads/products/9d613765-e927-45bb-978a-b057a4459de9-670020-Product-0-I-638350035006951201.webp responded 304 in 0.1908 ms
+2026-03-30 15:09:03 [INF] HTTP GET /uploads/products/60c73ff3-e87d-4b7e-8c8f-b56f39e82357-670020-Product-0-I-638350035006951201.webp responded 304 in 0.1886 ms
+2026-03-30 15:09:10 [INF] HTTP GET /ProductDetail responded 200 in 19.4863 ms
+2026-03-30 15:09:10 [INF] HTTP GET /uploads/products/24bcc16f-9730-45b2-854f-6e09ad7b2b82-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 304 in 0.8736 ms
+2026-03-30 15:11:49 [INF] HTTP GET /ProductPage responded 200 in 25.0195 ms
+2026-03-30 15:11:51 [INF] HTTP GET /ProductPage responded 200 in 16.0356 ms
+2026-03-30 15:11:56 [INF] HTTP GET /ProductPage responded 200 in 13.9903 ms
+2026-03-30 15:11:58 [INF] HTTP GET /ProductPage responded 200 in 7.4176 ms
+2026-03-30 15:12:12 [INF] Entered the Index page
+2026-03-30 15:12:12 [INF] HTTP GET / responded 200 in 28.8109 ms
+2026-03-30 15:21:56 [INF] Entered the Index page
+2026-03-30 15:21:56 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:21:56 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:21:56 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:21:56 [INF] HTTP GET / responded 200 in 538.9403 ms
+2026-03-30 15:21:56 [INF] HTTP GET /uploads/products/287063a2-7896-4093-893c-f966c5b581f6-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 304 in 1.4833 ms
+2026-03-30 15:22:16 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:22:16 [INF] HTTP GET /search responded 200 in 80.6884 ms
+2026-03-30 15:22:32 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:22:32 [INF] HTTP GET /search responded 200 in 421.1075 ms
+2026-03-30 15:23:00 [INF] HTTP GET /search responded 200 in 42.7174 ms
+2026-03-30 15:23:10 [INF] Entered the Index page
+2026-03-30 15:23:10 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:23:10 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:23:10 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:23:10 [INF] HTTP GET / responded 200 in 223.6811 ms
+2026-03-30 15:23:16 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:23:16 [INF] HTTP GET /ProductPage responded 200 in 98.1327 ms
+2026-03-30 15:23:24 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:23:24 [INF] HTTP GET /ProductPage responded 200 in 34.2229 ms
+2026-03-30 15:26:15 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:26:15 [INF] HTTP GET /ProductPage responded 200 in 85.6089 ms
+2026-03-30 15:26:34 [INF] HTTP GET /Installment responded 200 in 20.8394 ms
+2026-03-30 15:26:34 [INF] HTTP GET /uploads/installments/5896a8c0-ae70-4246-8bb4-c659b2d09910-Procurement-vs.-Purchasing-The-Definitive-Guide.webp responded 200 in 19.7945 ms
+2026-03-30 15:27:50 [INF] HTTP GET /CorporateSales responded 200 in 78.4303 ms
+2026-03-30 15:27:50 [INF] HTTP GET /uploads/corporatesales/7f5a7d22-62d5-4ec6-8009-d8b21b0cc4fa-be_corp.jpg responded 200 in 15.5259 ms
+2026-03-30 15:27:54 [INF] HTTP GET /Campaign responded 200 in 38.6874 ms
+2026-03-30 15:28:03 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:28:03 [INF] HTTP GET /Wishlist responded 200 in 37.6875 ms
+2026-03-30 15:28:06 [INF] HTTP GET /Basket responded 200 in 30.1578 ms
+2026-03-30 15:28:07 [INF] HTTP GET /Wishlist responded 200 in 6.2902 ms
+2026-03-30 15:28:10 [INF] HTTP GET /Order responded 200 in 32.3386 ms
+2026-03-30 15:28:14 [INF] HTTP GET /search responded 200 in 20.0613 ms
+2026-03-30 15:28:26 [INF] HTTP POST /Wishlist/Toggle responded 200 in 181.9023 ms
+2026-03-30 15:28:28 [INF] HTTP POST /Wishlist/Toggle responded 200 in 21.1316 ms
+2026-03-30 15:29:35 [INF] Entered the Index page
+2026-03-30 15:29:35 [INF] HTTP GET / responded 200 in 46.6909 ms
+2026-03-30 15:29:41 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:29:41 [INF] HTTP GET /SpecialOffer/Filter responded 200 in 21.5578 ms
+2026-03-30 15:29:43 [INF] HTTP GET /SpecialOffer/Filter responded 200 in 4.1961 ms
+2026-03-30 15:29:44 [INF] HTTP GET /SpecialOffer/Filter responded 200 in 4.4180 ms
+2026-03-30 15:30:06 [INF] HTTP GET /BuyerProtection responded 200 in 23.5671 ms
+2026-03-30 15:30:06 [INF] HTTP GET /uploads/buyerprotection/da1dcb1a-53de-4cc5-9a55-ffe51ba14ae0-arxayin-al-cover.jpg responded 200 in 19.6488 ms
+2026-03-30 15:30:09 [INF] HTTP GET /CustomerCard responded 200 in 22.1286 ms
+2026-03-30 15:30:09 [INF] HTTP GET /uploads/customercard/fe96040a-db56-4aab-b043-6a64e94604e8-cc-icon.svg responded 200 in 14.6067 ms
+2026-03-30 15:30:15 [INF] HTTP GET /Guarantee responded 200 in 29.0019 ms
+2026-03-30 15:30:19 [INF] Entered the Index page
+2026-03-30 15:30:19 [INF] HTTP GET / responded 200 in 42.2775 ms
+2026-03-30 15:31:33 [INF] Entered the Index page
+2026-03-30 15:31:33 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:31:34 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:31:34 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:31:34 [INF] HTTP GET / responded 200 in 539.9358 ms
+2026-03-30 15:31:37 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:31:37 [INF] HTTP GET /search responded 200 in 84.0013 ms
+2026-03-30 15:31:57 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:31:57 [INF] HTTP GET /search responded 200 in 414.0347 ms
+2026-03-30 15:32:03 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 15:32:03 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 15:32:03 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 54.7461 ms
+2026-03-30 15:32:03 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 15:32:03 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 29.0617 ms
+2026-03-30 15:32:03 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 9.4598 ms
+2026-03-30 15:40:25 [INF] HTTP GET /Admin/Slider responded 200 in 140.0812 ms
+2026-03-30 15:40:27 [INF] HTTP GET /Admin responded 200 in 26.7972 ms
+2026-03-30 15:43:14 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:43:14 [INF] HTTP GET /Admin/ responded 200 in 181.7527 ms
+2026-03-30 15:43:14 [INF] HTTP GET /search responded 200 in 347.3392 ms
+2026-03-30 15:43:55 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:43:55 [INF] HTTP GET /search responded 200 in 426.0714 ms
+2026-03-30 15:43:58 [INF] HTTP GET /Admin responded 200 in 79.4905 ms
+2026-03-30 15:44:02 [INF] HTTP GET /search responded 200 in 26.0057 ms
+2026-03-30 15:44:05 [INF] HTTP GET /search responded 200 in 13.2952 ms
+2026-03-30 15:44:18 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:44:18 [INF] HTTP GET /search responded 200 in 428.6306 ms
+2026-03-30 15:44:22 [INF] HTTP GET /search responded 200 in 37.3644 ms
+2026-03-30 15:44:25 [INF] Entered the Index page
+2026-03-30 15:44:25 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:44:25 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:44:25 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:44:25 [INF] HTTP GET / responded 200 in 224.3392 ms
+2026-03-30 15:44:25 [INF] HTTP GET /uploads/products/5a8c2016-7418-4c02-825b-3f2f3fc47c0c-8d2879a3-aefa-4b85-9d10-53018a6ad7e2_size1920_cropCenter - Copy.webp responded 304 in 1.9610 ms
+2026-03-30 15:44:41 [INF] Entered the Index page
+2026-03-30 15:44:41 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:44:41 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:44:41 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:44:42 [INF] HTTP GET / responded 200 in 556.1341 ms
+2026-03-30 15:46:32 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:46:33 [INF] HTTP GET /search responded 200 in 413.0854 ms
+2026-03-30 15:46:55 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:46:55 [INF] HTTP GET /search responded 200 in 423.6607 ms
+2026-03-30 15:47:12 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:47:12 [INF] HTTP GET /search responded 200 in 424.5827 ms
+2026-03-30 15:47:35 [INF] HTTP POST /Wishlist/Toggle responded 200 in 182.3442 ms
+2026-03-30 15:47:36 [INF] HTTP POST /Wishlist/Toggle responded 200 in 32.2651 ms
+2026-03-30 15:47:47 [INF] Entered the Index page
+2026-03-30 15:47:47 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:47:47 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:47:47 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 15:47:47 [INF] HTTP GET / responded 200 in 197.8942 ms
+2026-03-30 15:48:27 [INF] HTTP GET /Campaign responded 200 in 52.3424 ms
+2026-03-30 15:48:29 [INF] HTTP GET /CorporateSales responded 200 in 69.8827 ms
+2026-03-30 15:48:30 [INF] HTTP GET /Shops responded 200 in 32.5711 ms
+2026-03-30 15:48:34 [INF] HTTP GET /ShopMap responded 200 in 20.9021 ms
+2026-03-30 15:48:38 [INF] HTTP GET /Partners responded 200 in 21.9573 ms
+2026-03-30 15:48:38 [INF] HTTP GET /uploads/partners/19459dc7-5025-4a8c-9cdd-66d81f081b0e-birbank.png responded 200 in 7.5017 ms
+2026-03-30 15:48:38 [INF] HTTP GET /uploads/partners/23519880-9cf6-4970-8114-a1caa605c0bc-abb-logo.jpg responded 200 in 7.6372 ms
+2026-03-30 15:48:38 [INF] HTTP GET /uploads/partners/79d145b1-bdf9-4d5e-b260-a9df5f8bef54-Bank_of_Baku.webp responded 200 in 14.1283 ms
+2026-03-30 15:48:38 [INF] HTTP GET /uploads/partners/4b4db1b7-2e28-4141-8f85-fa0944054a0e-wolt_1.webp responded 200 in 15.4580 ms
+2026-03-30 15:48:38 [INF] HTTP GET /uploads/partners/3cddfbb6-b940-4a1b-bc0e-6d27af8cb09c-Untitled-1-06.webp responded 200 in 15.3563 ms
+2026-03-30 15:48:38 [INF] HTTP GET /uploads/partners/6f8ed138-6e5b-438b-957f-b7297d381689-sosial_terefdas.webp responded 200 in 16.2299 ms
+2026-03-30 15:48:38 [INF] HTTP GET /uploads/partners/fc8e1df7-db65-49e4-8e3b-c4b9cd13cfe4-A_kart.webp responded 200 in 16.1142 ms
+2026-03-30 15:48:38 [INF] HTTP GET /uploads/partners/f397c00a-5845-4068-8d0c-ceab90dd4a60-leobank.webp responded 200 in 22.6719 ms
+2026-03-30 15:48:43 [INF] HTTP GET /BuyerProtection responded 200 in 20.1176 ms
+2026-03-30 15:48:49 [INF] HTTP GET /CustomerCard responded 200 in 20.7531 ms
+2026-03-30 15:48:56 [INF] HTTP GET /Guarantee responded 200 in 27.1830 ms
+2026-03-30 15:49:12 [INF] Entered the Index page
+2026-03-30 15:49:12 [INF] HTTP GET / responded 200 in 42.7529 ms
+2026-03-30 15:49:18 [INF] HTTP GET /Order responded 200 in 26.4150 ms
+2026-03-30 15:50:31 [INF] HTTP GET /Order responded 200 in 332.8242 ms
+2026-03-30 15:51:52 [INF] HTTP GET /Order responded 200 in 336.2971 ms
+2026-03-30 15:51:56 [INF] HTTP GET /Order responded 200 in 29.5729 ms
+2026-03-30 15:52:00 [INF] HTTP GET /Order responded 200 in 338.0750 ms
+2026-03-30 15:53:18 [INF] HTTP GET /Order responded 200 in 329.7667 ms
+2026-03-30 15:54:26 [INF] HTTP GET /Order responded 200 in 357.1760 ms
+2026-03-30 15:54:46 [INF] HTTP GET /Order responded 200 in 337.8124 ms
+2026-03-30 16:00:42 [INF] Entered the Index page
+2026-03-30 16:00:42 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 16:00:42 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 16:00:43 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 16:00:43 [INF] HTTP GET / responded 200 in 588.9509 ms
+2026-03-30 16:00:44 [INF] HTTP GET /uploads/products/24f78162-9cbb-4d1f-b8e9-cde48ca96489-8d2879a3-aefa-4b85-9d10-53018a6ad7e2_size1920_cropCenter - Copy.webp responded 304 in 1.9768 ms
+2026-03-30 16:00:44 [INF] HTTP GET /uploads/products/99e5fabc-eed1-4a65-9dbf-b84234f098ae-670020-Product-0-I-638350035006951201.webp responded 304 in 2.1505 ms
+2026-03-30 16:00:46 [INF] HTTP GET /Admin responded 200 in 68.8386 ms
+2026-03-30 16:00:47 [INF] HTTP GET /Admin responded 200 in 22.5643 ms
+2026-03-30 16:00:57 [INF] HTTP GET /Order responded 200 in 37.5993 ms
+2026-03-30 16:00:59 [INF] HTTP GET /Order responded 200 in 9.9324 ms
+2026-03-30 16:00:59 [INF] HTTP GET /Order responded 200 in 7.5779 ms
+2026-03-30 16:01:00 [INF] HTTP GET /Order responded 200 in 7.7112 ms
+2026-03-30 16:01:00 [INF] HTTP GET /Order responded 200 in 8.3711 ms
+2026-03-30 16:01:00 [INF] HTTP GET /Order responded 200 in 7.1846 ms
+2026-03-30 16:01:00 [INF] HTTP GET /Order responded 200 in 6.0256 ms
+2026-03-30 16:01:00 [INF] HTTP GET /Order responded 200 in 6.8927 ms
+2026-03-30 16:01:11 [INF] HTTP GET /Order responded 200 in 342.6178 ms
+2026-03-30 16:01:14 [INF] HTTP GET /Order responded 200 in 40.6231 ms
+2026-03-30 16:02:02 [INF] HTTP GET /Order responded 200 in 342.2358 ms
+2026-03-30 16:02:05 [INF] HTTP GET /Order responded 200 in 31.9815 ms
+2026-03-30 16:02:06 [INF] HTTP GET /Order responded 200 in 24.1285 ms
+2026-03-30 16:02:06 [INF] HTTP GET /Order responded 200 in 9.1811 ms
+2026-03-30 16:02:06 [INF] HTTP GET /Order responded 200 in 9.2394 ms
+2026-03-30 16:02:07 [INF] HTTP GET /Order responded 200 in 11.1987 ms
+2026-03-30 16:02:21 [INF] HTTP GET /Order responded 200 in 344.1939 ms
+2026-03-30 16:02:24 [INF] HTTP GET /Order/Detail/3 responded 200 in 67.7103 ms
+2026-03-30 16:02:26 [INF] HTTP GET /Order responded 200 in 29.6421 ms
+2026-03-30 16:26:21 [INF] Entered the Index page
+2026-03-30 16:26:22 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 16:26:22 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 16:26:22 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 16:26:22 [INF] HTTP GET / responded 200 in 925.2812 ms
+2026-03-30 16:26:22 [INF] HTTP GET /uploads/products/e9e2cfa8-a1e6-4b98-8b4b-a9821c07b8f8-sony-playstation-5-slim-blue-ray-ps5-slim_4.webp responded 304 in 1.9609 ms
+2026-03-30 16:26:22 [INF] HTTP GET /uploads/products/9d613765-e927-45bb-978a-b057a4459de9-670020-Product-0-I-638350035006951201.webp responded 304 in 1.9539 ms
+2026-03-30 16:26:22 [INF] HTTP GET /uploads/products/60c73ff3-e87d-4b7e-8c8f-b56f39e82357-670020-Product-0-I-638350035006951201.webp responded 304 in 1.9551 ms
+2026-03-30 16:26:22 [INF] HTTP GET /uploads/products/287063a2-7896-4093-893c-f966c5b581f6-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 304 in 1.9549 ms
+2026-03-30 16:27:02 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 16:27:02 [INF] HTTP GET /search responded 200 in 99.1305 ms
+2026-03-30 16:27:06 [INF] HTTP GET /Order responded 200 in 48.2144 ms
+2026-03-30 16:27:08 [INF] HTTP GET /Profile responded 200 in 16.5526 ms
+2026-03-30 16:27:29 [INF] HTTP GET /Order responded 200 in 8.6583 ms
+2026-03-30 16:27:31 [INF] HTTP GET /Order/Detail/3 responded 200 in 28.8818 ms
+2026-03-30 16:27:35 [INF] HTTP GET /Profile responded 200 in 7.2263 ms
+2026-03-30 16:27:39 [INF] HTTP GET /Profile/Edit responded 200 in 26.4738 ms
+2026-03-30 16:27:41 [INF] HTTP GET /Profile responded 200 in 5.9859 ms
+2026-03-30 16:28:14 [INF] HTTP GET /Order responded 200 in 342.1746 ms
+2026-03-30 16:28:35 [INF] HTTP GET /Order responded 200 in 331.8131 ms
+2026-03-30 16:28:50 [INF] HTTP GET /Order responded 200 in 355.8055 ms
+2026-03-30 16:29:06 [INF] HTTP GET /Order responded 200 in 327.4528 ms
+2026-03-30 16:29:37 [INF] HTTP GET /Order responded 200 in 350.0773 ms
+2026-03-30 16:32:08 [INF] HTTP GET /Order responded 200 in 367.5217 ms
+2026-03-30 16:32:49 [INF] HTTP GET /Order responded 200 in 330.2616 ms
+2026-03-30 16:33:14 [INF] HTTP GET /Order responded 200 in 351.6188 ms
+2026-03-30 16:33:37 [INF] HTTP GET /Order responded 200 in 331.3390 ms
+2026-03-30 16:33:45 [INF] HTTP GET /Order responded 200 in 30.3376 ms
+2026-03-30 16:34:01 [INF] HTTP GET /Order responded 200 in 360.9632 ms
+2026-03-30 16:35:19 [INF] HTTP GET /Order responded 200 in 329.9560 ms
+2026-03-30 16:39:52 [INF] HTTP GET /Order responded 200 in 371.7445 ms
+2026-03-30 16:53:02 [INF] HTTP GET /Order/Detail/3 responded 200 in 128.2945 ms
+2026-03-30 17:00:03 [INF] HTTP GET /Order responded 200 in 55.6043 ms
+2026-03-30 17:01:04 [INF] HTTP GET /Order responded 200 in 349.9229 ms
+2026-03-30 17:01:11 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 17:01:11 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 17:01:11 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 17:01:11 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 44.4922 ms
+2026-03-30 17:01:11 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 51.0434 ms
+2026-03-30 17:01:11 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 97.0736 ms
+2026-03-30 17:02:35 [INF] HTTP GET /Order responded 200 in 388.0610 ms
+2026-03-30 17:02:36 [INF] HTTP GET /admin responded 200 in 107.2261 ms
+2026-03-30 17:02:42 [INF] HTTP GET /Order responded 200 in 24.9210 ms
+2026-03-30 17:07:26 [INF] Entered the Index page
+2026-03-30 17:07:26 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 17:07:26 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 17:07:26 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 17:07:26 [INF] HTTP GET / responded 200 in 575.9700 ms
+2026-03-30 17:07:26 [INF] HTTP GET /uploads/products/39add538-b399-4875-b7ba-aef28329f94b-8d2879a3-aefa-4b85-9d10-53018a6ad7e2_size1920_cropCenter.webp responded 304 in 1.7047 ms
+2026-03-30 17:07:26 [INF] HTTP GET /uploads/products/6a254afe-47af-4a9d-ba7f-54b6924fd02e-anbernic-rg353vs-1.webp responded 304 in 1.7147 ms
+2026-03-30 17:07:26 [INF] HTTP GET /uploads/products/d36ce1b3-fe30-48f4-b626-1a349d62a42c-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 304 in 1.7047 ms
+2026-03-30 17:07:29 [INF] HTTP GET /Order/Detail/3 responded 200 in 82.8042 ms
+2026-03-30 17:08:34 [INF] HTTP GET /Order/Detail/3 responded 200 in 350.7948 ms
+2026-03-30 17:08:55 [INF] HTTP GET /Order/Detail/3 responded 200 in 352.6519 ms
+2026-03-30 17:11:57 [INF] HTTP GET /Profile responded 200 in 63.6618 ms
+2026-03-30 17:12:04 [INF] HTTP GET /Order responded 200 in 54.9170 ms
+2026-03-30 17:12:22 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 17:12:22 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 17:12:22 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 17:12:22 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 50.9586 ms
+2026-03-30 17:12:22 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 7.4908 ms
+2026-03-30 17:12:22 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 18.3744 ms
+2026-03-30 17:12:30 [INF] HTTP GET /Profile responded 200 in 8.5059 ms
+2026-03-30 17:12:30 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 17:12:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 7.0396 ms
+2026-03-30 17:12:30 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 17:12:30 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 17:12:30 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 8.6546 ms
+2026-03-30 17:12:30 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 7.9963 ms
+2026-03-30 17:12:35 [INF] HTTP GET /Order responded 200 in 10.3665 ms
+2026-03-30 17:12:35 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 17:12:35 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 7.4906 ms
+2026-03-30 17:12:35 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 17:12:35 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 17:12:35 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 14.4683 ms
+2026-03-30 17:12:35 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 7.5059 ms
+2026-03-30 17:12:46 [INF] Entered the Index page
+2026-03-30 17:12:46 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 17:12:47 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 17:12:47 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 17:12:47 [INF] HTTP GET / responded 200 in 258.0114 ms
+2026-03-30 17:12:47 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 17:12:47 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 7.6965 ms
+2026-03-30 17:12:47 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 17:12:47 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 8.0672 ms
+2026-03-30 17:12:47 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 17:12:47 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 6.6701 ms
+2026-03-30 17:12:54 [INF] HTTP GET /Profile responded 200 in 35.6899 ms
+2026-03-30 17:12:54 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 17:12:54 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 17:12:54 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 17:12:54 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 9.5253 ms
+2026-03-30 17:12:54 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 20.1219 ms
+2026-03-30 17:12:54 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 5.5003 ms
+2026-03-30 17:13:04 [INF] HTTP GET /Shops responded 200 in 51.4067 ms
+2026-03-30 17:13:04 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 17:13:04 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 5.4816 ms
+2026-03-30 17:13:04 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 17:13:04 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 6.8572 ms
+2026-03-30 17:13:04 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 17:13:04 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 5.9053 ms
+2026-03-30 17:13:08 [INF] HTTP GET /ShopMap/Index/8 responded 200 in 23.2423 ms
+2026-03-30 17:13:08 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 17:13:08 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 6.5015 ms
+2026-03-30 17:13:08 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 17:13:08 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 17:13:08 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 6.1040 ms
+2026-03-30 17:13:08 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 5.4611 ms
+2026-03-30 17:13:13 [INF] HTTP GET /ShopMap responded 200 in 9.0449 ms
+2026-03-30 17:13:13 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 17:13:13 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 5.5198 ms
+2026-03-30 17:13:13 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 17:13:13 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 5.8660 ms
+2026-03-30 17:13:13 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 17:13:13 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 5.3758 ms
+2026-03-30 17:13:25 [INF] HTTP GET /CorporateSales responded 200 in 95.4856 ms
+2026-03-30 17:13:25 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 17:13:25 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 8.3419 ms
+2026-03-30 17:13:25 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 17:13:25 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 7.5969 ms
+2026-03-30 17:13:25 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 17:13:25 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 8.1137 ms
+2026-03-30 17:13:31 [INF] HTTP GET /CustomerCard responded 200 in 21.4261 ms
+2026-03-30 17:13:31 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 17:13:31 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 4.7055 ms
+2026-03-30 17:13:31 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 17:13:31 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 17:13:31 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 6.4116 ms
+2026-03-30 17:13:31 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 5.1205 ms
+2026-03-30 17:13:38 [INF] HTTP GET /Guarantee responded 200 in 27.6184 ms
+2026-03-30 17:13:38 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 17:13:38 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 4.6918 ms
+2026-03-30 17:13:38 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 17:13:38 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 5.9230 ms
+2026-03-30 17:13:38 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 17:13:38 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 6.3428 ms
+2026-03-30 17:13:53 [INF] HTTP GET /Basket responded 200 in 35.3588 ms
+2026-03-30 17:13:53 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 17:13:53 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 5.5653 ms
+2026-03-30 17:13:53 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 17:13:53 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 6.3546 ms
+2026-03-30 17:13:53 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 17:13:53 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 5.3290 ms
+2026-03-30 17:14:00 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 17:14:00 [INF] HTTP GET /WishList responded 200 in 58.2708 ms
+2026-03-30 17:14:00 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 17:14:00 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 17:14:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 15.3907 ms
+2026-03-30 17:14:00 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 5.3800 ms
+2026-03-30 17:14:00 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 17:14:00 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 4.7340 ms
+2026-03-30 17:14:27 [INF] HTTP GET /Order responded 200 in 18.3753 ms
+2026-03-30 17:14:30 [INF] HTTP GET /Order/Detail/3 responded 200 in 8.8866 ms
+2026-03-30 17:15:18 [INF] HTTP GET /admin/ responded 200 in 193.3344 ms
+2026-03-30 17:15:18 [INF] HTTP GET /Order/Detail/3 responded 200 in 334.0245 ms
+2026-03-30 17:15:19 [INF] HTTP GET /Order/Detail/3 responded 200 in 36.5906 ms
+2026-03-30 17:15:43 [INF] HTTP GET /Order/Detail/3 responded 200 in 337.9643 ms
+2026-03-30 17:16:02 [INF] HTTP GET /Order/Detail/3 responded 200 in 343.3976 ms
+2026-03-30 17:16:07 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 17:16:07 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 17:16:07 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 17:16:07 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 21.8949 ms
+2026-03-30 17:16:07 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 79.8220 ms
+2026-03-30 17:16:07 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 45.3768 ms
+2026-03-30 17:16:14 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 17:16:14 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 17:16:14 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 17:16:14 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 20.8667 ms
+2026-03-30 17:16:14 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 19.7206 ms
+2026-03-30 17:16:14 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 33.2090 ms
+2026-03-30 17:17:14 [INF] HTTP GET /Order/Detail/3 responded 200 in 354.3460 ms
+2026-03-30 17:17:16 [INF] HTTP GET /Order responded 200 in 95.7876 ms
+2026-03-30 17:17:19 [INF] HTTP GET /Order responded 200 in 38.4611 ms
+2026-03-30 17:17:30 [INF] HTTP GET /Profile responded 200 in 30.6428 ms
+2026-03-30 17:17:32 [INF] HTTP GET /Order responded 200 in 14.4648 ms
+2026-03-30 17:18:39 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 17:18:39 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 17:18:39 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 17:18:39 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 64.0474 ms
+2026-03-30 17:18:39 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 27.7598 ms
+2026-03-30 17:18:39 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 8.1350 ms
+2026-03-30 17:18:46 [INF] HTTP GET /Order/Detail/3 responded 200 in 11.6180 ms
+2026-03-30 17:18:46 [WRN] 404 Not Found. Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-03-30 17:18:46 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 7.6161 ms
+2026-03-30 17:18:46 [WRN] 404 Not Found. Path: /common/js/bootstrap.bundle.min.js.map
+2026-03-30 17:18:46 [WRN] 404 Not Found. Path: /common/css/bootstrap.min.css.map
+2026-03-30 17:18:46 [INF] HTTP GET /common/js/bootstrap.bundle.min.js.map responded 404 in 7.1650 ms
+2026-03-30 17:18:46 [INF] HTTP GET /common/css/bootstrap.min.css.map responded 404 in 7.2927 ms
+2026-03-30 17:19:15 [INF] HTTP GET /Basket responded 200 in 40.5656 ms
+2026-03-30 17:19:17 [INF] Entered the Index page
+2026-03-30 17:19:17 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 17:19:17 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 17:19:18 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 17:19:18 [INF] HTTP GET / responded 200 in 218.4719 ms
+2026-03-30 17:19:21 [ERR] Exception occurred: Product is out of stock.
+System.InvalidOperationException: Product is out of stock.
+   at BakuElectronicsApp.Services.BasketService.AddAsync(String userId, Int32 productId) in C:\Users\ASUS\OneDrive\Desktop\Final\BakuElectronicsMVC\BakuElectronicsApp\Services\BasketService.cs:line 63
+   at BakuElectronicsApp.Controllers.BasketController.Add(Int32 productId) in C:\Users\ASUS\OneDrive\Desktop\Final\BakuElectronicsMVC\BakuElectronicsApp\Controllers\BasketController.cs:line 37
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at BakuElectronicsApp.Middlewares.GlobalExceptionHandlerMiddleware.InvokeAsync(HttpContext context) in C:\Users\ASUS\OneDrive\Desktop\Final\BakuElectronicsMVC\BakuElectronicsApp\Middlewares\GlobalExceptionHandlerMiddleware.cs:line 20
+2026-03-30 17:19:21 [INF] HTTP POST /Basket/Add responded 302 in 86.1665 ms
+2026-03-30 17:19:21 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-30 17:19:21 [INF] HTTP GET /Error/500 responded 200 in 9.1453 ms
+2026-03-30 17:19:21 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-30 17:19:21 [INF] HTTP GET /Error/500 responded 200 in 5.7676 ms
+2026-03-30 17:19:23 [INF] Entered the Index page
+2026-03-30 17:19:23 [INF] HTTP GET / responded 200 in 15.8347 ms
+2026-03-30 17:19:25 [INF] HTTP POST /Basket/Add responded 200 in 141.8242 ms
+2026-03-30 17:19:27 [INF] HTTP GET /Basket responded 200 in 31.4267 ms
+2026-03-30 17:19:29 [INF] HTTP POST /Basket/Increase responded 200 in 42.5034 ms
+2026-03-30 17:19:30 [INF] HTTP POST /Basket/Increase responded 200 in 16.1144 ms
+2026-03-30 17:19:30 [INF] HTTP POST /Basket/Increase responded 200 in 16.8266 ms
+2026-03-30 17:19:30 [INF] HTTP POST /Basket/Increase responded 400 in 14.6503 ms
+2026-03-30 17:19:57 [INF] HTTP GET /Checkout responded 200 in 62.5531 ms
+2026-03-30 17:20:01 [INF] HTTP POST /Checkout responded 200 in 21.2331 ms
+2026-03-30 17:20:22 [INF] HTTP POST /Checkout responded 302 in 1390.2285 ms
+2026-03-30 17:22:02 [INF] HTTP GET /Payment/Success responded 200 in 60.0674 ms
+2026-03-30 17:22:36 [INF] Entered the Index page
+2026-03-30 17:22:36 [INF] HTTP GET / responded 200 in 44.5174 ms
+2026-03-30 17:22:38 [INF] HTTP GET /Order responded 200 in 8.6407 ms
+2026-03-30 17:22:43 [INF] HTTP GET /Order/Detail/6 responded 200 in 8.4907 ms
+2026-03-30 17:22:49 [INF] HTTP GET /Order responded 200 in 19.1303 ms
+2026-03-30 17:22:58 [INF] Entered the Index page
+2026-03-30 17:22:58 [INF] HTTP GET / responded 200 in 37.9930 ms
+2026-03-30 17:23:01 [INF] HTTP POST /Basket/Add responded 200 in 7.7321 ms
+2026-03-30 17:23:02 [INF] HTTP GET /Basket responded 200 in 9.2405 ms
+2026-03-30 17:23:03 [INF] HTTP GET /Checkout responded 200 in 5.7121 ms
+2026-03-30 17:23:25 [INF] HTTP POST /Checkout responded 302 in 1028.1228 ms
+2026-03-30 17:25:35 [INF] Entered the Index page
+2026-03-30 17:25:35 [INF] HTTP GET / responded 200 in 52.5109 ms
+2026-03-30 17:25:37 [INF] HTTP GET /Basket responded 200 in 8.0393 ms
+2026-03-30 17:25:38 [INF] HTTP POST /Basket/Remove responded 200 in 12.6991 ms
+2026-03-30 17:25:38 [INF] HTTP GET /Basket responded 200 in 3.8825 ms
+2026-03-30 17:25:42 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 17:25:42 [INF] HTTP GET /Wishlist responded 200 in 40.3283 ms
+2026-03-30 17:25:50 [INF] HTTP GET /Basket responded 200 in 4.3722 ms
+2026-03-30 17:36:23 [INF] HTTP GET /Basket responded 200 in 94.4874 ms
+2026-03-30 17:36:48 [INF] Entered the Index page
+2026-03-30 17:36:48 [INF] HTTP GET / responded 200 in 38.1695 ms
+2026-03-30 17:36:48 [INF] HTTP GET /uploads/products/287063a2-7896-4093-893c-f966c5b581f6-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 304 in 2.2480 ms
+2026-03-30 17:36:48 [INF] HTTP GET /uploads/products/60c73ff3-e87d-4b7e-8c8f-b56f39e82357-670020-Product-0-I-638350035006951201.webp responded 304 in 2.5119 ms
+2026-03-30 17:36:48 [INF] HTTP GET /uploads/products/e9e2cfa8-a1e6-4b98-8b4b-a9821c07b8f8-sony-playstation-5-slim-blue-ray-ps5-slim_4.webp responded 304 in 2.8688 ms
+2026-03-30 17:36:48 [INF] HTTP GET /uploads/products/9d613765-e927-45bb-978a-b057a4459de9-670020-Product-0-I-638350035006951201.webp responded 304 in 2.6046 ms
+2026-03-30 17:36:54 [ERR] Exception occurred: Product is out of stock.
+System.InvalidOperationException: Product is out of stock.
+   at BakuElectronicsApp.Services.BasketService.AddAsync(String userId, Int32 productId) in C:\Users\ASUS\OneDrive\Desktop\Final\BakuElectronicsMVC\BakuElectronicsApp\Services\BasketService.cs:line 63
+   at BakuElectronicsApp.Controllers.BasketController.Add(Int32 productId) in C:\Users\ASUS\OneDrive\Desktop\Final\BakuElectronicsMVC\BakuElectronicsApp\Controllers\BasketController.cs:line 37
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at BakuElectronicsApp.Middlewares.GlobalExceptionHandlerMiddleware.InvokeAsync(HttpContext context) in C:\Users\ASUS\OneDrive\Desktop\Final\BakuElectronicsMVC\BakuElectronicsApp\Middlewares\GlobalExceptionHandlerMiddleware.cs:line 20
+2026-03-30 17:36:54 [INF] HTTP POST /Basket/Add responded 302 in 8.2027 ms
+2026-03-30 17:36:54 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-30 17:36:54 [INF] HTTP GET /Error/500 responded 200 in 3.8615 ms
+2026-03-30 17:36:54 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-30 17:36:54 [INF] HTTP GET /Error/500 responded 200 in 4.3410 ms
+2026-03-30 17:39:18 [INF] Entered the Index page
+2026-03-30 17:39:18 [INF] HTTP GET / responded 200 in 40.5383 ms
+2026-03-30 17:39:21 [ERR] Exception occurred: Product is out of stock.
+System.InvalidOperationException: Product is out of stock.
+   at BakuElectronicsApp.Services.BasketService.AddAsync(String userId, Int32 productId) in C:\Users\ASUS\OneDrive\Desktop\Final\BakuElectronicsMVC\BakuElectronicsApp\Services\BasketService.cs:line 63
+   at BakuElectronicsApp.Controllers.BasketController.Add(Int32 productId) in C:\Users\ASUS\OneDrive\Desktop\Final\BakuElectronicsMVC\BakuElectronicsApp\Controllers\BasketController.cs:line 37
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at BakuElectronicsApp.Middlewares.GlobalExceptionHandlerMiddleware.InvokeAsync(HttpContext context) in C:\Users\ASUS\OneDrive\Desktop\Final\BakuElectronicsMVC\BakuElectronicsApp\Middlewares\GlobalExceptionHandlerMiddleware.cs:line 20
+2026-03-30 17:39:21 [INF] HTTP POST /Basket/Add responded 302 in 9.9547 ms
+2026-03-30 17:39:21 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-30 17:39:21 [INF] HTTP GET /Error/500 responded 200 in 9.2336 ms
+2026-03-30 17:39:21 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-30 17:39:21 [INF] HTTP GET /Error/500 responded 200 in 5.0280 ms
+2026-03-30 17:39:31 [INF] Entered the Index page
+2026-03-30 17:39:31 [INF] HTTP GET / responded 200 in 33.5807 ms
+2026-03-30 17:40:19 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 17:40:19 [INF] HTTP GET /ProductDetail responded 200 in 84.3651 ms
+2026-03-30 17:40:19 [INF] HTTP GET /uploads/products/f4a5138d-666e-4bfc-91bd-9ffce5955074-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 200 in 25.8215 ms
+2026-03-30 17:41:27 [INF] Entered the Index page
+2026-03-30 17:41:27 [INF] HTTP GET / responded 200 in 38.1361 ms
+2026-03-30 17:41:40 [ERR] Exception occurred: Product is out of stock.
+System.InvalidOperationException: Product is out of stock.
+   at BakuElectronicsApp.Services.BasketService.AddAsync(String userId, Int32 productId) in C:\Users\ASUS\OneDrive\Desktop\Final\BakuElectronicsMVC\BakuElectronicsApp\Services\BasketService.cs:line 63
+   at BakuElectronicsApp.Controllers.BasketController.Add(Int32 productId) in C:\Users\ASUS\OneDrive\Desktop\Final\BakuElectronicsMVC\BakuElectronicsApp\Controllers\BasketController.cs:line 37
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at BakuElectronicsApp.Middlewares.GlobalExceptionHandlerMiddleware.InvokeAsync(HttpContext context) in C:\Users\ASUS\OneDrive\Desktop\Final\BakuElectronicsMVC\BakuElectronicsApp\Middlewares\GlobalExceptionHandlerMiddleware.cs:line 20
+2026-03-30 17:41:40 [INF] HTTP POST /Basket/Add responded 302 in 10.3402 ms
+2026-03-30 17:41:40 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-30 17:41:40 [INF] HTTP GET /Error/500 responded 200 in 8.6248 ms
+2026-03-30 17:41:40 [ERR] 500 Internal Server Error. Path: /Error/500
+2026-03-30 17:41:40 [INF] HTTP GET /Error/500 responded 200 in 4.3287 ms
+2026-03-30 17:41:45 [INF] Entered the Index page
+2026-03-30 17:41:45 [INF] HTTP GET / responded 200 in 30.1578 ms
+2026-03-30 17:41:48 [INF] HTTP GET /Shops responded 200 in 30.8669 ms
+2026-03-30 17:41:53 [INF] Entered the Index page
+2026-03-30 17:41:53 [INF] HTTP GET / responded 200 in 12.4875 ms
+2026-03-30 17:42:18 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 17:42:18 [INF] HTTP GET /SpecialOffer/Filter responded 200 in 23.2885 ms
+2026-03-30 17:42:26 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 17:42:26 [INF] HTTP GET /ProductPage responded 200 in 68.5254 ms
+2026-03-30 17:42:35 [INF] HTTP GET /ProductPage responded 200 in 30.0312 ms
+2026-03-30 17:42:44 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 17:42:44 [INF] HTTP GET /ProductPage responded 200 in 40.1954 ms
+2026-03-30 17:45:11 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 17:45:11 [INF] HTTP GET /ProductPage responded 200 in 37.7331 ms
+2026-03-30 17:45:16 [INF] HTTP GET /ProductPage responded 200 in 13.0980 ms
+2026-03-30 17:45:25 [INF] HTTP GET /ProductPage responded 200 in 6.4009 ms
+2026-03-30 17:46:11 [INF] Entered the Index page
+2026-03-30 17:46:11 [INF] HTTP GET / responded 200 in 37.1362 ms
+2026-03-30 17:46:34 [INF] HTTP GET /Order responded 200 in 9.5306 ms
+2026-03-30 17:46:44 [INF] HTTP GET /Profile responded 200 in 9.0085 ms
+2026-03-30 17:47:12 [INF] Entered the Index page
+2026-03-30 17:47:12 [INF] HTTP GET / responded 200 in 56.2535 ms
+2026-03-30 17:54:19 [INF] HTTP GET /Order responded 200 in 60.4714 ms
+2026-03-30 17:54:25 [INF] HTTP GET /Order/Detail/7 responded 200 in 8.1902 ms
+2026-03-30 17:54:34 [INF] HTTP GET /Order responded 200 in 3.9499 ms
+2026-03-30 17:54:46 [INF] HTTP GET /Profile responded 200 in 11.0044 ms
+2026-03-30 17:56:47 [INF] HTTP GET /Profile responded 200 in 328.4623 ms
+2026-03-30 17:57:03 [INF] HTTP GET /CorporateSales responded 200 in 110.2816 ms
+2026-03-30 17:57:03 [INF] HTTP GET /Campaign responded 200 in 67.6471 ms
+2026-03-30 17:58:45 [INF] HTTP GET /admin/ responded 200 in 77.1810 ms
+2026-03-30 17:58:47 [INF] HTTP GET /Campaign responded 200 in 14.4740 ms
+2026-03-30 17:58:49 [INF] Entered the Index page
+2026-03-30 17:58:49 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 17:58:49 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 17:58:50 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-30 17:58:50 [INF] HTTP GET / responded 200 in 243.8250 ms
+2026-03-30 17:58:58 [INF] Entered the Index page
+2026-03-30 17:58:58 [INF] HTTP GET / responded 200 in 21.4918 ms
+2026-03-30 17:59:06 [INF] HTTP GET /Profile responded 200 in 14.9856 ms
+2026-03-30 17:59:09 [INF] HTTP GET /Profile/ChangePassword responded 200 in 32.1865 ms
+2026-03-30 17:59:10 [INF] HTTP GET /Profile responded 200 in 11.5111 ms
+2026-03-30 17:59:11 [INF] HTTP GET /Profile/Edit responded 200 in 22.3162 ms
+2026-03-30 18:04:41 [INF] HTTP GET /admin/ responded 200 in 159.9003 ms
+2026-03-30 18:04:41 [INF] HTTP GET /Profile/Edit responded 200 in 308.8394 ms
+2026-03-30 18:04:47 [INF] HTTP GET /Profile responded 200 in 43.2094 ms
+2026-03-30 18:04:48 [INF] HTTP GET /Profile/ChangePassword responded 200 in 35.0318 ms
+2026-03-30 18:06:47 [INF] HTTP GET /Profile/ChangePassword responded 200 in 52.1765 ms
+2026-03-30 18:07:20 [INF] HTTP GET /admin/ responded 200 in 187.7838 ms
+2026-03-30 18:07:20 [INF] HTTP GET /Profile/ChangePassword responded 200 in 304.1597 ms
+2026-03-30 18:07:25 [INF] HTTP GET /Profile/ChangePassword responded 200 in 32.8022 ms
+2026-03-30 18:07:36 [INF] HTTP GET /Profile responded 200 in 21.2514 ms
+2026-03-30 18:07:46 [INF] HTTP GET /Profile responded 200 in 7.6889 ms
+2026-03-30 18:07:49 [INF] HTTP GET /Order responded 200 in 38.2394 ms

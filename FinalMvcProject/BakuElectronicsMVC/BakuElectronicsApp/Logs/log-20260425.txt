@@ -1,0 +1,380 @@
+2026-04-25 04:32:56 [INF] Entered the Index page
+2026-04-25 04:32:56 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-04-25 04:32:56 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-04-25 04:32:56 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-04-25 04:32:57 [INF] HTTP GET / responded 200 in 630.2021 ms
+2026-04-25 04:32:57 [INF] HTTP GET /client/assets/css/guarantee.css responded 200 in 22.0283 ms
+2026-04-25 04:32:57 [INF] HTTP GET /client/assets/css/partners.css responded 200 in 23.1067 ms
+2026-04-25 04:32:57 [INF] HTTP GET /client/assets/css/customerCard.css responded 200 in 22.5074 ms
+2026-04-25 04:32:57 [INF] HTTP GET /client/assets/css/about.css responded 200 in 21.9042 ms
+2026-04-25 04:32:57 [INF] HTTP GET /client/assets/css/shop-map.css responded 200 in 23.2772 ms
+2026-04-25 04:32:57 [INF] HTTP GET /client/assets/css/shops.css responded 200 in 23.6260 ms
+2026-04-25 04:32:57 [INF] HTTP GET /client/assets/css/news.css responded 200 in 22.1117 ms
+2026-04-25 04:32:57 [INF] HTTP GET /common/logo/baku-electronics-logo_QJeQcxF.svg responded 200 in 33.2946 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/infocards/e704a41f-ac6a-4fa3-867d-7b8ab62af038-suretli-catdirilma.svg responded 200 in 29.2949 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/infocards/cf57106a-d0fd-430a-95ec-20fc47151463-endirimli-qiymeti-6ay.svg responded 200 in 29.3035 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/infocards/abf13137-f0d8-4a0f-9ec0-df5b2aca2b3f-arxayin-al.svg responded 200 in 30.2456 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/infocards/51d7ee5d-ca71-44f6-83db-d796377c5611-odenis-rahatligi.svg responded 200 in 27.7451 ms
+2026-04-25 04:32:57 [INF] HTTP GET /client/assets/css/byr-protection.css responded 200 in 78.4244 ms
+2026-04-25 04:32:57 [INF] HTTP GET /client/assets/css/corporate.css responded 200 in 79.9791 ms
+2026-04-25 04:32:57 [INF] HTTP GET /client/assets/css/campaigns.css responded 200 in 81.6524 ms
+2026-04-25 04:32:57 [INF] HTTP GET /client/assets/css/delivery-payment.css responded 200 in 61.5742 ms
+2026-04-25 04:32:57 [INF] HTTP GET /client/assets/css/basket.css responded 200 in 62.1055 ms
+2026-04-25 04:32:57 [INF] HTTP GET /client/assets/css/news-detail.css responded 200 in 61.5291 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/brands/b3a115fe-270a-4c93-a11e-d260c7dea538-apple.jpg responded 200 in 35.8892 ms
+2026-04-25 04:32:57 [INF] HTTP GET /client/assets/css/installment.css responded 200 in 64.7542 ms
+2026-04-25 04:32:57 [INF] HTTP GET /client/assets/css/product-pages.css responded 200 in 63.5758 ms
+2026-04-25 04:32:57 [INF] HTTP GET /client/assets/css/wish.css responded 200 in 66.8086 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/products/e9e2cfa8-a1e6-4b98-8b4b-a9821c07b8f8-sony-playstation-5-slim-blue-ray-ps5-slim_4.webp responded 200 in 57.6640 ms
+2026-04-25 04:32:57 [INF] HTTP GET /client/assets/css/product-details.css responded 200 in 68.3401 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/brands/58397432-fd6c-4749-a824-21ac7b15e615-Sony.jpg responded 200 in 31.3873 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/brands/baacd69d-68a9-40a8-b616-b21785d25d57-Moulinex.jpg responded 200 in 36.1260 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/brands/39f22995-df88-4df0-96fe-789db8565a3d-bosch.jpg responded 200 in 36.4111 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/products/6a254afe-47af-4a9d-ba7f-54b6924fd02e-anbernic-rg353vs-1.webp responded 200 in 55.5948 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/brands/269bb205-2427-4b7d-9895-bccbca9ec152-TTEC.jpg responded 200 in 46.0583 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/brands/489842e8-14e6-4c5f-ac61-38f82269f6c2-Samsung-Symbol.png responded 200 in 46.5479 ms
+2026-04-25 04:32:57 [INF] HTTP GET /client/assets/js/partners.js responded 200 in 45.5200 ms
+2026-04-25 04:32:57 [INF] HTTP GET /client/assets/js/product-detail.js responded 200 in 42.3855 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/brands/f92d04ce-4452-4b96-999f-0bee460dbf28-midea.jpg responded 200 in 48.4681 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/brands/8cdd6c9b-00bf-4541-8ad2-c9b4cc488913-delonghi.jpg responded 200 in 46.6912 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/products/84bf2baa-0e00-4384-a229-8904655fd4f8-khiaomi-redmi-pad-7-8gb256gb-3.webp responded 200 in 53.2604 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/sliders/42084065-7248-4f8b-9802-4d557358f8df-Samsung_Galaxy_Buds4_pro.jfif responded 200 in 93.7724 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/products/60c73ff3-e87d-4b7e-8c8f-b56f39e82357-670020-Product-0-I-638350035006951201.webp responded 200 in 62.7301 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/products/9d613765-e927-45bb-978a-b057a4459de9-670020-Product-0-I-638350035006951201.webp responded 200 in 64.3720 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/news/c4c7ad61-aaf0-4eb8-9895-837f75bdc9e1-sima img.jpg responded 200 in 56.7225 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/products/99e5fabc-eed1-4a65-9dbf-b84234f098ae-670020-Product-0-I-638350035006951201.webp responded 200 in 63.5581 ms
+2026-04-25 04:32:57 [INF] HTTP GET /client/assets/css/style.css responded 200 in 132.0258 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/products/bd4b89e5-3a62-4a7e-a44f-3f094a914524-32-43-S5K_h_a2e522af-5948-4208-b4b9-99129afee4d2_800x.webp responded 200 in 62.7008 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/sliders/192dbbbb-21cf-4f86-b2f2-2d09302a70d8-iphone-air-923x520.jpg responded 200 in 106.0741 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/products/4e8c8b56-b922-4785-9907-38bd267e91db-8d2879a3-aefa-4b85-9d10-53018a6ad7e2_size1920_cropCenter - Copy.webp responded 200 in 100.4123 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/products/39add538-b399-4875-b7ba-aef28329f94b-8d2879a3-aefa-4b85-9d10-53018a6ad7e2_size1920_cropCenter.webp responded 200 in 74.8964 ms
+2026-04-25 04:32:57 [INF] HTTP GET /client/assets/js/script.js responded 200 in 66.2293 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/products/5a8c2016-7418-4c02-825b-3f2f3fc47c0c-8d2879a3-aefa-4b85-9d10-53018a6ad7e2_size1920_cropCenter - Copy.webp responded 200 in 73.4570 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/products/24f78162-9cbb-4d1f-b8e9-cde48ca96489-8d2879a3-aefa-4b85-9d10-53018a6ad7e2_size1920_cropCenter - Copy.webp responded 200 in 71.9712 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/brands/dbc58499-6781-4127-a076-f44c32ad5bd0-Karcher-Logo.png responded 200 in 72.9474 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/news/f5da3c15-0d48-4ce0-98e0-bcfd8642cb05-skaner.png responded 200 in 74.6685 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/youtube/4467209b-a9a1-40b8-98ea-da44646e55d9-Notbuk_Asus_ROG_STRIX_G16.jpg responded 200 in 76.0722 ms
+2026-04-25 04:32:57 [INF] HTTP GET /common/css/bootstrap.min.css responded 200 in 149.6438 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/sliders/113c9341-2aca-49d8-a391-9d538720d31a-DellNoutbuk-923_x_520.jpg responded 200 in 119.6176 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/campaigns/efcc8fd6-9e4a-4d9c-b69a-f58ec1814438-923-x-5201 outlet.png responded 200 in 119.9243 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/youtube/b9fb36d4-6f2d-4f68-bd23-d11dba0f3e6d-Soyuducu_Samsung_Bespoke_AI.jpg responded 200 in 84.3055 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/sliders/0d130d9d-a44a-415c-a32e-c04d921b47cb-whatsapp-channel-923x520.jpg responded 200 in 126.0620 ms
+2026-04-25 04:32:57 [INF] HTTP GET /common/js/bootstrap.bundle.min.js responded 200 in 85.3973 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/sliders/55a15f7f-3707-4e62-ba1a-3b57d778207a-dark-flash-923x520.jpg responded 200 in 128.9600 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/products/d36ce1b3-fe30-48f4-b626-1a349d62a42c-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 200 in 98.3787 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/campaigns/0f289fd8-fceb-456a-a23f-89e207f2c46a-923_x_5201asus.jpg responded 200 in 129.9118 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/youtube/1fdc66f3-acfc-4ed6-bc3a-c11f79d91ab9-TV_Samsung_OLED_S95F.jpg responded 200 in 91.1257 ms
+2026-04-25 04:32:57 [INF] HTTP GET /uploads/products/287063a2-7896-4093-893c-f966c5b581f6-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 200 in 101.7987 ms
+2026-04-25 04:33:08 [INF] HTTP GET /Account/Login responded 200 in 49.7572 ms
+2026-04-25 04:33:08 [INF] HTTP GET /client/assets/css/login.css responded 200 in 11.9749 ms
+2026-04-25 04:33:08 [INF] HTTP GET /client/assets/css/register.css responded 200 in 10.6353 ms
+2026-04-25 04:33:08 [INF] HTTP GET /client/assets/js/login-register.js responded 200 in 23.2041 ms
+2026-04-25 04:33:08 [INF] HTTP GET /client/assets/images/reg-log pic.png responded 200 in 102.9003 ms
+2026-04-25 04:40:27 [INF] Entered the Index page
+2026-04-25 04:40:28 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-04-25 04:40:28 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-04-25 04:40:28 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-04-25 04:40:28 [INF] HTTP GET / responded 200 in 602.6522 ms
+2026-04-25 04:40:31 [INF] Entered the Index page
+2026-04-25 04:40:31 [INF] HTTP GET / responded 200 in 41.6628 ms
+2026-04-25 04:40:34 [WRN] 401 Unauthorized. Path: /Basket/Add
+2026-04-25 04:40:34 [INF] HTTP POST /Basket/Add responded 401 in 36.6008 ms
+2026-04-25 04:40:34 [INF] HTTP GET /Account/Login responded 200 in 35.6901 ms
+2026-04-25 04:40:38 [INF] Entered the Index page
+2026-04-25 04:40:38 [INF] HTTP GET / responded 200 in 19.4563 ms
+2026-04-25 04:40:41 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-04-25 04:40:41 [INF] HTTP GET /SpecialOffer/Filter responded 200 in 26.5233 ms
+2026-04-25 04:40:41 [INF] HTTP GET /uploads/products/2de02322-f112-4d8e-95c8-a9ba4799d38d-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 200 in 10.8781 ms
+2026-04-25 04:40:44 [INF] HTTP GET /SpecialOffer/Filter responded 200 in 2.7525 ms
+2026-04-25 04:40:45 [INF] HTTP GET /SpecialOffer/Filter responded 200 in 3.7105 ms
+2026-04-25 04:40:45 [INF] HTTP GET /SpecialOffer/Filter responded 200 in 3.0525 ms
+2026-04-25 04:40:46 [INF] HTTP GET /SpecialOffer/Filter responded 200 in 3.2203 ms
+2026-04-25 04:41:42 [INF] HTTP GET /SpecialOffer/Filter responded 200 in 11.7962 ms
+2026-04-25 04:44:25 [INF] Entered the Index page
+2026-04-25 04:44:25 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-04-25 04:44:25 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-04-25 04:44:25 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-04-25 04:44:25 [INF] HTTP GET / responded 200 in 488.7357 ms
+2026-04-25 04:44:27 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-04-25 04:44:27 [INF] HTTP GET /SpecialOffer/Filter responded 200 in 48.1645 ms
+2026-04-25 04:44:29 [INF] HTTP GET /SpecialOffer/Filter responded 200 in 11.3028 ms
+2026-04-25 04:48:02 [INF] Entered the Index page
+2026-04-25 04:48:03 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-04-25 04:48:03 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-04-25 04:48:03 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-04-25 04:48:03 [INF] HTTP GET / responded 200 in 549.5395 ms
+2026-04-25 04:48:09 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-04-25 04:48:09 [INF] HTTP GET /SpecialOffer/Filter responded 200 in 50.8996 ms
+2026-04-25 04:48:11 [INF] HTTP GET /SpecialOffer/Filter responded 200 in 9.8777 ms
+2026-04-25 04:48:12 [INF] HTTP GET /SpecialOffer/Filter responded 200 in 8.6103 ms
+2026-04-25 04:48:20 [INF] Entered the Index page
+2026-04-25 04:48:20 [INF] HTTP GET / responded 200 in 49.3775 ms
+2026-04-25 04:49:44 [INF] HTTP GET /SpecialOffer/Filter responded 200 in 10.1492 ms
+2026-04-25 04:49:45 [INF] HTTP GET /SpecialOffer/Filter responded 200 in 2.9005 ms
+2026-04-25 04:49:46 [INF] HTTP GET /SpecialOffer/Filter responded 200 in 3.7790 ms
+2026-04-25 04:49:48 [INF] HTTP GET /SpecialOffer/Filter responded 200 in 9.5640 ms
+2026-04-25 04:50:03 [INF] HTTP GET /Campaign responded 200 in 55.2751 ms
+2026-04-25 04:50:04 [INF] HTTP GET /CorporateSales responded 200 in 75.0056 ms
+2026-04-25 04:50:04 [INF] HTTP GET /uploads/corporatesales/7f5a7d22-62d5-4ec6-8009-d8b21b0cc4fa-be_corp.jpg responded 200 in 9.2938 ms
+2026-04-25 04:50:05 [INF] HTTP GET /Campaign responded 200 in 4.9335 ms
+2026-04-25 04:50:08 [INF] HTTP GET /Shops responded 200 in 34.5654 ms
+2026-04-25 04:50:08 [INF] HTTP GET /Partners responded 200 in 19.2362 ms
+2026-04-25 04:50:08 [INF] HTTP GET /uploads/partners/19459dc7-5025-4a8c-9cdd-66d81f081b0e-birbank.png responded 200 in 1.2329 ms
+2026-04-25 04:50:08 [INF] HTTP GET /uploads/partners/23519880-9cf6-4970-8114-a1caa605c0bc-abb-logo.jpg responded 200 in 1.3489 ms
+2026-04-25 04:50:08 [INF] HTTP GET /uploads/partners/79d145b1-bdf9-4d5e-b260-a9df5f8bef54-Bank_of_Baku.webp responded 200 in 11.5907 ms
+2026-04-25 04:50:08 [INF] HTTP GET /uploads/partners/3cddfbb6-b940-4a1b-bc0e-6d27af8cb09c-Untitled-1-06.webp responded 200 in 11.9621 ms
+2026-04-25 04:50:08 [INF] HTTP GET /uploads/partners/fc8e1df7-db65-49e4-8e3b-c4b9cd13cfe4-A_kart.webp responded 200 in 11.9864 ms
+2026-04-25 04:50:08 [INF] HTTP GET /uploads/partners/4b4db1b7-2e28-4141-8f85-fa0944054a0e-wolt_1.webp responded 200 in 12.1070 ms
+2026-04-25 04:50:08 [INF] HTTP GET /uploads/partners/6f8ed138-6e5b-438b-957f-b7297d381689-sosial_terefdas.webp responded 200 in 12.3449 ms
+2026-04-25 04:50:08 [INF] HTTP GET /uploads/partners/f397c00a-5845-4068-8d0c-ceab90dd4a60-leobank.webp responded 200 in 18.4119 ms
+2026-04-25 04:50:19 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-04-25 04:50:19 [INF] HTTP GET /search responded 200 in 47.2009 ms
+2026-04-25 04:50:24 [INF] Entered the Index page
+2026-04-25 04:50:24 [INF] HTTP GET / responded 200 in 35.8564 ms
+2026-04-25 04:50:43 [INF] HTTP GET /Account/Login responded 200 in 36.8512 ms
+2026-04-25 04:50:56 [INF] HTTP POST /Account/Login responded 302 in 156.6960 ms
+2026-04-25 04:50:56 [INF] HTTP GET /Admin responded 200 in 101.5580 ms
+2026-04-25 04:50:56 [INF] HTTP GET /admin/assets/js/script.js responded 200 in 1.0814 ms
+2026-04-25 04:50:56 [INF] HTTP GET /admin/assets/css/style.css responded 200 in 13.2267 ms
+2026-04-25 04:51:06 [INF] Entered the Index page
+2026-04-25 04:51:06 [INF] HTTP GET / responded 200 in 65.6384 ms
+2026-04-25 04:51:53 [INF] Entered the Index page
+2026-04-25 04:51:53 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-04-25 04:51:53 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-04-25 04:51:53 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-04-25 04:51:53 [INF] HTTP GET / responded 200 in 526.3365 ms
+2026-04-25 04:56:39 [INF] Entered the Index page
+2026-04-25 04:56:39 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-04-25 04:56:40 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-04-25 04:56:40 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-04-25 04:56:40 [INF] HTTP GET / responded 200 in 583.7774 ms
+2026-04-25 04:56:47 [INF] HTTP GET /Admin responded 200 in 96.4439 ms
+2026-04-25 04:56:48 [INF] HTTP GET /Admin responded 200 in 25.1131 ms
+2026-04-25 04:56:48 [INF] HTTP GET /Admin responded 200 in 8.5196 ms
+2026-04-25 04:56:49 [INF] HTTP GET /Admin responded 200 in 6.1250 ms
+2026-04-25 04:56:49 [INF] HTTP GET /Admin responded 200 in 6.4267 ms
+2026-04-25 04:56:49 [INF] HTTP GET /Admin responded 200 in 5.6950 ms
+2026-04-25 04:56:49 [INF] HTTP GET /Admin responded 200 in 5.8449 ms
+2026-04-25 04:56:50 [INF] HTTP GET /Admin responded 200 in 5.4519 ms
+2026-04-25 04:56:50 [INF] HTTP GET /Admin responded 200 in 5.6135 ms
+2026-04-25 04:56:50 [INF] HTTP GET /Admin responded 200 in 5.7754 ms
+2026-04-25 04:56:50 [INF] HTTP GET /Admin responded 200 in 29.4832 ms
+2026-04-25 04:56:50 [INF] HTTP GET /Admin responded 200 in 18.6632 ms
+2026-04-25 04:57:46 [INF] HTTP GET /Admin responded 200 in 189.0185 ms
+2026-04-25 04:58:50 [INF] HTTP GET /Admin responded 200 in 201.0015 ms
+2026-04-25 04:58:58 [INF] HTTP GET /Admin responded 200 in 27.0274 ms
+2026-04-25 04:58:59 [INF] HTTP GET /Admin responded 200 in 17.1319 ms
+2026-04-25 04:58:59 [INF] HTTP GET /Admin responded 200 in 5.8410 ms
+2026-04-25 04:59:01 [INF] Entered the Index page
+2026-04-25 04:59:01 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-04-25 04:59:01 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-04-25 04:59:01 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-04-25 04:59:02 [INF] HTTP GET / responded 200 in 423.3547 ms
+2026-04-25 04:59:03 [INF] Entered the Index page
+2026-04-25 04:59:03 [INF] HTTP GET / responded 200 in 59.9412 ms
+2026-04-25 04:59:04 [INF] Entered the Index page
+2026-04-25 04:59:04 [INF] HTTP GET / responded 200 in 50.2584 ms
+2026-04-25 05:02:46 [INF] Entered the Index page
+2026-04-25 05:02:46 [INF] HTTP GET / responded 200 in 608.0779 ms
+2026-04-25 05:02:51 [INF] Entered the Index page
+2026-04-25 05:02:51 [INF] HTTP GET / responded 200 in 43.4019 ms
+2026-04-25 05:02:52 [INF] Entered the Index page
+2026-04-25 05:02:52 [INF] HTTP GET / responded 200 in 40.7112 ms
+2026-04-25 05:02:52 [INF] Entered the Index page
+2026-04-25 05:02:52 [INF] HTTP GET / responded 200 in 18.5471 ms
+2026-04-25 05:02:52 [INF] Entered the Index page
+2026-04-25 05:02:52 [INF] HTTP GET / responded 200 in 20.6479 ms
+2026-04-25 05:02:53 [INF] Entered the Index page
+2026-04-25 05:02:53 [INF] HTTP GET / responded 200 in 18.9755 ms
+2026-04-25 05:02:53 [INF] Entered the Index page
+2026-04-25 05:02:53 [INF] HTTP GET / responded 200 in 21.8370 ms
+2026-04-25 05:02:53 [INF] Entered the Index page
+2026-04-25 05:02:53 [INF] HTTP GET / responded 200 in 21.6283 ms
+2026-04-25 05:02:53 [INF] Entered the Index page
+2026-04-25 05:02:53 [INF] HTTP GET / responded 200 in 21.4621 ms
+2026-04-25 05:02:53 [INF] Entered the Index page
+2026-04-25 05:02:53 [INF] HTTP GET / responded 200 in 18.5174 ms
+2026-04-25 05:02:54 [INF] Entered the Index page
+2026-04-25 05:02:54 [INF] HTTP GET / responded 200 in 23.1181 ms
+2026-04-25 05:03:00 [INF] HTTP GET /ProductDetail responded 200 in 110.9920 ms
+2026-04-25 05:03:01 [INF] HTTP GET /uploads/products/f150b612-3545-4a55-98a0-fbe4d812cd3e-Apple_MacBook_Air_13_M1_2020_Space_Grey_MGN63RUA.webp responded 200 in 27.9523 ms
+2026-04-25 05:03:11 [INF] Entered the Index page
+2026-04-25 05:03:11 [INF] HTTP GET / responded 200 in 13.3108 ms
+2026-04-25 05:03:14 [INF] HTTP GET /ProductDetail responded 200 in 9.2886 ms
+2026-04-25 05:03:14 [INF] HTTP GET /uploads/products/344825ec-1d1b-436d-953f-1667f231eb60-infinikh-hot-60i-4128gb-titanium-silver-1.webp responded 200 in 10.6444 ms
+2026-04-25 05:03:14 [INF] HTTP GET /uploads/products/dcf5cdd1-7865-4865-9588-0868e3fdce5a-kombi-radiatorlar-vicenza-50_1.webp responded 200 in 9.1914 ms
+2026-04-25 05:03:14 [INF] HTTP GET /uploads/products/60d81b8a-0594-4011-9b0f-e73ffdbbd950-New_Project_14_1.webp responded 200 in 9.7916 ms
+2026-04-25 05:03:14 [INF] HTTP GET /uploads/products/6d35ba53-8c45-4041-8536-0a3acaa218d3-iPhone_17_ProDeep_Blue_1_HRuJmWW.webp responded 200 in 11.7506 ms
+2026-04-25 05:03:14 [INF] HTTP GET /uploads/products/348e0164-8e25-47c8-9597-b62c97d95f52-khiaomi-redmi-pad-7-8gb256gb-3.webp responded 200 in 10.8736 ms
+2026-04-25 05:03:14 [INF] HTTP GET /uploads/products/a9a41f8b-cc82-4a9e-9cdb-e25966dfcfdb-Nobuk_Lenovo_LOQ_15IRX983DV01CGRK_13.webp responded 200 in 10.0268 ms
+2026-04-25 05:03:19 [INF] Entered the Index page
+2026-04-25 05:03:19 [INF] HTTP GET / responded 200 in 13.4652 ms
+2026-04-25 05:03:22 [INF] HTTP GET /ProductPage responded 200 in 84.4116 ms
+2026-04-25 05:03:22 [INF] HTTP GET /uploads/products/22aa7156-0625-4c45-90fa-7f8488d6b32f-beko-bdfn26430x-5.webp responded 200 in 10.7554 ms
+2026-04-25 05:03:25 [INF] HTTP GET /ProductPage responded 200 in 36.8156 ms
+2026-04-25 05:03:27 [INF] HTTP GET /ProductPage responded 200 in 6.1904 ms
+2026-04-25 05:03:30 [INF] HTTP GET /ProductPage responded 200 in 43.0396 ms
+2026-04-25 05:03:31 [INF] HTTP GET /ProductPage responded 200 in 31.9712 ms
+2026-04-25 05:03:32 [INF] HTTP GET /ProductPage responded 200 in 30.2409 ms
+2026-04-25 05:03:35 [INF] HTTP GET /ProductPage responded 200 in 31.9290 ms
+2026-04-25 05:03:36 [INF] HTTP GET /ProductPage responded 200 in 21.2733 ms
+2026-04-25 05:03:37 [INF] HTTP GET /ProductPage responded 200 in 7.3951 ms
+2026-04-25 05:03:37 [INF] HTTP GET /ProductPage responded 200 in 6.7382 ms
+2026-04-25 05:03:38 [INF] HTTP GET /ProductPage responded 200 in 6.2226 ms
+2026-04-25 05:03:39 [INF] HTTP GET /ProductPage responded 200 in 6.2691 ms
+2026-04-25 05:03:41 [INF] HTTP GET /ProductPage responded 200 in 7.6702 ms
+2026-04-25 05:03:42 [INF] Entered the Index page
+2026-04-25 05:03:42 [INF] HTTP GET / responded 200 in 39.9643 ms
+2026-04-25 05:03:51 [INF] HTTP GET /SpecialOffer/Filter responded 200 in 25.6345 ms
+2026-04-25 05:03:53 [INF] HTTP GET /SpecialOffer/Filter responded 200 in 4.2118 ms
+2026-04-25 05:03:58 [INF] HTTP GET /ProductPage responded 200 in 7.4227 ms
+2026-04-25 05:04:00 [INF] HTTP GET /ProductPage responded 200 in 6.3356 ms
+2026-04-25 05:04:01 [INF] HTTP GET /ProductPage responded 200 in 6.0989 ms
+2026-04-25 05:04:02 [INF] HTTP GET /ProductPage responded 200 in 6.8000 ms
+2026-04-25 05:04:03 [INF] HTTP GET /ProductPage responded 200 in 5.6248 ms
+2026-04-25 05:04:03 [INF] HTTP GET /ProductPage responded 200 in 6.8675 ms
+2026-04-25 05:04:04 [INF] HTTP GET /ProductPage responded 200 in 6.6404 ms
+2026-04-25 05:04:06 [INF] Entered the Index page
+2026-04-25 05:04:06 [INF] HTTP GET / responded 200 in 13.0177 ms
+2026-04-25 05:04:20 [INF] Entered the Index page
+2026-04-25 05:04:20 [INF] HTTP GET / responded 200 in 11.1162 ms
+2026-04-25 05:04:20 [INF] Entered the Index page
+2026-04-25 05:04:21 [INF] HTTP GET / responded 200 in 15.7244 ms
+2026-04-25 05:04:21 [INF] Entered the Index page
+2026-04-25 05:04:21 [INF] HTTP GET / responded 200 in 15.5459 ms
+2026-04-25 05:04:21 [INF] Entered the Index page
+2026-04-25 05:04:21 [INF] HTTP GET / responded 200 in 16.3506 ms
+2026-04-25 05:04:21 [INF] Entered the Index page
+2026-04-25 05:04:21 [INF] HTTP GET / responded 200 in 14.1273 ms
+2026-04-25 05:04:21 [INF] Entered the Index page
+2026-04-25 05:04:21 [INF] HTTP GET / responded 200 in 14.7563 ms
+2026-04-25 05:04:21 [INF] Entered the Index page
+2026-04-25 05:04:21 [INF] HTTP GET / responded 200 in 15.6829 ms
+2026-04-25 05:04:22 [INF] Entered the Index page
+2026-04-25 05:04:22 [INF] HTTP GET / responded 200 in 18.4217 ms
+2026-04-25 05:04:22 [INF] Entered the Index page
+2026-04-25 05:04:22 [INF] HTTP GET / responded 200 in 17.8691 ms
+2026-04-25 05:04:22 [INF] Entered the Index page
+2026-04-25 05:04:22 [INF] HTTP GET / responded 200 in 16.9320 ms
+2026-04-25 05:04:22 [INF] Entered the Index page
+2026-04-25 05:04:22 [INF] HTTP GET / responded 200 in 15.4102 ms
+2026-04-25 05:04:22 [INF] Entered the Index page
+2026-04-25 05:04:22 [INF] HTTP GET / responded 200 in 17.4453 ms
+2026-04-25 05:04:23 [INF] Entered the Index page
+2026-04-25 05:04:23 [INF] HTTP GET / responded 200 in 15.0483 ms
+2026-04-25 05:04:23 [INF] Entered the Index page
+2026-04-25 05:04:23 [INF] HTTP GET / responded 200 in 16.2384 ms
+2026-04-25 05:04:23 [INF] Entered the Index page
+2026-04-25 05:04:23 [INF] HTTP GET / responded 200 in 20.3062 ms
+2026-04-25 05:04:24 [INF] Entered the Index page
+2026-04-25 05:04:24 [INF] HTTP GET / responded 200 in 16.3890 ms
+2026-04-25 05:04:24 [INF] Entered the Index page
+2026-04-25 05:04:24 [INF] HTTP GET / responded 200 in 14.5287 ms
+2026-04-25 05:04:24 [INF] Entered the Index page
+2026-04-25 05:04:24 [INF] HTTP GET / responded 200 in 17.1080 ms
+2026-04-25 05:04:24 [INF] Entered the Index page
+2026-04-25 05:04:24 [INF] HTTP GET / responded 200 in 14.7787 ms
+2026-04-25 05:04:47 [INF] Entered the Index page
+2026-04-25 05:04:47 [INF] HTTP GET / responded 200 in 590.5140 ms
+2026-04-25 05:05:07 [INF] HTTP GET /admin responded 200 in 92.0373 ms
+2026-04-25 05:05:20 [INF] Entered the Index page
+2026-04-25 05:05:20 [INF] HTTP GET / responded 200 in 52.9487 ms
+2026-04-25 05:05:22 [INF] HTTP GET /ProductPage responded 200 in 122.1657 ms
+2026-04-25 05:05:38 [INF] HTTP GET /ProductPage responded 200 in 46.2105 ms
+2026-04-25 05:05:39 [INF] HTTP GET /ProductPage responded 200 in 9.2598 ms
+2026-04-25 05:05:40 [INF] HTTP GET /ProductPage responded 200 in 48.6841 ms
+2026-04-25 05:05:42 [INF] HTTP GET /ProductPage responded 200 in 43.6736 ms
+2026-04-25 05:05:44 [INF] HTTP GET /ProductPage responded 200 in 35.9485 ms
+2026-04-25 05:05:47 [INF] HTTP GET /ProductPage responded 200 in 31.2888 ms
+2026-04-25 05:05:49 [INF] HTTP GET /ProductPage responded 200 in 25.1627 ms
+2026-04-25 05:05:50 [INF] HTTP GET /ProductPage responded 200 in 8.7707 ms
+2026-04-25 05:05:53 [INF] HTTP GET /ProductPage responded 200 in 37.5483 ms
+2026-04-25 05:05:53 [INF] HTTP GET /uploads/products/2339c364-040b-4424-9655-c915b051fb05-8d2879a3-aefa-4b85-9d10-53018a6ad7e2_size1920_cropCenter.webp responded 200 in 18.4197 ms
+2026-04-25 05:05:56 [INF] Entered the Index page
+2026-04-25 05:05:56 [INF] HTTP GET / responded 200 in 46.0360 ms
+2026-04-25 05:06:36 [INF] HTTP GET /Admin/Users responded 200 in 23.3957 ms
+2026-04-25 05:10:29 [INF] HTTP GET /Admin/Users responded 200 in 212.1659 ms
+2026-04-25 05:10:29 [INF] HTTP GET /admin/assets/js/script.js responded 200 in 5.9992 ms
+2026-04-25 05:10:48 [INF] HTTP GET /Admin/Users responded 200 in 170.3753 ms
+2026-04-25 05:10:48 [INF] HTTP GET /admin/assets/js/script.js responded 304 in 1.8804 ms
+2026-04-25 05:11:05 [INF] HTTP GET /Profile responded 200 in 305.2195 ms
+2026-04-25 05:11:10 [INF] Entered the Index page
+2026-04-25 05:11:10 [INF] HTTP GET / responded 200 in 422.9202 ms
+2026-04-25 05:11:21 [INF] HTTP GET /admin responded 200 in 35.4006 ms
+2026-04-25 05:11:21 [INF] HTTP GET /admin/assets/js/script.js responded 304 in 0.4101 ms
+2026-04-25 05:11:27 [WRN] 404 Not Found. Path: /admin/a
+2026-04-25 05:11:27 [INF] HTTP GET /admin/a responded 404 in 37.2940 ms
+2026-04-25 05:11:29 [INF] Entered the Index page
+2026-04-25 05:11:29 [INF] HTTP GET / responded 200 in 58.5103 ms
+2026-04-25 05:11:34 [INF] HTTP GET /admin responded 200 in 5.1086 ms
+2026-04-25 05:11:34 [INF] HTTP GET /admin/assets/js/script.js responded 304 in 0.2228 ms
+2026-04-25 05:11:38 [INF] Entered the Index page
+2026-04-25 05:11:38 [INF] HTTP GET / responded 200 in 24.3392 ms
+2026-04-25 05:11:46 [INF] HTTP POST /Wishlist/Toggle responded 200 in 166.8899 ms
+2026-04-25 05:11:49 [INF] HTTP POST /Wishlist/Toggle responded 200 in 7.4828 ms
+2026-04-25 05:11:52 [INF] HTTP POST /Wishlist/Toggle responded 200 in 4.8392 ms
+2026-04-25 05:11:53 [INF] Entered the Index page
+2026-04-25 05:11:53 [INF] HTTP GET / responded 200 in 20.1726 ms
+2026-04-25 05:11:56 [INF] HTTP POST /Wishlist/Toggle responded 200 in 18.1613 ms
+2026-04-25 05:11:57 [INF] HTTP POST /Wishlist/Toggle responded 200 in 4.3306 ms
+2026-04-25 05:11:58 [INF] HTTP POST /Wishlist/Toggle responded 200 in 4.0707 ms
+2026-04-25 05:12:29 [INF] HTTP GET /Admin/Slider responded 200 in 35.3841 ms
+2026-04-25 05:12:29 [INF] HTTP GET /admin/assets/js/script.js responded 304 in 0.5276 ms
+2026-04-25 05:12:31 [WRN] The query uses the 'First'/'FirstOrDefault' operator without 'OrderBy' and filter operators. This may lead to unpredictable results.
+2026-04-25 05:12:31 [INF] HTTP GET /Admin/About/Edit responded 200 in 49.3604 ms
+2026-04-25 05:12:31 [INF] HTTP GET /uploads/about/19379b7a-1071-495a-a3d8-64be60811cd4-Bakuelectrinics-ofis.jpg responded 200 in 8.9125 ms
+2026-04-25 05:12:41 [INF] HTTP GET /Admin/Campaign responded 200 in 37.1004 ms
+2026-04-25 05:12:41 [INF] HTTP GET /admin/assets/js/script.js responded 304 in 0.2418 ms
+2026-04-25 05:12:45 [INF] HTTP GET /Admin/Campaign/Scheduled responded 200 in 19.3898 ms
+2026-04-25 05:12:45 [INF] HTTP GET /Admin/Campaign responded 200 in 5.4570 ms
+2026-04-25 05:12:46 [INF] HTTP GET /Admin/Campaign/Expired responded 200 in 20.1492 ms
+2026-04-25 05:12:47 [INF] HTTP GET /Admin/Campaign responded 200 in 4.9435 ms
+2026-04-25 05:12:52 [INF] HTTP GET /Admin/InfoCard responded 200 in 17.0807 ms
+2026-04-25 05:12:58 [INF] HTTP GET /Admin/Product responded 200 in 47.3284 ms
+2026-04-25 05:12:58 [INF] HTTP GET /admin/assets/js/script.js responded 304 in 0.1936 ms
+2026-04-25 05:13:04 [INF] HTTP GET /Admin/SubCategory responded 200 in 33.6610 ms
+2026-04-25 05:13:05 [INF] HTTP GET /Admin/YoutubeReview responded 200 in 15.5985 ms
+2026-04-25 05:13:06 [INF] HTTP GET /Admin/Brand responded 200 in 18.8882 ms
+2026-04-25 05:13:07 [INF] HTTP GET /Admin/CorporateSales responded 200 in 45.2748 ms
+2026-04-25 05:13:13 [INF] HTTP GET /Admin/CorporateSales/Detail/1 responded 200 in 34.3376 ms
+2026-04-25 05:13:13 [INF] HTTP GET /admin/assets/js/script.js responded 304 in 0.2371 ms
+2026-04-25 05:13:26 [INF] HTTP GET /Admin/CorporateSales responded 200 in 21.1404 ms
+2026-04-25 05:13:36 [INF] HTTP GET /Admin/Shop responded 200 in 23.2961 ms
+2026-04-25 05:13:36 [INF] HTTP GET /admin/assets/js/script.js responded 304 in 0.2419 ms
+2026-04-25 05:13:54 [INF] HTTP GET /Admin/Shop/Detail/1 responded 200 in 16.6529 ms
+2026-04-25 05:14:10 [INF] HTTP GET /Admin/Shop responded 200 in 4.7564 ms
+2026-04-25 05:14:10 [INF] HTTP GET /admin/assets/js/script.js responded 304 in 0.2179 ms
+2026-04-25 05:14:21 [INF] HTTP GET /Admin/YoutubeReview responded 200 in 5.7584 ms
+2026-04-25 05:14:22 [INF] HTTP GET /Admin/Brand responded 200 in 5.3488 ms
+2026-04-25 05:14:23 [INF] HTTP GET /Admin/CorporateSales responded 200 in 3.9845 ms
+2026-04-25 05:14:24 [INF] HTTP GET /Admin/CorporateSales responded 200 in 4.2413 ms
+2026-04-25 05:14:25 [INF] HTTP GET /Admin/Shop responded 200 in 3.7743 ms
+2026-04-25 05:14:26 [INF] HTTP GET /Admin/Partner responded 200 in 30.4294 ms
+2026-04-25 05:14:28 [INF] HTTP GET /Admin/BuyerProtection responded 200 in 43.5467 ms
+2026-04-25 05:14:28 [INF] HTTP GET /uploads/buyerprotection/da1dcb1a-53de-4cc5-9a55-ffe51ba14ae0-arxayin-al-cover.jpg responded 200 in 10.9573 ms
+2026-04-25 05:14:30 [INF] HTTP GET /Admin/Guarantee responded 200 in 45.6100 ms
+2026-04-25 05:14:34 [INF] HTTP GET /Admin/Guarantee/Detail/1 responded 200 in 39.7563 ms
+2026-04-25 05:14:34 [INF] HTTP GET /admin/assets/js/script.js responded 304 in 0.2225 ms
+2026-04-25 05:14:42 [INF] HTTP GET /Admin/Installment responded 200 in 20.5887 ms
+2026-04-25 05:14:42 [INF] HTTP GET /uploads/installments/5896a8c0-ae70-4246-8bb4-c659b2d09910-Procurement-vs.-Purchasing-The-Definitive-Guide.webp responded 200 in 14.7299 ms
+2026-04-25 05:14:45 [INF] HTTP GET /Admin/Installment/Detail/4 responded 200 in 16.7266 ms
+2026-04-25 05:14:47 [INF] HTTP GET /Admin/Installment responded 200 in 4.8442 ms
+2026-04-25 05:14:53 [INF] HTTP GET /Admin/Order responded 200 in 22.6918 ms
+2026-04-25 05:15:01 [INF] HTTP GET /Admin/Order/Detail/1 responded 200 in 36.9650 ms
+2026-04-25 05:15:01 [INF] HTTP GET /admin/assets/js/script.js responded 304 in 0.2417 ms
+2026-04-25 05:15:07 [INF] HTTP GET /Admin/Order responded 200 in 4.4361 ms
+2026-04-25 05:15:18 [INF] HTTP GET /Admin/News responded 200 in 20.5407 ms
+2026-04-25 05:15:18 [INF] HTTP GET /uploads/news/878f6eb0-449d-4ea4-a783-e9455b1ea7f2-ipad-modelleri-ve-qiymetleri.png responded 200 in 2.4812 ms
+2026-04-25 05:15:18 [INF] HTTP GET /uploads/news/dd4bd3c9-e204-4f86-a42b-514ecd7945be-ipad-modelleri-ve-qiymetleri.png responded 200 in 2.5089 ms
+2026-04-25 05:15:18 [INF] HTTP GET /uploads/news/fdf87be4-2deb-40ad-a30f-5b07a5ee4aec-hediyye_1.png responded 200 in 2.9575 ms
+2026-04-25 05:15:18 [INF] HTTP GET /uploads/news/ec77bb1e-0f25-4b95-82dd-7dac4cf3856b-televizorlar-2026.png responded 200 in 3.9860 ms
+2026-04-25 05:15:18 [INF] HTTP GET /uploads/news/f53261da-7fde-47bf-a51c-6d147544d5f7-robot_tozsoran.png responded 200 in 3.3791 ms
+2026-04-25 05:15:34 [INF] HTTP GET /Admin/CustomerCard responded 200 in 33.7092 ms
+2026-04-25 05:15:34 [INF] HTTP GET /admin/assets/js/script.js responded 304 in 0.2019 ms
+2026-04-25 05:15:37 [INF] HTTP GET /Admin/Guarantee responded 200 in 16.6994 ms
+2026-04-25 05:15:40 [INF] HTTP GET /Admin/Subscriber responded 200 in 20.8568 ms
+2026-04-25 05:15:47 [INF] HTTP GET /Admin/DeliveryPayment responded 200 in 24.7446 ms
+2026-04-25 05:16:06 [INF] HTTP GET /Admin/Users responded 200 in 5.8697 ms
+2026-04-25 05:16:06 [INF] HTTP GET /admin/assets/js/script.js responded 304 in 0.2793 ms
+2026-04-25 05:16:09 [INF] HTTP GET /Admin responded 200 in 9.2690 ms
+2026-04-25 05:16:11 [INF] HTTP GET /Admin responded 200 in 3.8403 ms

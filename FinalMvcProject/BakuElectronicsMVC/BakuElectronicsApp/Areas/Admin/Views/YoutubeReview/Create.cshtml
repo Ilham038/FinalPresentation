@@ -1,0 +1,44 @@
+﻿@model YoutubeReviewCreateVM
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h4 class="fw-bold mb-0">Create Youtube Review</h4>
+    <a asp-area="Admin" asp-controller="YoutubeReview" asp-action="Index" class="btn btn-secondary">
+        Back
+    </a>
+</div>
+
+<div class="card shadow-sm border-0" style="border-radius:14px;">
+    <div class="card-body">
+        <form method="post" enctype="multipart/form-data">
+            @Html.AntiForgeryToken()
+
+            <div asp-validation-summary="ModelOnly" class="text-danger small mb-3"></div>
+
+            <div class="row g-3">
+                <div class="col-12">
+                    <label class="form-label fw-semibold">Title</label>
+                    <input asp-for="Title" class="form-control" />
+                    <span asp-validation-for="Title" class="text-danger small"></span>
+                </div>
+
+                <div class="col-12">
+                    <label class="form-label fw-semibold">Youtube Embed Url</label>
+                    <input asp-for="VideoUrl"
+                           class="form-control"
+                           placeholder="https://www.youtube.com/embed/..." />
+                    <span asp-validation-for="VideoUrl" class="text-danger small"></span>
+                </div>
+
+                <div class="col-12">
+                    <label class="form-label fw-semibold">Thumbnail</label>
+                    <input asp-for="Thumbnail" type="file" class="form-control" accept="image/*" />
+                    <span asp-validation-for="Thumbnail" class="text-danger small"></span>
+                </div>
+            </div>
+
+            <div class="mt-4">
+                <button class="btn btn-success" type="submit">Save</button>
+            </div>
+        </form>
+    </div>
+</div>

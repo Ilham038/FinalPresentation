@@ -1,0 +1,32 @@
+﻿@model SliderEditVM
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h4 class="fw-bold mb-0">Edit Slider</h4>
+    <a asp-area="Admin" asp-controller="Slider" asp-action="Index" class="btn btn-secondary">
+        Back
+    </a>
+</div>
+
+<div class="card shadow-sm border-0" style="border-radius:14px;">
+    <div class="card-body">
+        <form method="post" enctype="multipart/form-data">
+            @Html.AntiForgeryToken()
+            <input type="hidden" asp-for="Id" />
+            <input type="hidden" asp-for="ExistingImage" />
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Current Image</label><br />
+                <img src="~/@Model.ExistingImage"
+                     style="width:260px;height:140px;object-fit:cover;border-radius:12px;" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">New Image</label>
+                <input asp-for="Photo" type="file" class="form-control" accept="image/*" />
+                <span asp-validation-for="Photo" class="text-danger"></span>
+            </div>
+
+            <button class="btn btn-warning" type="submit">Update</button>
+        </form>
+    </div>
+</div>

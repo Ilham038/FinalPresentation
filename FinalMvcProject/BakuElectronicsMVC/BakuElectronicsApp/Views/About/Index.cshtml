@@ -1,0 +1,27 @@
+﻿@model AboutUIVM
+
+<main>
+    <section id="about-page" class="py-5">
+        <div class="about-container">
+
+            <nav class="breadcrumb-nav mb-5">
+                <a asp-controller="Home" asp-action="Index">Ana səhifə</a>
+                <span>»</span>
+                <span class="active-page">Haqqımızda</span>
+            </nav>
+
+            <h1 class="page-title mb-4">Haqqımızda</h1>
+
+            <div class="about-banner mb-5">
+                <img src="~/@Model.BannerImage" alt="Baku Electronics Ofis" class="img-fluid w-100">
+            </div>
+
+            <div class="about-content">
+                <p class="mb-4">@Model.Paragraph1</p>
+                <p class="mb-4">@Model.Paragraph2</p>
+                <p class="mb-0">@Model.Paragraph3</p>
+            </div>
+
+        </div>
+    </section>
+</main>

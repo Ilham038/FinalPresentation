@@ -1,0 +1,181 @@
+2026-03-01 17:24:34 [INF] Entered the Index page
+2026-03-01 17:24:34 [INF] HTTP GET / responded 200 in 185.2627 ms
+2026-03-01 17:24:34 [INF] HTTP GET /common/logo/baku-electronics-logo_QJeQcxF.svg responded 304 in 1.2924 ms
+2026-03-01 17:24:34 [INF] HTTP GET /common/js/bootstrap.bundle.min.js responded 304 in 0.4820 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/slider/macbook-923x520.jpg responded 200 in 4.7928 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/slider/dark-flash-923x520.jpg responded 200 in 14.5552 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/css/style.css responded 200 in 20.5303 ms
+2026-03-01 17:24:34 [INF] HTTP GET /common/css/bootstrap.min.css responded 200 in 23.1371 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/slider/whatsapp-channel-923x520.jpg responded 200 in 6.3460 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/slider/17-pro-923x520.jpg responded 200 in 7.2229 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/slider/xerox-923x520.jpg responded 200 in 13.0733 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/card-info-icons/odenis-rahatligi.svg responded 200 in 13.2940 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/card-info-icons/suretli-catdirilma.svg responded 200 in 16.6659 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/card-info-icons/arxayin-al.svg responded 200 in 17.3612 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/video-reviews/Notbuk_Asus_ROG_STRIX_G16.jpg responded 200 in 4.7105 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/card-info-icons/endirimli-qiymeti-6ay.svg responded 200 in 18.1054 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp responded 200 in 27.5718 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/video-reviews/Soyuducu_Samsung_Bespoke_AI.jpg responded 200 in 7.2865 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/blogs/televizorlar-2026.png responded 200 in 6.3555 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/blogs/ipad-modelleri-ve-qiymetleri.png responded 200 in 4.2806 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/video-reviews/TV_Samsung_OLED_S95F.jpg responded 200 in 11.7056 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/inhalyator/inhalyator-main.webp responded 200 in 13.8179 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/Sony_PlayStation_5_Slim_Blue-Ray_with_FC26_PS5SLIMFC26.webp responded 200 in 14.1810 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/brands/apple.jpg responded 200 in 14.4135 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/js/script.js responded 200 in 58.4595 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/brands/bosch.jpg responded 200 in 1.4326 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/brands/delonghi.jpg responded 200 in 1.1992 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/brands/midea.jpg responded 200 in 1.5009 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/brands/Karcher-Logo.png responded 200 in 2.2895 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/brands/Moulinex.jpg responded 200 in 1.4533 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/brands/Samsung-Symbol.png responded 200 in 1.6582 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/brands/TTEC.jpg responded 200 in 2.4440 ms
+2026-03-01 17:24:34 [INF] HTTP GET /client/assets/images/brands/Sony.jpg responded 200 in 12.8629 ms
+2026-03-01 17:28:41 [INF] Entered the Index page
+2026-03-01 17:28:41 [INF] HTTP GET / responded 200 in 119.1763 ms
+2026-03-01 17:29:19 [INF] Entered the Index page
+2026-03-01 17:29:19 [INF] HTTP GET / responded 200 in 118.3456 ms
+2026-03-01 17:51:22 [INF] Entered the Index page
+2026-03-01 17:51:22 [INF] HTTP GET / responded 200 in 124.1598 ms
+2026-03-01 17:54:08 [INF] Entered the Index page
+2026-03-01 17:54:08 [INF] HTTP GET / responded 200 in 126.6699 ms
+2026-03-01 18:30:58 [INF] Entered the Index page
+2026-03-01 18:30:58 [INF] HTTP GET / responded 200 in 143.2707 ms
+2026-03-01 18:32:02 [INF] Entered the Index page
+2026-03-01 18:32:02 [INF] HTTP GET / responded 200 in 110.0887 ms
+2026-03-01 18:32:35 [INF] Entered the Index page
+2026-03-01 18:32:35 [INF] HTTP GET / responded 200 in 112.5094 ms
+2026-03-01 18:32:49 [INF] Entered the Index page
+2026-03-01 18:32:49 [INF] HTTP GET / responded 200 in 8.6354 ms
+2026-03-01 19:05:08 [INF] Entered the Index page
+2026-03-01 19:05:08 [INF] HTTP GET / responded 200 in 129.8047 ms
+2026-03-01 19:05:35 [INF] Entered the Index page
+2026-03-01 19:05:35 [INF] HTTP GET / responded 200 in 127.0743 ms
+2026-03-01 19:05:50 [INF] Entered the Index page
+2026-03-01 19:05:50 [INF] HTTP GET / responded 200 in 114.9308 ms
+2026-03-01 19:05:55 [INF] Entered the Index page
+2026-03-01 19:05:55 [INF] HTTP GET / responded 200 in 7.2156 ms
+2026-03-01 19:46:04 [INF] Entered the Index page
+2026-03-01 19:46:05 [INF] HTTP GET / responded 200 in 277.4256 ms
+2026-03-01 19:46:05 [INF] HTTP GET /common/logo/baku-electronics-logo_QJeQcxF.svg responded 200 in 27.8042 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/css/style.css responded 200 in 45.4374 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/card-info-icons/arxayin-al.svg responded 200 in 46.2229 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/card-info-icons/odenis-rahatligi.svg responded 200 in 86.0969 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/card-info-icons/suretli-catdirilma.svg responded 200 in 98.0153 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/card-info-icons/endirimli-qiymeti-6ay.svg responded 200 in 96.1607 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/brands/apple.jpg responded 200 in 34.3476 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/brands/Moulinex.jpg responded 200 in 20.9630 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/inhalyator/inhalyator-main.webp responded 200 in 49.7901 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/brands/Sony.jpg responded 200 in 17.4924 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/slider/17-pro-923x520.jpg responded 200 in 170.2555 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/slider/macbook-923x520.jpg responded 200 in 175.5669 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/brands/bosch.jpg responded 200 in 33.3280 ms
+2026-03-01 19:46:05 [INF] HTTP GET /common/css/bootstrap.min.css responded 200 in 228.4874 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/brands/Karcher-Logo.png responded 200 in 69.0510 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/js/script.js responded 200 in 54.4605 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/video-reviews/Notbuk_Asus_ROG_STRIX_G16.jpg responded 200 in 179.5689 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/slider/xerox-923x520.jpg responded 200 in 201.6723 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/blogs/televizorlar-2026.png responded 200 in 94.5701 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/slider/whatsapp-channel-923x520.jpg responded 200 in 211.5886 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/video-reviews/Soyuducu_Samsung_Bespoke_AI.jpg responded 200 in 194.7087 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/slider/dark-flash-923x520.jpg responded 200 in 218.4507 ms
+2026-03-01 19:46:05 [INF] HTTP GET /common/js/bootstrap.bundle.min.js responded 200 in 83.4060 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/brands/midea.jpg responded 200 in 42.2841 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/video-reviews/TV_Samsung_OLED_S95F.jpg responded 200 in 206.3633 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/brands/TTEC.jpg responded 200 in 23.4096 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/brands/Samsung-Symbol.png responded 200 in 26.5243 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/product-images/minsk-d4-125-grey_EnzHtyO.webp responded 200 in 142.4567 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/brands/delonghi.jpg responded 200 in 43.6319 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/blogs/ipad-modelleri-ve-qiymetleri.png responded 200 in 78.4492 ms
+2026-03-01 19:46:05 [INF] HTTP GET /client/assets/images/Sony_PlayStation_5_Slim_Blue-Ray_with_FC26_PS5SLIMFC26.webp responded 200 in 66.2758 ms
+2026-03-01 19:46:22 [INF] Entered the Index page
+2026-03-01 19:46:22 [INF] HTTP GET / responded 200 in 135.9645 ms
+2026-03-01 19:46:39 [WRN] 404 Xətası baş verdi. Səhifə tapılmadı: /index.html
+2026-03-01 19:46:39 [INF] HTTP GET /index.html responded 404 in 68.7250 ms
+2026-03-01 19:46:44 [INF] Entered the Index page
+2026-03-01 19:46:44 [INF] HTTP GET / responded 200 in 5.9951 ms
+2026-03-01 19:46:46 [WRN] 404 Xətası baş verdi. Səhifə tapılmadı: /index.html
+2026-03-01 19:46:46 [INF] HTTP GET /index.html responded 404 in 4.1203 ms
+2026-03-01 19:46:52 [WRN] 404 Xətası baş verdi. Səhifə tapılmadı: /product-page.html
+2026-03-01 19:46:52 [INF] HTTP GET /product-page.html responded 404 in 3.0351 ms
+2026-03-01 19:46:54 [WRN] 404 Xətası baş verdi. Səhifə tapılmadı: /basket.html
+2026-03-01 19:46:54 [INF] HTTP GET /basket.html responded 404 in 2.6443 ms
+2026-03-01 19:46:55 [WRN] 404 Xətası baş verdi. Səhifə tapılmadı: /register.html
+2026-03-01 19:46:55 [INF] HTTP GET /register.html responded 404 in 3.3208 ms
+2026-03-01 19:47:02 [WRN] 404 Xətası baş verdi. Səhifə tapılmadı: /buyer-protection.html
+2026-03-01 19:47:02 [INF] HTTP GET /buyer-protection.html responded 404 in 3.6630 ms
+2026-03-01 19:47:03 [WRN] 404 Xətası baş verdi. Səhifə tapılmadı: /partners.html
+2026-03-01 19:47:03 [INF] HTTP GET /partners.html responded 404 in 3.0888 ms
+2026-03-01 19:47:04 [WRN] 404 Xətası baş verdi. Səhifə tapılmadı: /shops.html
+2026-03-01 19:47:04 [INF] HTTP GET /shops.html responded 404 in 2.2758 ms
+2026-03-01 19:47:05 [WRN] 404 Xətası baş verdi. Səhifə tapılmadı: /campaigns.html
+2026-03-01 19:47:05 [INF] HTTP GET /campaigns.html responded 404 in 2.5741 ms
+2026-03-01 19:53:13 [INF] Entered the Index page
+2026-03-01 19:53:14 [INF] HTTP GET / responded 200 in 131.3445 ms
+2026-03-01 19:53:20 [WRN] 404 Xətası baş verdi. Səhifə tapılmadı: /index.html
+2026-03-01 19:53:20 [INF] HTTP GET /index.html responded 404 in 51.4121 ms
+2026-03-01 19:53:21 [WRN] 404 Xətası baş verdi. Səhifə tapılmadı: /index.html
+2026-03-01 19:53:21 [INF] HTTP GET /index.html responded 404 in 4.5809 ms
+2026-03-01 19:53:22 [WRN] 404 Xətası baş verdi. Səhifə tapılmadı: /index.html
+2026-03-01 19:53:22 [INF] HTTP GET /index.html responded 404 in 3.5347 ms
+2026-03-01 19:53:22 [WRN] 404 Xətası baş verdi. Səhifə tapılmadı: /index.html
+2026-03-01 19:53:22 [INF] HTTP GET /index.html responded 404 in 2.6957 ms
+2026-03-01 19:53:32 [WRN] 404 Xətası baş verdi. Səhifə tapılmadı: /product-page.html
+2026-03-01 19:53:32 [INF] HTTP GET /product-page.html responded 404 in 3.4789 ms
+2026-03-01 19:53:35 [INF] Entered the Index page
+2026-03-01 19:53:35 [INF] HTTP GET / responded 200 in 4.4575 ms
+2026-03-01 19:53:42 [WRN] 404 Xətası baş verdi. Səhifə tapılmadı: /installment.html
+2026-03-01 19:53:42 [INF] HTTP GET /installment.html responded 404 in 2.6888 ms
+2026-03-01 19:53:47 [WRN] 404 Xətası baş verdi. Səhifə tapılmadı: /wishlist.html
+2026-03-01 19:53:47 [INF] HTTP GET /wishlist.html responded 404 in 2.3387 ms
+2026-03-01 19:53:48 [WRN] 404 Xətası baş verdi. Səhifə tapılmadı: /register.html
+2026-03-01 19:53:48 [INF] HTTP GET /register.html responded 404 in 2.4224 ms
+2026-03-01 19:53:49 [WRN] 404 Xətası baş verdi. Səhifə tapılmadı: /basket.html
+2026-03-01 19:53:49 [INF] HTTP GET /basket.html responded 404 in 2.5037 ms
+2026-03-01 19:53:50 [WRN] 404 Xətası baş verdi. Səhifə tapılmadı: /logout
+2026-03-01 19:53:50 [INF] HTTP GET /logout responded 404 in 2.2949 ms
+2026-03-01 19:53:51 [WRN] 404 Xətası baş verdi. Səhifə tapılmadı: /index.html
+2026-03-01 19:53:51 [INF] HTTP GET /index.html responded 404 in 2.5293 ms
+2026-03-01 19:53:59 [WRN] 404 Xətası baş verdi. Səhifə tapılmadı: /index.html
+2026-03-01 19:53:59 [INF] HTTP GET /index.html responded 404 in 2.8416 ms
+2026-03-01 19:54:02 [INF] Entered the Index page
+2026-03-01 19:54:02 [INF] HTTP GET / responded 200 in 3.1244 ms
+2026-03-01 19:54:42 [INF] Entered the Index page
+2026-03-01 19:54:42 [INF] HTTP GET / responded 200 in 145.2259 ms
+2026-03-01 19:54:50 [WRN] 404 Xətası baş verdi. Səhifə tapılmadı: /product-page.html
+2026-03-01 19:54:50 [INF] HTTP GET /product-page.html responded 404 in 48.8046 ms
+2026-03-01 19:54:51 [WRN] 404 Xətası baş verdi. Səhifə tapılmadı: /index.html
+2026-03-01 19:54:51 [INF] HTTP GET /index.html responded 404 in 5.0219 ms
+2026-03-01 19:54:54 [INF] Entered the Index page
+2026-03-01 19:54:54 [INF] HTTP GET / responded 200 in 4.5507 ms
+2026-03-01 20:07:22 [INF] Entered the Index page
+2026-03-01 20:07:22 [INF] HTTP GET / responded 200 in 120.5737 ms
+2026-03-01 20:08:15 [INF] Entered the Index page
+2026-03-01 20:08:15 [INF] HTTP GET / responded 200 in 120.1596 ms
+2026-03-01 20:08:44 [INF] Entered the Index page
+2026-03-01 20:08:44 [INF] HTTP GET / responded 200 in 115.0482 ms
+2026-03-01 20:09:15 [INF] Entered the Index page
+2026-03-01 20:09:15 [INF] HTTP GET / responded 200 in 126.3277 ms
+2026-03-01 20:09:20 [WRN] 404 Not Found. Yol: /product-page.html
+2026-03-01 20:09:20 [INF] HTTP GET /product-page.html responded 404 in 45.5298 ms
+2026-03-01 20:09:22 [INF] Entered the Index page
+2026-03-01 20:09:22 [INF] HTTP GET / responded 200 in 5.3096 ms
+2026-03-01 20:09:24 [WRN] 404 Not Found. Yol: /basket.html
+2026-03-01 20:09:24 [INF] HTTP GET /basket.html responded 404 in 4.3971 ms
+2026-03-01 20:09:35 [INF] Entered the Index page
+2026-03-01 20:09:35 [INF] HTTP GET / responded 200 in 4.4825 ms
+2026-03-01 20:09:51 [INF] HTTP GET /admin responded 200 in 27.6018 ms
+2026-03-01 20:09:51 [WRN] 404 Not Found. Yol: /favicon.ico
+2026-03-01 20:09:51 [INF] HTTP GET /favicon.ico responded 404 in 3.3220 ms
+2026-03-01 20:10:40 [INF] HTTP GET /admin responded 200 in 74.7563 ms
+2026-03-01 20:10:41 [INF] HTTP GET /admin responded 200 in 2.4330 ms
+2026-03-01 20:10:41 [INF] HTTP GET /admin responded 200 in 1.1528 ms
+2026-03-01 20:10:42 [INF] HTTP GET /admin responded 200 in 0.6769 ms
+2026-03-01 20:10:42 [INF] HTTP GET /admin responded 200 in 0.5676 ms
+2026-03-01 20:10:42 [INF] HTTP GET /admin responded 200 in 0.6063 ms
+2026-03-01 20:10:42 [INF] HTTP GET /admin responded 200 in 0.7223 ms
+2026-03-01 20:10:43 [INF] HTTP GET /admin responded 200 in 0.5602 ms
+2026-03-01 20:10:43 [INF] HTTP GET /admin responded 200 in 0.6084 ms
+2026-03-01 20:10:43 [INF] HTTP GET /admin responded 200 in 0.5994 ms
+2026-03-01 20:10:43 [INF] HTTP GET /admin responded 200 in 0.5156 ms
+2026-03-01 20:10:44 [INF] HTTP GET /admin responded 200 in 0.5268 ms

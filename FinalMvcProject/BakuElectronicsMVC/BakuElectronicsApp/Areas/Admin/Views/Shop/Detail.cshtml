@@ -1,0 +1,21 @@
+﻿@model ShopDetailVM
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h4 class="fw-bold mb-0">Shop Details</h4>
+    <a asp-area="Admin" asp-controller="Shop" asp-action="Index" class="btn btn-secondary">
+        Back
+    </a>
+</div>
+
+<div class="card shadow-sm border-0" style="border-radius:14px;">
+    <div class="card-body">
+        <p class="mb-2"><strong>ID:</strong> @Model.Id</p>
+        <p class="mb-2"><strong>Name:</strong> @Model.Name</p>
+        <p class="mb-2"><strong>Region:</strong> @Model.Region</p>
+        <p class="mb-2"><strong>Address:</strong> @Model.Address</p>
+        <p class="mb-2"><strong>Phone:</strong> @Model.PhoneNumber</p>
+        <p class="mb-2"><strong>Working Hours:</strong> @Model.WorkingHours</p>
+        <p class="mb-2"><strong>Map Url:</strong> @Model.MapUrl</p>
+        <p class="mb-0"><strong>Created:</strong> @Model.CreateDate.ToString("dd.MM.yyyy HH:mm")</p>
+    </div>
+</div>

@@ -1,0 +1,170 @@
+:root {
+  --bg-body: #FFFFFF;
+  --bg-surface: #FFFFFF;
+  --bg-surface-glass: rgba(255, 255, 255, 0.75);
+  --card-border-glass: rgba(255, 255, 255, 0.5);
+  --bg-secondary: #F5F5F5;
+  --border-color: #EEEEEE;
+  --shadow-color: rgba(0, 0, 0, 0.08);
+  --input-focus-shadow: rgba(227, 30, 36, 0.15);
+  --overlay-color: rgba(255, 255, 255, 0.1);
+  --text-primary: #222222;
+  --text-secondary: #888888;
+  --toggle-bg: #222222;
+  --toggle-circle: #FFFFFF;
+  --toggle-icon: #222222;
+  --shadow-color: rgba(0, 0, 0, 0.05);
+  --icon-bg: #EBEBEB;
+  --icon-filter: none;
+  --overlay-color: rgba(255, 255, 255, 0.1);
+  --input-focus-shadow: rgba(227, 30, 36, 0.15);
+}
+
+[data-theme=dark] {
+  --bg-body: #121212;
+  --bg-surface: #1A1A1A;
+  --bg-secondary: #2C2C2C;
+  --border-color: #333333;
+  --text-primary: #E0E0E0;
+  --text-secondary: #A0A0A0;
+  --toggle-bg: black;
+  --toggle-circle: #FFFFFF;
+  --toggle-icon: #000000;
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --icon-bg: #333333;
+  --icon-filter: brightness(0) invert(1);
+  --overlay-color: rgba(0, 0, 0, 0.7);
+  --input-focus-shadow: rgba(227, 30, 36, 0.25);
+  --bg-surface-glass: rgba(26, 26, 26, 0.70);
+  --card-border-glass: rgba(255, 255, 255, 0.08);
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --input-focus-shadow: rgba(227, 30, 36, 0.25);
+  --overlay-color: rgba(0, 0, 0, 0.75);
+}
+
+body {
+  background-color: var(--bg-body);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+main #corporate-sales-section {
+  padding-bottom: 80px;
+}
+main #corporate-sales-section .c-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 100px;
+}
+@media (max-width: 1200px) {
+  main #corporate-sales-section .c-container {
+    padding: 0 40px;
+  }
+}
+@media (max-width: 768px) {
+  main #corporate-sales-section .c-container {
+    padding: 0 20px;
+  }
+}
+main #corporate-sales-section .c-container .breadcrumb-nav {
+  display: flex;
+  gap: 10px;
+  font-size: 13px;
+  padding: 25px 0;
+  color: var(--text-secondary);
+}
+main #corporate-sales-section .c-container .breadcrumb-nav a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+main #corporate-sales-section .c-container .breadcrumb-nav a:hover {
+  color: var(--text-primary);
+}
+main #corporate-sales-section .c-container .breadcrumb-nav p {
+  color: var(--text-primary);
+  margin: 0;
+}
+main #corporate-sales-section .c-container .corporate-banner {
+  margin-bottom: 40px;
+  width: 100%;
+  border-radius: 24px;
+  overflow: hidden;
+}
+main #corporate-sales-section .c-container .corporate-banner img {
+  width: 100%;
+  max-height: 500px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  display: block;
+}
+main #corporate-sales-section .c-container .page-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: var(--text-primary);
+}
+@media (max-width: 768px) {
+  main #corporate-sales-section .c-container .page-title {
+    font-size: 24px;
+  }
+}
+main #corporate-sales-section .c-container .corporate-content {
+  color: var(--text-primary);
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 1100px;
+}
+main #corporate-sales-section .c-container .corporate-content p {
+  margin-bottom: 16px;
+}
+main #corporate-sales-section .c-container .corporate-content .corporate-list {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin-bottom: 24px;
+}
+main #corporate-sales-section .c-container .corporate-content .corporate-list li {
+  margin-bottom: 8px;
+}
+main #corporate-sales-section .c-container .corporate-content .corporate-list li .gift-card-link {
+  color: #e31e24;
+  text-decoration: none;
+}
+main #corporate-sales-section .c-container .corporate-content .contact-info {
+  margin-top: 50px;
+}
+main #corporate-sales-section .c-container .corporate-content .contact-info .contact-list {
+  margin: 0;
+  padding: 0;
+}
+main #corporate-sales-section .c-container .corporate-content .contact-info .contact-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-primary);
+  text-decoration: none;
+}
+main #corporate-sales-section .c-container .corporate-content .contact-info .contact-list li .phone-icon {
+  color: #e31e24;
+  font-size: 12px;
+}
+main #corporate-sales-section .c-container .corporate-content .contact-info .email-info {
+  display: flex;
+  align-items: center;
+  padding-bottom: 16px;
+  font-size: 13px;
+  gap: 10px;
+}
+main #corporate-sales-section .c-container .corporate-content .contact-info .email-info .email-icon {
+  color: var(--text-secondary);
+  font-size: 18px;
+}
+main #corporate-sales-section .c-container .corporate-content .contact-info .email-info a {
+  color: var(--text-primary);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}/*# sourceMappingURL=corporate.css.map */

@@ -1,0 +1,183 @@
+:root {
+  --bg-body: #FFFFFF;
+  --bg-surface: #FFFFFF;
+  --bg-surface-glass: rgba(255, 255, 255, 0.75);
+  --card-border-glass: rgba(255, 255, 255, 0.5);
+  --bg-secondary: #F5F5F5;
+  --border-color: #EEEEEE;
+  --shadow-color: rgba(0, 0, 0, 0.08);
+  --input-focus-shadow: rgba(227, 30, 36, 0.15);
+  --overlay-color: rgba(255, 255, 255, 0.1);
+  --text-primary: #222222;
+  --text-secondary: #888888;
+  --toggle-bg: #222222;
+  --toggle-circle: #FFFFFF;
+  --toggle-icon: #222222;
+  --shadow-color: rgba(0, 0, 0, 0.05);
+  --icon-bg: #EBEBEB;
+  --icon-filter: none;
+  --overlay-color: rgba(255, 255, 255, 0.1);
+  --input-focus-shadow: rgba(227, 30, 36, 0.15);
+}
+
+[data-theme=dark] {
+  --bg-body: #121212;
+  --bg-surface: #1A1A1A;
+  --bg-secondary: #2C2C2C;
+  --border-color: #333333;
+  --text-primary: #E0E0E0;
+  --text-secondary: #A0A0A0;
+  --toggle-bg: black;
+  --toggle-circle: #FFFFFF;
+  --toggle-icon: #000000;
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --icon-bg: #333333;
+  --icon-filter: brightness(0) invert(1);
+  --overlay-color: rgba(0, 0, 0, 0.7);
+  --input-focus-shadow: rgba(227, 30, 36, 0.25);
+  --bg-surface-glass: rgba(26, 26, 26, 0.70);
+  --card-border-glass: rgba(255, 255, 255, 0.08);
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --input-focus-shadow: rgba(227, 30, 36, 0.25);
+  --overlay-color: rgba(0, 0, 0, 0.75);
+}
+
+body {
+  background-color: var(--bg-body);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#installment-section {
+  padding-bottom: 80px;
+}
+#installment-section .installment-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 100px;
+}
+@media (max-width: 1200px) {
+  #installment-section .installment-container {
+    padding: 0 40px;
+  }
+}
+@media (max-width: 768px) {
+  #installment-section .installment-container {
+    padding: 0 20px;
+  }
+}
+#installment-section .installment-container .breadcrumb-nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  padding: 25px 0;
+  color: var(--text-secondary);
+}
+#installment-section .installment-container .breadcrumb-nav a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+#installment-section .installment-container .breadcrumb-nav a:hover {
+  color: var(--text-primary);
+}
+#installment-section .installment-container .breadcrumb-nav p {
+  color: var(--text-primary);
+  margin: 0;
+}
+#installment-section .installment-container .page-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: var(--text-primary);
+}
+#installment-section .installment-container .installment-card {
+  background-color: var(--bg-secondary);
+  border-radius: 32px;
+  padding: 50px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+}
+@media (max-width: 992px) {
+  #installment-section .installment-container .installment-card {
+    padding: 30px;
+    border-radius: 24px;
+  }
+}
+#installment-section .installment-container .installment-card .card-text-side {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+#installment-section .installment-container .installment-card .card-text-side .card-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 30px;
+}
+#installment-section .installment-container .installment-card .card-text-side .text-collapse-wrapper {
+  position: relative;
+  max-height: 280px;
+  overflow: hidden;
+  transition: max-height 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  margin-bottom: 10px;
+}
+#installment-section .installment-container .installment-card .card-text-side .read-more-btn {
+  align-self: flex-start;
+  background: transparent;
+  border: none;
+  color: red;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 10px 0;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  outline: none;
+}
+#installment-section .installment-container .installment-card .card-text-side .read-more-btn.less {
+  color: #e31e24;
+}
+#installment-section .installment-container .installment-card .card-text-side .rich-text-body {
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.8;
+}
+#installment-section .installment-container .installment-card .card-text-side .rich-text-body p {
+  margin-bottom: 15px;
+}
+#installment-section .installment-container .installment-card .card-text-side .rich-text-body strong,
+#installment-section .installment-container .installment-card .card-text-side .rich-text-body b {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+#installment-section .installment-container .installment-card .card-text-side .rich-text-body em,
+#installment-section .installment-container .installment-card .card-text-side .rich-text-body i {
+  font-style: italic;
+  opacity: 0.9;
+}
+#installment-section .installment-container .installment-card .card-text-side .rich-text-body ol,
+#installment-section .installment-container .installment-card .card-text-side .rich-text-body ul {
+  margin-bottom: 20px;
+  padding-left: 20px;
+}
+#installment-section .installment-container .installment-card .card-text-side .rich-text-body ol li,
+#installment-section .installment-container .installment-card .card-text-side .rich-text-body ul li {
+  margin-bottom: 5px;
+}
+#installment-section .installment-container .installment-card .card-text-side .rich-text-body.installment-plain-text {
+  white-space: pre-line;
+  word-break: break-word;
+}
+#installment-section .installment-container .installment-card .card-image-side {
+  height: 100%;
+  display: flex;
+  align-items: flex-start;
+}
+#installment-section .installment-container .installment-card .card-image-side img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}/*# sourceMappingURL=installment.css.map */

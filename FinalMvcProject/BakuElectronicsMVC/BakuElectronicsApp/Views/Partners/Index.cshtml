@@ -1,0 +1,110 @@
+﻿@model IReadOnlyList<PartnerUIVM>
+
+<main>
+    <section id="partner-section">
+        <div class="p-container">
+
+            <nav class="breadcrumb-nav mb-4">
+                <a asp-controller="Home" asp-action="Index">Ana səhifə</a>
+                <span>»</span>
+                <p>Partnyorlar</p>
+            </nav>
+
+            <h2 class="page-title">Partnyorlar</h2>
+
+            <div class="partners-grid row gx-4 gy-5 mt-5">
+
+                @if (Model is not null && Model.Any())
+                {
+                    foreach (var item in Model)
+                    {
+                        <div class="col-12 col-md-6 col-xl-3">
+                            <div class="partner-card h-100">
+                                <a class="partner-img-wrapper shadow-sm">
+                                    <img src="~/@item.Logo" alt="@item.Title" loading="lazy">
+                                </a>
+                                <div class="card-body d-flex flex-column flex-grow-1">
+                                    <div class="partner-info">
+                                        <h4 class="partner-title">@item.Title</h4>
+                                        <p class="partner-desc">@item.Description</p>
+                                    </div>
+                                    <div class="partner-action mt-auto pt-4">
+                                        <button class="btn btn-details w-100"
+                                                data-bs-toggle="modal"
+                                                data-bs-target="#partnerModal"
+                                                data-logo="@Url.Content($"~/{item.Logo}")"
+                                                data-title="@item.Title"
+                                                data-desc="@item.Description"
+                                                data-details="@item.Details">
+                                            Ətraflı məlumat
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                }
+                else
+                {
+                    <div class="col-12">
+                        <div class="text-center py-5 px-4 px-md-5">
+
+                            <div class="mb-4">
+                                <div class="d-inline-flex align-items-center justify-content-center rounded-circle"
+                                     style="
+                                                width: 96px;
+                                                height: 96px;
+                                                background-color: rgba(227, 30, 36, 0.10);
+                                                border: 1px solid rgba(227, 30, 36, 0.18);
+                                             ">
+                                    <i class="fa-solid fa-circle-exclamation text-danger fs-1"></i>
+                                </div>
+                            </div>
+
+                            <h2 class="h3 fw-bold mb-3" style="color: var(--text-primary);">
+                                Məzmun hələ əlavə edilməyib
+                            </h2>
+
+                            <p class="mb-4" style="color: var(--text-secondary);">
+                                Bu səhifə üçün məlumat hazırda sistemə daxil edilməyib.
+                                Məzmun əlavə edildikdən sonra burada göstəriləcək.
+                            </p>
+
+                            <div class="d-flex justify-content-center flex-wrap gap-2">
+                                <a asp-controller="Home" asp-action="Index" class="btn btn-danger px-4">
+                                    Ana səhifə
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+                }
+
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade custom-partner-modal" id="partnerModal" tabindex="-1" aria-labelledby="partnerModalLabel"
+         aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <button type="button" class="btn-close-custom" data-bs-dismiss="modal" aria-label="Close">
+                    <i class="fa-regular fa-circle-xmark"></i>
+                </button>
+
+                <div class="modal-body">
+                    <div class="modal-logo-wrapper text-center mx-auto shadow-sm">
+                        <img src="" id="modalPartnerLogo" alt="Partner Logo">
+                    </div>
+
+                    <div class="modal-text-content mt-4">
+                        <h3 class="modal-partner-title" id="modalPartnerTitle">Title</h3>
+                        <p class="modal-partner-desc" id="modalPartnerDesc">Desc</p>
+                        <div class="modal-partner-details mt-3" id="modalPartnerDetails">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>

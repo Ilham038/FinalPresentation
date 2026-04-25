@@ -1,0 +1,33 @@
+﻿@model IReadOnlyList<ProductCardVM>
+
+@if (Model is not null && Model.Any())
+{
+    <section id="pre-order-cards">
+        <div class="po-container">
+            <div class="cards-contnent">
+                @if (Model is not null && Model.Any())
+                {
+                    foreach (var item in Model)
+                    {
+                        <div class="card-item">
+                            <div class="left">
+                                <span class="title">@item.Name</span>
+                                <div class="text">
+                                    <p>Ətraflı baxmaq və sifariş etmək üçün keçid edin.</p>
+                                </div>
+                                <div class="button">
+                                    <a asp-controller="ProductDetail" asp-action="Index" asp-route-slug="@item.Slug">İndi al</a>
+                                </div>
+                            </div>
+                            <div class="right">
+                                <div class="r-img">
+                                    <img src="~/@item.MainImage" alt="@item.Name">
+                                </div>
+                            </div>
+                        </div>
+                    }
+                }
+            </div>
+        </div>
+    </section>
+}

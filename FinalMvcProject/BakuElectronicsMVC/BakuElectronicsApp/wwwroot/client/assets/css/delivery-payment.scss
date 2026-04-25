@@ -1,0 +1,188 @@
+@use "./partials/variables" as *;
+@use "./partials/theme" as *;
+
+#delivery-payment-section {
+    padding-bottom: 80px;
+
+    .dp-container {
+        max-width: 1440px;
+        margin: 0 auto;
+        padding: 0 100px;
+
+        @media (max-width: 1200px) {
+            padding: 0 40px;
+        }
+
+        @media (max-width: 768px) {
+            padding: 0 20px;
+        }
+
+        .breadcrumb-nav {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 13px;
+            padding: 25px 0;
+            color: var(--text-secondary);
+
+            a {
+                color: var(--text-secondary);
+                text-decoration: none;
+                transition: color 0.2s ease;
+
+                &:hover {
+                    color: var(--text-primary);
+                }
+            }
+
+            p {
+                color: var(--text-primary);
+                margin: 0;
+            }
+        }
+
+        .page-title {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 30px;
+            color: var(--text-primary);
+        }
+
+        .custom-tabs {
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 30px;
+            display: flex;
+            gap: 20px;
+
+            .nav-item {
+                margin-bottom: -1px;
+            }
+
+            .nav-link {
+                background: transparent;
+                border: none;
+                color: var(--text-secondary);
+                font-size: 15px;
+                font-weight: 700;
+                text-transform: uppercase;
+                padding: 12px 10px;
+                position: relative;
+                transition: color 0.3s ease;
+
+                &:hover {
+                    color: var(--text-primary);
+                }
+
+                &.active {
+                    color: var(--text-primary);
+
+                    &::after {
+                        content: '';
+                        position: absolute;
+                        bottom: 0;
+                        left: 0;
+                        width: 100%;
+                        height: 2px;
+                        background-color: $red-color;
+                        border-radius: 2px 2px 0 0;
+                    }
+                }
+            }
+        }
+
+        .dp-card {
+            background-color: var(--bg-secondary);
+            border-radius: 24px;
+            padding: 40px;
+            margin-bottom: 24px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+
+            @media (max-width: 992px) {
+                padding: 24px;
+                border-radius: 20px;
+            }
+
+            .text-side {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                height: 100%;
+
+                h2 {
+                    font-size: 24px;
+                    font-weight: 700;
+                    color: var(--text-primary);
+                    margin-bottom: 20px;
+                }
+
+                .rich-text-body {
+                    color: var(--text-secondary);
+                    font-size: 14px;
+                    line-height: 1.8;
+
+                    p {
+                        margin-bottom: 15px;
+                    }
+
+                    strong,
+                    b {
+                        color: var(--text-primary);
+                        font-weight: 700;
+                    }
+
+                    .link-underline {
+                        color: var(--text-primary);
+                        font-weight: 600;
+                        text-decoration: none;
+                        transition: color 0.2s;
+
+                    }
+                }
+
+                .text-collapse-wrapper {
+                    position: relative;
+                    max-height: 150px;
+                    overflow: hidden;
+                    transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+                    margin-bottom: 5px;
+                }
+
+                .read-more-btn {
+                    align-self: flex-start;
+                    background: transparent;
+                    border: none;
+                    color: $red-color;
+                    font-size: 14px;
+                    font-weight: 600;
+                    padding: 5px 0;
+                    cursor: pointer;
+                    transition: color 0.3s ease;
+                    outline: none;
+
+                    &:hover {
+                        filter: brightness(0.8);
+                    }
+
+                    &.less {
+                        color: $red-color;
+                    }
+                }
+            }
+
+            .img-side {
+                width: 100%;
+                height: 100%;
+                display: flex;
+                align-items: center;
+
+                img {
+                    width: 100%;
+                    height: auto;
+                    max-height: 300px;
+                    object-fit: cover;
+                    border-radius: 16px;
+                }
+            }
+        }
+    }
+}

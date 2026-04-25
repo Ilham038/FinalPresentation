@@ -1,0 +1,62 @@
+﻿@model DeliveryPaymentItemCreateVM
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h4 class="fw-bold mb-0">New Delivery & Payment Item</h4>
+    <a asp-area="Admin" asp-controller="DeliveryPayment" asp-action="Index" class="btn btn-outline-secondary">Back</a>
+</div>
+
+<div class="card shadow-sm border-0" style="border-radius:14px;">
+    <div class="card-body">
+        <form method="post" enctype="multipart/form-data">
+            @Html.AntiForgeryToken()
+
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <div class="mb-3">
+                <label asp-for="Title" class="form-label fw-semibold"></label>
+                <input asp-for="Title" class="form-control" />
+                <span asp-validation-for="Title" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Description" class="form-label fw-semibold"></label>
+                <textarea asp-for="Description" rows="8" class="form-control"></textarea>
+                <span asp-validation-for="Description" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Photo" class="form-label fw-semibold">Image</label>
+                <input asp-for="Photo" type="file" class="form-control" />
+                <span asp-validation-for="Photo" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Tab" class="form-label fw-semibold"></label>
+                <select asp-for="Tab" class="form-select" asp-items="Html.GetEnumSelectList<DeliveryPaymentTab>()"></select>
+                <span asp-validation-for="Tab" class="text-danger"></span>
+            </div>
+
+            <div class="form-check mb-2">
+                <input asp-for="IsImageLeft" class="form-check-input" />
+                <label asp-for="IsImageLeft" class="form-check-label">Image on left</label>
+            </div>
+
+            <div class="form-check mb-3">
+                <input asp-for="ShowReadMore" class="form-check-input" />
+                <label asp-for="ShowReadMore" class="form-check-label">Show read more button</label>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="LinkText" class="form-label fw-semibold"></label>
+                <input asp-for="LinkText" class="form-control" />
+            </div>
+
+            <div class="mb-4">
+                <label asp-for="LinkUrl" class="form-label fw-semibold"></label>
+                <input asp-for="LinkUrl" class="form-control" />
+            </div>
+
+            <button type="submit" class="btn btn-success">Create</button>
+        </form>
+    </div>
+</div>

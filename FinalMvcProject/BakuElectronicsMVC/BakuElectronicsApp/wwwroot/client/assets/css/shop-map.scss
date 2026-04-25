@@ -1,0 +1,151 @@
+@use "./partials/variables" as *;
+@use "./partials/theme" as *;
+
+main {
+    #shop-map-section {
+        padding-bottom: 80px;
+
+        .s-container {
+            max-width: 1440px;
+            margin: 0 auto;
+            padding: 0 100px;
+
+            @media (max-width: 1200px) {
+                padding: 0 40px;
+            }
+
+            @media (max-width: 768px) {
+                padding: 0 20px;
+            }
+
+            .breadcrumb-nav {
+                display: flex;
+                gap: 10px;
+                font-size: 13px;
+                padding: 25px 0;
+                color: var(--text-secondary);
+
+                a {
+                    color: var(--text-secondary);
+                    text-decoration: none;
+                    transition: color 0.2s ease;
+
+                    &:hover {
+                        color: var(--text-primary);
+                    }
+                }
+
+                p {
+                    color: var(--text-primary);
+                    margin: 0;
+                }
+            }
+
+            .shops-header {
+                .page-title {
+                    font-size: 32px;
+                    font-weight: 700;
+                    color: var(--text-primary);
+                    margin: 0;
+                }
+
+                .shops-controls {
+                    .custom-dropdown {
+                        position: relative;
+
+                        .custom-shop-select {
+                            background-color: var(--bg-secondary);
+                            color: var(--text-primary);
+                            border: none;
+                            border-radius: 40px;
+                            padding: 12px 24px;
+                            min-width: 160px;
+                            font-weight: 500;
+                            font-size: 15px;
+                            box-shadow: none;
+
+                            &::after {
+                                display: none;
+                            }
+
+                            .select-arrow {
+                                color: $red-color;
+                                font-size: 14px;
+                                margin-left: 20px;
+                                transition: transform 0.3s ease;
+                            }
+
+                            &.show .select-arrow {
+                                transform: rotate(180deg);
+                            }
+                        }
+
+                        .dropdown-menu {
+                            background-color: var(--bg-surface);
+                            border: 1px solid var(--border-color);
+                            border-radius: 16px;
+                            padding: 12px 0;
+                            margin-top: 8px !important;
+                            max-height: 300px;
+                            overflow-y: auto;
+
+                            .dropdown-item {
+                                color: var(--text-primary);
+                                padding: 10px 24px;
+                                font-size: 14px;
+                                transition: background-color 0.2s;
+
+                                &:hover,
+                                &.active {
+                                    background-color: var(--bg-secondary);
+                                    color: $red-color;
+                                    font-weight: 600;
+                                }
+                            }
+                        }
+                    }
+
+                    .map-action-btn {
+                        background-color: var(--bg-secondary);
+                        color: var(--text-primary);
+                        border: none;
+                        border-radius: 40px;
+                        padding: 12px 24px;
+                        font-weight: 500;
+                        font-size: 15px;
+                        text-decoration: none;
+                        transition: opacity 0.3s ease;
+
+                        &:hover {
+                            opacity: 0.8;
+                        }
+
+                        .btn-icon {
+                            color: var(--text-primary);
+                            font-size: 16px;
+                        }
+                    }
+                }
+            }
+
+            .shop-map-wrapper {
+                width: 100%;
+                height: 600px;
+                overflow: hidden; 
+                background-color: var(--bg-secondary); 
+                margin-top: 20px;
+                box-shadow: 0 4px 12px var(--shadow-color);
+
+                @media (max-width: 768px) {
+                    height: 400px;
+                }
+
+                iframe {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                }
+            }
+        }
+    }
+}

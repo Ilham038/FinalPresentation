@@ -1,0 +1,230 @@
+﻿@model ProfileEditVM
+
+<main class="profile-edit-page py-5">
+    <div class="profile-edit-container">
+        <div class="profile-edit-card">
+            <div class="profile-edit-header">
+                <div>
+                    <h3>Profili redaktə et</h3>
+                    <p>Ad və istifadəçi adını dəyişə bilərsiniz.</p>
+                </div>
+
+                <a asp-controller="Profile" asp-action="Index" class="back-btn">
+                    Geri
+                </a>
+            </div>
+
+            <form method="post" novalidate autocomplete="off" class="profile-edit-form">
+                @Html.AntiForgeryToken()
+
+                @if (!ViewData.ModelState.IsValid && ViewData.ModelState[string.Empty]?.Errors.Count > 0)
+                {
+                    <div class="profile-edit-alert">
+                        <i class="fa-solid fa-circle-exclamation"></i>
+                        <div asp-validation-summary="ModelOnly" class="mb-0"></div>
+                    </div>
+                }
+
+                <div class="form-group-custom">
+                    <label asp-for="FullName">Ad və Soyad</label>
+                    <input asp-for="FullName" class="form-control-custom" autocomplete="off" />
+                    <span asp-validation-for="FullName" class="validation-text"></span>
+                </div>
+
+                <div class="form-group-custom">
+                    <label asp-for="UserName">İstifadəçi adı</label>
+                    <input asp-for="UserName" class="form-control-custom" autocomplete="off" />
+                    <span asp-validation-for="UserName" class="validation-text"></span>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="save-btn">
+                        Yadda saxla
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</main>
+
+<style>
+    .profile-edit-page {
+        min-height: calc(100vh - 140px);
+    }
+
+    .profile-edit-container {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    .profile-edit-card {
+        background: var(--bg-surface);
+        border-radius: 22px;
+        padding: 28px;
+        border: 1px solid var(--border-color);
+        box-shadow: 0 12px 28px var(--shadow-color);
+    }
+
+    .profile-edit-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+        margin-bottom: 28px;
+        flex-wrap: wrap;
+    }
+
+        .profile-edit-header h3 {
+            margin: 0 0 6px;
+            font-size: 30px;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .profile-edit-header p {
+            margin: 0;
+            color: var(--text-secondary);
+            font-size: 15px;
+        }
+
+    .back-btn {
+        min-width: 110px;
+        height: 44px;
+        padding: 0 18px;
+        border-radius: 12px;
+        border: 1px solid var(--border-color);
+        background: var(--bg-surface);
+        color: var(--text-primary);
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 600;
+        transition: 0.3s ease;
+    }
+
+        .back-btn:hover {
+            background: #e31e24;
+            border-color: #e31e24;
+            color: #fff;
+        }
+
+    .profile-edit-form {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .profile-edit-alert {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 14px 16px;
+        border-radius: 14px;
+        background: #fdeaea;
+        color: #b42318;
+        border: 1px solid #f7caca;
+        margin-bottom: 4px;
+    }
+
+        .profile-edit-alert i {
+            margin-top: 3px;
+            flex-shrink: 0;
+        }
+
+    [data-theme="dark"] .profile-edit-alert {
+        background: rgba(180, 35, 24, 0.14);
+        color: #ff8a80;
+        border-color: rgba(255, 138, 128, 0.18);
+    }
+
+    .form-group-custom {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+        .form-group-custom label {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+    .form-control-custom {
+        width: 100%;
+        height: 52px;
+        padding: 0 16px;
+        border-radius: 14px;
+        border: 1px solid var(--border-color);
+        background: var(--bg-secondary);
+        color: var(--text-primary);
+        outline: none;
+        transition: border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+    }
+
+        .form-control-custom::placeholder {
+            color: var(--text-secondary);
+        }
+
+        .form-control-custom:focus {
+            border-color: #e31e24;
+            box-shadow: 0 0 0 4px var(--input-focus-shadow);
+            background: var(--bg-surface);
+        }
+
+    .validation-text {
+        font-size: 13px;
+        color: #dc3545;
+        min-height: 18px;
+    }
+
+    .form-actions {
+        display: flex;
+        justify-content: flex-start;
+        margin-top: 6px;
+    }
+
+    .save-btn {
+        min-width: 150px;
+        height: 48px;
+        padding: 0 22px;
+        border: none;
+        border-radius: 14px;
+        background: #e31e24;
+        color: #fff;
+        font-size: 15px;
+        font-weight: 600;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        transition: 0.3s ease;
+    }
+
+        .save-btn:hover {
+            background: #c81b20;
+        }
+
+    @@media (max-width: 576px) {
+        .profile-edit-card
+
+    {
+        padding: 18px;
+        border-radius: 18px;
+    }
+
+    .profile-edit-header h3 {
+        font-size: 24px;
+    }
+
+    .back-btn,
+    .save-btn {
+        width: 100%;
+    }
+
+    .form-actions {
+        justify-content: stretch;
+    }
+
+    }
+</style>

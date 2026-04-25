@@ -1,0 +1,37 @@
+﻿@model IReadOnlyList<SliderUIVM>
+
+@if (Model is not null && Model.Any())
+{
+    <section id="slider-section">
+        <div class="slider-container">
+
+            <button class="slider-nav-btn prev" id="sliderPrevBtn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="none" viewBox="0 0 29 29">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                          d="M12.629 21.627l-6.915-6.885 6.915-6.886M5.715 14.742h17.142"></path>
+                </svg>
+            </button>
+
+            <div class="slider-track" id="sliderTrack">
+
+                @foreach (var item in Model)
+                {
+                    <div class="slide-item">
+                        <a href="@(string.IsNullOrWhiteSpace(item.RedirectUrl) ? "#" : item.RedirectUrl)">
+                            <img src="~/@item.Img" alt="@(item.Title ?? "Slide")" draggable="false">
+                        </a>
+                    </div>
+                }
+
+            </div>
+
+            <button class="slider-nav-btn next" id="sliderNextBtn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="none" viewBox="0 0 29 29">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                          d="M16.371 7.373l6.915 6.885-6.915 6.886M23.285 14.258H6.143"></path>
+                </svg>
+            </button>
+
+        </div>
+    </section>
+}

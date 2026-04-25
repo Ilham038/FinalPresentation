@@ -1,0 +1,65 @@
+2026-03-23 23:14:00 [INF] Entered the Index page
+2026-03-23 23:14:00 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-23 23:14:00 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-23 23:14:00 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-23 23:14:00 [INF] HTTP GET / responded 200 in 784.4576 ms
+2026-03-23 23:14:00 [INF] HTTP GET /client/assets/css/corporate.css responded 304 in 2.4340 ms
+2026-03-23 23:14:00 [INF] HTTP GET /client/assets/css/shops.css responded 304 in 1.6756 ms
+2026-03-23 23:14:00 [INF] HTTP GET /common/css/bootstrap.min.css responded 304 in 2.4068 ms
+2026-03-23 23:14:00 [INF] HTTP GET /client/assets/css/partners.css responded 304 in 1.1565 ms
+2026-03-23 23:14:00 [INF] HTTP GET /client/assets/css/customerCard.css responded 304 in 0.7451 ms
+2026-03-23 23:14:00 [INF] HTTP GET /client/assets/css/style.css responded 304 in 2.4067 ms
+2026-03-23 23:14:00 [INF] HTTP GET /client/assets/css/guarantee.css responded 304 in 1.2562 ms
+2026-03-23 23:14:00 [INF] HTTP GET /client/assets/css/byr-protection.css responded 304 in 1.7093 ms
+2026-03-23 23:14:00 [INF] HTTP GET /client/assets/css/campaigns.css responded 304 in 2.4672 ms
+2026-03-23 23:14:00 [INF] HTTP GET /client/assets/css/shop-map.css responded 304 in 1.7619 ms
+2026-03-23 23:14:00 [INF] HTTP GET /client/assets/css/news.css responded 304 in 0.1315 ms
+2026-03-23 23:14:00 [INF] HTTP GET /client/assets/css/about.css responded 304 in 0.0998 ms
+2026-03-23 23:14:00 [INF] HTTP GET /client/assets/css/installment.css responded 304 in 0.1060 ms
+2026-03-23 23:14:00 [INF] HTTP GET /client/assets/css/delivery-payment.css responded 304 in 0.1647 ms
+2026-03-23 23:14:00 [INF] HTTP GET /client/assets/css/basket.css responded 304 in 0.1564 ms
+2026-03-23 23:14:00 [INF] HTTP GET /client/assets/css/wish.css responded 304 in 0.1212 ms
+2026-03-23 23:14:00 [INF] HTTP GET /client/assets/css/news-detail.css responded 304 in 0.1337 ms
+2026-03-23 23:14:00 [INF] HTTP GET /client/assets/css/product-details.css responded 304 in 0.1630 ms
+2026-03-23 23:14:00 [INF] HTTP GET /client/assets/css/product-pages.css responded 304 in 0.1657 ms
+2026-03-23 23:14:00 [INF] HTTP GET /common/logo/baku-electronics-logo_QJeQcxF.svg responded 304 in 0.1537 ms
+2026-03-23 23:14:00 [INF] HTTP GET /uploads/sliders/192dbbbb-21cf-4f86-b2f2-2d09302a70d8-iphone-air-923x520.jpg responded 304 in 0.2627 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/sliders/55a15f7f-3707-4e62-ba1a-3b57d778207a-dark-flash-923x520.jpg responded 304 in 0.1979 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/sliders/42084065-7248-4f8b-9802-4d557358f8df-Samsung_Galaxy_Buds4_pro.jfif responded 304 in 0.2690 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/sliders/0d130d9d-a44a-415c-a32e-c04d921b47cb-whatsapp-channel-923x520.jpg responded 304 in 0.2692 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/products/bd4b89e5-3a62-4a7e-a44f-3f094a914524-32-43-S5K_h_a2e522af-5948-4208-b4b9-99129afee4d2_800x.webp responded 304 in 0.2313 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/infocards/abf13137-f0d8-4a0f-9ec0-df5b2aca2b3f-arxayin-al.svg responded 304 in 0.1334 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/campaigns/f0c27e84-3b40-4cb3-85d1-3ac9d416706a-923-x-5201 outlet.png responded 304 in 0.1574 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/campaigns/d9d936e1-05a9-4623-814f-c35b1c93ea18-ss-orucluq-923x520_1.jpg responded 304 in 0.1649 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/campaigns/3977d2d4-728d-4578-b999-7077413298f4-923_x_5201asus.jpg responded 304 in 0.1367 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/infocards/cf57106a-d0fd-430a-95ec-20fc47151463-endirimli-qiymeti-6ay.svg responded 304 in 0.1618 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/infocards/e704a41f-ac6a-4fa3-867d-7b8ab62af038-suretli-catdirilma.svg responded 304 in 0.1033 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/infocards/51d7ee5d-ca71-44f6-83db-d796377c5611-odenis-rahatligi.svg responded 304 in 0.1738 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/sliders/113c9341-2aca-49d8-a391-9d538720d31a-DellNoutbuk-923_x_520.jpg responded 304 in 0.3791 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/products/2de02322-f112-4d8e-95c8-a9ba4799d38d-68217-xiaomi-redmi-note-14-4g-global-1_mUpyiiJ.jpg responded 304 in 0.1246 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/products/22aa7156-0625-4c45-90fa-7f8488d6b32f-beko-bdfn26430x-5.webp responded 304 in 0.1392 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/products/2339c364-040b-4424-9655-c915b051fb05-8d2879a3-aefa-4b85-9d10-53018a6ad7e2_size1920_cropCenter.webp responded 304 in 0.1171 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/youtube/1fdc66f3-acfc-4ed6-bc3a-c11f79d91ab9-TV_Samsung_OLED_S95F.jpg responded 304 in 0.2089 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/youtube/b9fb36d4-6f2d-4f68-bd23-d11dba0f3e6d-Soyuducu_Samsung_Bespoke_AI.jpg responded 304 in 0.2537 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/youtube/4467209b-a9a1-40b8-98ea-da44646e55d9-Notbuk_Asus_ROG_STRIX_G16.jpg responded 304 in 0.2191 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/products/84bf2baa-0e00-4384-a229-8904655fd4f8-khiaomi-redmi-pad-7-8gb256gb-3.webp responded 200 in 18.2789 ms
+2026-03-23 23:14:01 [INF] HTTP GET /client/assets/images/blogs/televizorlar-2026.png responded 304 in 0.2174 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/brands/269bb205-2427-4b7d-9895-bccbca9ec152-TTEC.jpg responded 304 in 0.1678 ms
+2026-03-23 23:14:01 [INF] HTTP GET /client/assets/images/blogs/ipad-modelleri-ve-qiymetleri.png responded 304 in 0.1695 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/brands/58397432-fd6c-4749-a824-21ac7b15e615-Sony.jpg responded 304 in 0.1553 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/brands/f92d04ce-4452-4b96-999f-0bee460dbf28-midea.jpg responded 304 in 0.0981 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/brands/489842e8-14e6-4c5f-ac61-38f82269f6c2-Samsung-Symbol.png responded 304 in 0.1162 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/brands/baacd69d-68a9-40a8-b616-b21785d25d57-Moulinex.jpg responded 304 in 0.1426 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/brands/dbc58499-6781-4127-a076-f44c32ad5bd0-Karcher-Logo.png responded 304 in 0.1349 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/brands/8cdd6c9b-00bf-4541-8ad2-c9b4cc488913-delonghi.jpg responded 304 in 0.1378 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/brands/39f22995-df88-4df0-96fe-789db8565a3d-bosch.jpg responded 304 in 0.1019 ms
+2026-03-23 23:14:01 [INF] HTTP GET /uploads/brands/b3a115fe-270a-4c93-a11e-d260c7dea538-apple.jpg responded 304 in 0.1074 ms
+2026-03-23 23:14:01 [INF] HTTP GET /client/assets/js/script.js responded 304 in 0.1646 ms
+2026-03-23 23:14:01 [INF] HTTP GET /common/js/bootstrap.bundle.min.js responded 304 in 0.1585 ms
+2026-03-23 23:14:01 [INF] HTTP GET /client/assets/js/partners.js responded 304 in 0.1494 ms
+2026-03-23 23:14:01 [INF] HTTP GET /client/assets/js/product-detail.js responded 304 in 0.1899 ms
+2026-03-23 23:14:11 [INF] HTTP GET /Shops responded 200 in 74.9659 ms
+2026-03-23 23:14:18 [INF] HTTP GET /Shops responded 200 in 23.3095 ms
+2026-03-23 23:14:22 [INF] HTTP GET /ShopMap/Index/8 responded 200 in 24.6337 ms
+2026-03-23 23:14:28 [INF] HTTP GET /ShopMap responded 200 in 12.7421 ms
+2026-03-23 23:14:30 [INF] HTTP GET /ShopMap responded 200 in 8.6593 ms

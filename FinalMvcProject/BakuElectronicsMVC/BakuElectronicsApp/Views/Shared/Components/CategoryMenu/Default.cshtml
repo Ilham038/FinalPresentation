@@ -1,0 +1,53 @@
+﻿@model IReadOnlyList<CategoryUIVM>
+
+<nav class="mega-menu" id="megaMenu">
+    <div class="mega-menu-container" id="megaMenuContainer">
+        <ul class="menu-sidebar">
+            @if (Model is not null && Model.Any())
+            {
+                for (int i = 0; i < Model.Count; i++)
+                {
+                    var category = Model[i];
+                    <li class="menu-item @(i == 0 ? "active" : "")" data-target="cat-@category.Id">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <span>@category.Name</span>
+                    </li>
+                }
+            }
+        </ul>
+
+        <div class="menu-content">
+            @if (Model is not null && Model.Any())
+            {
+                for (int i = 0; i < Model.Count; i++)
+                {
+                    var category = Model[i];
+                    <div class="content-panel @(i == 0 ? "active" : "")" id="cat-@category.Id">
+                        <div class="links-wrapper">
+                            <div class="link-column">
+                                <h4>@category.Name</h4>
+
+                                @if (category.SubCategories is not null && category.SubCategories.Any())
+                                {
+                                    foreach (var subCategory in category.SubCategories)
+                                    {
+                                        <a asp-controller="ProductPage"
+                                           asp-action="Index"
+                                           asp-route-categoryId="@category.Id"
+                                           asp-route-subCategoryId="@subCategory.Id">
+                                            @subCategory.Name
+                                        </a>
+                                    }
+                                }
+                                else
+                                {
+                                    <span class="text-muted">Alt kateqoriya tapılmadı</span>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                }
+            }
+        </div>
+    </div>
+</nav>

@@ -1,0 +1,63 @@
+﻿@model BuyerProtectionUIVM
+
+<main>
+    <section id="buyer-protection-section">
+        <div class="bp-container">
+
+            <nav class="breadcrumb-nav">
+                <a asp-controller="Home" asp-action="Index">Ana səhifə</a>
+                <span>»</span>
+                <p>Arxayın al</p>
+            </nav>
+
+            @if (!string.IsNullOrWhiteSpace(Model?.Title))
+            {
+                <div class="page-banner">
+                    <img src="~/@Model.BannerImage" alt="@Model.Title">
+                </div>
+
+                <h1 class="page-title">@Model.Title</h1>
+
+                <div class="rich-text-body" style="white-space: pre-line;">
+                    @Model.ContentHtml
+                </div>
+            }
+            else
+            {
+                <div class="py-4 py-md-5">
+                    <div class="text-center py-5 px-4 px-md-5">
+
+                        <div class="mb-4">
+                            <div class="d-inline-flex align-items-center justify-content-center rounded-circle"
+                                 style="
+                                            width: 96px;
+                                            height: 96px;
+                                            background-color: rgba(227, 30, 36, 0.10);
+                                            border: 1px solid rgba(227, 30, 36, 0.18);
+                                         ">
+                                <i class="fa-solid fa-circle-exclamation text-danger fs-1"></i>
+                            </div>
+                        </div>
+
+                        <h1 class="h3 fw-bold mb-3" style="color: var(--text-primary);">
+                            Məzmun hələ əlavə edilməyib
+                        </h1>
+
+                        <p class="mb-4" style="color: var(--text-secondary);">
+                            Bu səhifə üçün məlumat hazırda sistemə daxil edilməyib.
+                            Məzmun əlavə edildikdən sonra burada göstəriləcək.
+                        </p>
+
+                        <div class="d-flex justify-content-center flex-wrap gap-2">
+                            <a asp-controller="Home" asp-action="Index" class="btn btn-danger px-4">
+                                Ana səhifə
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            }
+
+        </div>
+    </section>
+</main>

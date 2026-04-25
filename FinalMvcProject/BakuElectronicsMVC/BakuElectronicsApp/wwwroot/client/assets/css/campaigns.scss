@@ -1,0 +1,148 @@
+@use "./partials/variables" as *;
+@use "./partials/theme" as *;
+
+main {
+    #campaigns-section {
+        padding-bottom: 80px;
+
+        .c-container {
+            max-width: 1440px;
+            margin: 0 auto;
+            padding: 0 100px;
+
+            @media (max-width: 1200px) {
+                padding: 0 40px;
+            }
+
+            @media (max-width: 768px) {
+                padding: 0 20px;
+            }
+
+            .breadcrumb-nav {
+                display: flex;
+                gap: 10px;
+                font-size: 13px;
+                padding: 25px 0;
+                color: var(--text-secondary);
+
+                a {
+                    color: var(--text-secondary);
+                    text-decoration: none;
+                    transition: color 0.2s ease;
+
+                    &:hover {
+                        color: var(--text-primary);
+                    }
+                }
+
+                p {
+                    color: var(--text-primary);
+                    margin: 0;
+                }
+            }
+
+            .page-title {
+                font-size: 28px;
+                font-weight: 700;
+                margin-bottom: 70px;
+                color: var(--text-primary);
+            }
+
+            .campaigns-grid {
+                width: 100%;
+                margin: 0 auto;
+
+                .campaign-card {
+                    display: flex;
+                    flex-direction: column;
+                    text-decoration: none;
+                    transition: transform 0.3s ease, opacity 0.3s ease;
+
+                    .card-img-wrapper {
+                        position: relative;
+                        margin-bottom: 20px;
+                        border-radius: 32px;
+                        overflow: hidden;
+
+                        .card-img {
+                            width: 100%;
+                            aspect-ratio: 16 / 9;
+
+                            img {
+                                width: 100%;
+                                height: 100%;
+                                object-fit: cover;
+                                transition: transform 0.5s ease-in-out;
+
+                                &:hover {
+                                    transform: scale(1.05);
+                                }
+                            }
+                        }
+
+                        .card-date {
+                            position: absolute;
+                            top: 24px;
+                            left: 24px;
+                            background-color: rgba(34, 34, 34, 0.9);
+                            backdrop-filter: blur(5px);
+                            border-radius: 40px;
+                            padding: 12px 24px;
+                            display: flex;
+                            gap: 16px;
+                            align-items: center;
+                            z-index: 2;
+
+                            @media (max-width: $mobile) {
+                                top: 16px;
+                                left: 16px;
+                                padding: 8px 16px;
+                                gap: 12px;
+                            }
+
+                            .date-item {
+                                display: flex;
+                                align-items: baseline;
+                                gap: 4px;
+                                color: #FFFFFF;
+
+                                .value {
+                                    font-size: 22px;
+                                    font-weight: 700;
+                                    line-height: 1;
+
+                                    @media (max-width: $mobile) {
+                                        font-size: 16px;
+                                    }
+                                }
+
+                                .label {
+                                    font-size: 13px;
+                                    font-weight: 500;
+                                    text-transform: lowercase;
+
+                                    @media (max-width: $mobile) {
+                                        font-size: 11px;
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    .card-title {
+                        font-size: 22px;
+                        font-weight: 700;
+                        line-height: 1.4;
+                        color: var(--text-primary);
+                        margin: 0;
+                        transition: color 0.3s ease;
+
+                        @media (max-width: $mobile) {
+                            font-size: 18px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

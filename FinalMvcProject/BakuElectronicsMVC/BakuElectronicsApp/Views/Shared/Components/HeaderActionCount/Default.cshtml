@@ -1,0 +1,72 @@
+﻿@model HeaderActionCountVM
+
+<div class="nav-actions">
+    <a asp-controller="Basket" asp-action="Index" class="action-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="25" viewBox="0 0 26 25" fill="none">
+            <path d="M3.62061 3.38533L5.78727 3.76033L6.7904 15.7114C6.87061 16.6874 7.68623 17.4364 8.6654 17.4332H20.0289C20.9633 17.4353 21.756 16.7478 21.8883 15.8228L22.8769 8.99158C22.9873 8.22804 22.4571 7.51971 21.6946 7.40929C21.6279 7.39991 6.13519 7.39471 6.13519 7.39471" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M15.4702 11.2446H18.3588" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M8.20924 21.0443C8.52279 21.0443 8.77591 21.2984 8.77591 21.6109C8.77591 21.9245 8.52279 22.1786 8.20924 22.1786C7.8957 22.1786 7.64258 21.9245 7.64258 21.6109C7.64258 21.2984 7.8957 21.0443 8.20924 21.0443Z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M19.9602 21.0443C20.2738 21.0443 20.5279 21.2984 20.5279 21.6109C20.5279 21.9245 20.2738 22.1786 19.9602 22.1786C19.6467 22.1786 19.3936 21.9245 19.3936 21.6109C19.3936 21.2984 19.6467 21.0443 19.9602 21.0443Z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+        <span class="basket-count">@Model.BasketCount</span>
+    </a>
+
+    <a asp-controller="Wishlist" asp-action="Index" class="action-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="25" viewBox="0 0 26 25" fill="none">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M3.8942 12.0816C2.77649 8.59201 4.08274 4.60347 7.74628 3.42326C9.67336 2.80138 11.8004 3.16805 13.4025 4.37326C14.9182 3.20138 17.1234 2.80555 19.0484 3.42326C22.7119 4.60347 24.0265 8.59201 22.9098 12.0816C21.1702 17.6128 13.4025 21.8733 13.4025 21.8733C13.4025 21.8733 5.69211 17.6774 3.8942 12.0816Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M17.5688 6.97917C18.6834 7.33959 19.4709 8.33438 19.5657 9.50209" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+        <span class="wishlist-count">@Model.WishlistCount</span>
+    </a>
+
+    <div class="user-account-wrapper">
+        @if (SignInManager.IsSignedIn(User))
+        {
+            var currentUser = await UserManager.GetUserAsync(User);
+
+            <a href="javascript:void(0)" class="action-icon logged-in">
+                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="20" viewBox="0 0 15 20" fill="none">
+                    <path d="M1 16.9231C1 13.6519 3.65185 11 6.92308 11H8.07692C11.3481 11 14 13.6519 14 16.9231C14 18.0701 13.0701 19 11.9231 19H3.07692C1.92987 19 1 18.0701 1 16.9231Z"
+                          stroke="currentColor" stroke-width="2"></path>
+                    <rect x="4" y="1" width="7" height="7" rx="3.5" stroke="currentColor" stroke-width="2"></rect>
+                </svg>
+            </a>
+
+            <div class="user-dropdown-menu">
+                <div class="user-info">
+                    <span class="fullname">@currentUser?.FullName</span>
+                    <span class="email">@currentUser?.Email</span>
+                </div>
+                <ul>
+                    <li>
+                        <a asp-controller="Order" asp-action="Index">
+                            <i class="fa-solid fa-bag-shopping"></i> Sifarişlərim
+                        </a>
+                    </li>
+                    <li>
+                        <a asp-controller="Profile" asp-action="Index">
+                            <i class="fa-regular fa-user"></i>
+                            Profilim
+                        </a>
+                    </li>
+                    <li class="logout-li">
+                        <a asp-controller="Account" asp-action="Logout">
+                            <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                            Çıxış et
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        }
+        else
+        {
+            <a asp-controller="Account" asp-action="Login" class="action-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="20" viewBox="0 0 15 20" fill="none">
+                    <path d="M1 16.9231C1 13.6519 3.65185 11 6.92308 11H8.07692C11.3481 11 14 13.6519 14 16.9231C14 18.0701 13.0701 19 11.9231 19H3.07692C1.92987 19 1 18.0701 1 16.9231Z"
+                          stroke="currentColor" stroke-width="2"></path>
+                    <rect x="4" y="1" width="7" height="7" rx="3.5" stroke="currentColor" stroke-width="2"></rect>
+                </svg>
+            </a>
+        }
+    </div>
+</div>

@@ -1,0 +1,126 @@
+﻿@model ShopsPageVM
+
+<main>
+    <section id="shops-section">
+        <div class="s-container">
+
+            <nav class="breadcrumb-nav">
+                <a asp-controller="Home" asp-action="Index">Ana səhifə</a>
+                <span>»</span>
+                <p>Mağazalar</p>
+            </nav>
+
+            <div class="shops-header d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-5">
+                <h1 class="page-title mb-3 mb-md-0">Mağazalar</h1>
+
+                <div class="shops-controls d-flex gap-3 align-items-center">
+
+                    <div class="dropdown custom-dropdown">
+                        <button class="btn dropdown-toggle custom-shop-select d-flex align-items-center justify-content-between"
+                                type="button" id="regionDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                            <span id="selectedRegionText">
+                                @(Model.Regions.FirstOrDefault(x => x.Value == Model.SelectedRegion)?.Label ?? "Hamısı")
+                            </span>
+                            <i class="fa-solid fa-chevron-down select-arrow"></i>
+                        </button>
+
+                        <ul class="dropdown-menu shadow-sm" aria-labelledby="regionDropdown">
+                            @foreach (var region in Model.Regions)
+                            {
+                                <li>
+                                    <a class="dropdown-item @(region.Value == Model.SelectedRegion ? "active" : "")"
+                                       asp-controller="Shops"
+                                       asp-action="Index"
+                                       asp-route-region="@(region.Value == "all" ? null : region.Value)"
+                                       data-value="@region.Value">
+                                        @region.Label
+                                    </a>
+                                </li>
+                            }
+                        </ul>
+                    </div>
+
+                    <a asp-controller="ShopMap" asp-action="Index" asp-route-region="@(Model.SelectedRegion == "all" ? null : Model.SelectedRegion)"
+                       class="btn map-action-btn d-flex align-items-center gap-2">
+                        <i class="fa-solid fa-location-dot btn-icon"></i>
+                        Xəritədə bax
+                    </a>
+                </div>
+            </div>
+
+            <div class="shops-grid row g-4">
+
+                @if (Model.Shops is not null && Model.Shops.Any())
+                {
+                    foreach (var item in Model.Shops)
+                    {
+                        <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12">
+                            <div class="shop-card">
+                                <div class="card-top">
+                                    <i class="fa-solid fa-location-dot pin-icon"></i>
+                                    <a asp-controller="ShopMap"
+                                       asp-action="Index"
+                                       asp-route-id="@item.Id"
+                                       class="map-link">
+                                        Xəritədə bax
+                                    </a>
+                                </div>
+                                <h4 class="shop-title">@item.Name</h4>
+                                <div class="shop-details">
+                                    <div class="detail-group">
+                                        <p class="label">Ünvan:</p>
+                                        <span class="value">@item.Address</span>
+                                    </div>
+                                    <div class="detail-group">
+                                        <p class="label">Telefon:</p>
+                                        <span class="value">@item.PhoneNumber</span>
+                                    </div>
+                                    <div class="detail-group">
+                                        <p class="label">İş saatı:</p>
+                                        <span class="value">@item.WorkingHours</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                }
+                else
+                {
+                    <div class="col-12">
+                        <div class="text-center py-5 px-4 px-md-5">
+
+                            <div class="mb-4">
+                                <div class="d-inline-flex align-items-center justify-content-center rounded-circle"
+                                     style="
+                                                width: 96px;
+                                                height: 96px;
+                                                background-color: rgba(227, 30, 36, 0.10);
+                                                border: 1px solid rgba(227, 30, 36, 0.18);
+                                             ">
+                                    <i class="fa-solid fa-circle-exclamation text-danger fs-1"></i>
+                                </div>
+                            </div>
+
+                            <h2 class="h3 fw-bold mb-3" style="color: var(--text-primary);">
+                                Məzmun hələ əlavə edilməyib
+                            </h2>
+
+                            <p class="mb-4" style="color: var(--text-secondary);">
+                                Bu səhifə üçün məlumat hazırda sistemə daxil edilməyib.
+                                Məzmun əlavə edildikdən sonra burada göstəriləcək.
+                            </p>
+
+                            <div class="d-flex justify-content-center flex-wrap gap-2">
+                                <a asp-controller="Home" asp-action="Index" class="btn btn-danger px-4">
+                                    Ana səhifə
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+                }
+
+            </div>
+        </div>
+    </section>
+</main>

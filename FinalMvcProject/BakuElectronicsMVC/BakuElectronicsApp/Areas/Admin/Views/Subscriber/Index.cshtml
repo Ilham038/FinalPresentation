@@ -1,0 +1,58 @@
+﻿@model IReadOnlyList<SubscriberVM>
+
+@Html.AntiForgeryToken()
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h4 class="fw-bold mb-0">Subscribers</h4>
+
+    <a asp-area="Admin" asp-controller="Subscriber" asp-action="SendMail" class="btn btn-success">
+        <i class="fa-solid fa-paper-plane me-2"></i> Send Email
+    </a>
+</div>
+
+@if (TempData["SubscriberMailSuccess"] is not null)
+{
+    <div class="alert alert-success">@TempData["SubscriberMailSuccess"]</div>
+}
+
+<div class="card shadow-sm border-0" style="border-radius:14px;">
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table align-middle mb-0">
+                <thead>
+                    <tr class="text-secondary">
+                        <th>Email</th>
+                        <th>Created Date</th>
+                        <th style="width:220px;">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model is not null && Model.Any())
+                    {
+                        foreach (var item in Model)
+                        {
+                            <tr id="subscriber-row-@item.Id">
+                                <td class="fw-semibold">@item.Email</td>
+                                <td>@item.CreateDate.ToString("dd.MM.yyyy HH:mm")</td>
+                                <td>
+                                    <a asp-area="Admin" asp-controller="Subscriber" asp-action="Detail" asp-route-id="@item.Id" class="btn btn-sm btn-outline-primary me-1">
+                                        Detail
+                                    </a>
+                                    <button type="button" class="btn btn-sm btn-outline-danger js-subscriber-delete" data-id="@item.Id">
+                                        Delete
+                                    </button>
+                                </td>
+                            </tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr id="subscriber-empty-row">
+                            <td colspan="3" class="text-center text-muted py-4">No subscribers found.</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

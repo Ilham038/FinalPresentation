@@ -1,0 +1,148 @@
+:root {
+  --bg-body: #FFFFFF;
+  --bg-surface: #FFFFFF;
+  --bg-surface-glass: rgba(255, 255, 255, 0.75);
+  --card-border-glass: rgba(255, 255, 255, 0.5);
+  --bg-secondary: #F5F5F5;
+  --border-color: #EEEEEE;
+  --shadow-color: rgba(0, 0, 0, 0.08);
+  --input-focus-shadow: rgba(227, 30, 36, 0.15);
+  --overlay-color: rgba(255, 255, 255, 0.1);
+  --text-primary: #222222;
+  --text-secondary: #888888;
+  --toggle-bg: #222222;
+  --toggle-circle: #FFFFFF;
+  --toggle-icon: #222222;
+  --shadow-color: rgba(0, 0, 0, 0.05);
+  --icon-bg: #EBEBEB;
+  --icon-filter: none;
+  --overlay-color: rgba(255, 255, 255, 0.1);
+  --input-focus-shadow: rgba(227, 30, 36, 0.15);
+}
+
+[data-theme=dark] {
+  --bg-body: #121212;
+  --bg-surface: #1A1A1A;
+  --bg-secondary: #2C2C2C;
+  --border-color: #333333;
+  --text-primary: #E0E0E0;
+  --text-secondary: #A0A0A0;
+  --toggle-bg: black;
+  --toggle-circle: #FFFFFF;
+  --toggle-icon: #000000;
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --icon-bg: #333333;
+  --icon-filter: brightness(0) invert(1);
+  --overlay-color: rgba(0, 0, 0, 0.7);
+  --input-focus-shadow: rgba(227, 30, 36, 0.25);
+  --bg-surface-glass: rgba(26, 26, 26, 0.70);
+  --card-border-glass: rgba(255, 255, 255, 0.08);
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --input-focus-shadow: rgba(227, 30, 36, 0.25);
+  --overlay-color: rgba(0, 0, 0, 0.75);
+}
+
+body {
+  background-color: var(--bg-body);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#buyer-protection-section {
+  padding-bottom: 80px;
+}
+#buyer-protection-section .bp-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 100px;
+}
+@media (max-width: 1200px) {
+  #buyer-protection-section .bp-container {
+    padding: 0 40px;
+  }
+}
+@media (max-width: 768px) {
+  #buyer-protection-section .bp-container {
+    padding: 0 20px;
+  }
+}
+#buyer-protection-section .bp-container .breadcrumb-nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  padding: 25px 0;
+  color: var(--text-secondary);
+}
+#buyer-protection-section .bp-container .breadcrumb-nav a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+#buyer-protection-section .bp-container .breadcrumb-nav a:hover {
+  color: var(--text-primary);
+}
+#buyer-protection-section .bp-container .breadcrumb-nav p {
+  color: var(--text-primary);
+  margin: 0;
+}
+#buyer-protection-section .bp-container .page-banner {
+  width: 100%;
+  margin-bottom: 40px;
+  border-radius: 24px;
+  overflow: hidden;
+}
+#buyer-protection-section .bp-container .page-banner img {
+  width: 100%;
+  height: auto;
+  display: block;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+#buyer-protection-section .bp-container .page-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: var(--text-primary);
+}
+@media (max-width: 768px) {
+  #buyer-protection-section .bp-container .page-title {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+}
+#buyer-protection-section .bp-container .rich-text-body {
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.8;
+}
+#buyer-protection-section .bp-container .rich-text-body p {
+  margin-bottom: 20px;
+}
+#buyer-protection-section .bp-container .rich-text-body strong,
+#buyer-protection-section .bp-container .rich-text-body b {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+#buyer-protection-section .bp-container .rich-text-body ul,
+#buyer-protection-section .bp-container .rich-text-body ol {
+  margin-bottom: 20px;
+  padding-left: 20px;
+}
+#buyer-protection-section .bp-container .rich-text-body ul li,
+#buyer-protection-section .bp-container .rich-text-body ol li {
+  margin-bottom: 10px;
+}
+#buyer-protection-section .bp-container .rich-text-body ul {
+  list-style-type: disc;
+}
+#buyer-protection-section .bp-container .rich-text-body ol {
+  list-style-type: decimal;
+}
+#buyer-protection-section .bp-container .rich-text-body img {
+  max-width: 100% !important;
+  height: auto !important;
+  border-radius: 12px;
+  display: block;
+  margin: 20px 0;
+}/*# sourceMappingURL=byr-protection.css.map */

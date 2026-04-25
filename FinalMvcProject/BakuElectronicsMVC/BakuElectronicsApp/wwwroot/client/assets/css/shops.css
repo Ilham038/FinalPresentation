@@ -1,0 +1,209 @@
+:root {
+  --bg-body: #FFFFFF;
+  --bg-surface: #FFFFFF;
+  --bg-surface-glass: rgba(255, 255, 255, 0.75);
+  --card-border-glass: rgba(255, 255, 255, 0.5);
+  --bg-secondary: #F5F5F5;
+  --border-color: #EEEEEE;
+  --shadow-color: rgba(0, 0, 0, 0.08);
+  --input-focus-shadow: rgba(227, 30, 36, 0.15);
+  --overlay-color: rgba(255, 255, 255, 0.1);
+  --text-primary: #222222;
+  --text-secondary: #888888;
+  --toggle-bg: #222222;
+  --toggle-circle: #FFFFFF;
+  --toggle-icon: #222222;
+  --shadow-color: rgba(0, 0, 0, 0.05);
+  --icon-bg: #EBEBEB;
+  --icon-filter: none;
+  --overlay-color: rgba(255, 255, 255, 0.1);
+  --input-focus-shadow: rgba(227, 30, 36, 0.15);
+}
+
+[data-theme=dark] {
+  --bg-body: #121212;
+  --bg-surface: #1A1A1A;
+  --bg-secondary: #2C2C2C;
+  --border-color: #333333;
+  --text-primary: #E0E0E0;
+  --text-secondary: #A0A0A0;
+  --toggle-bg: black;
+  --toggle-circle: #FFFFFF;
+  --toggle-icon: #000000;
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --icon-bg: #333333;
+  --icon-filter: brightness(0) invert(1);
+  --overlay-color: rgba(0, 0, 0, 0.7);
+  --input-focus-shadow: rgba(227, 30, 36, 0.25);
+  --bg-surface-glass: rgba(26, 26, 26, 0.70);
+  --card-border-glass: rgba(255, 255, 255, 0.08);
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --input-focus-shadow: rgba(227, 30, 36, 0.25);
+  --overlay-color: rgba(0, 0, 0, 0.75);
+}
+
+body {
+  background-color: var(--bg-body);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+main #shops-section {
+  padding-bottom: 80px;
+}
+main #shops-section .s-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 100px;
+}
+@media (max-width: 1200px) {
+  main #shops-section .s-container {
+    padding: 0 40px;
+  }
+}
+@media (max-width: 768px) {
+  main #shops-section .s-container {
+    padding: 0 20px;
+  }
+}
+main #shops-section .s-container .breadcrumb-nav {
+  display: flex;
+  gap: 10px;
+  font-size: 13px;
+  padding: 25px 0;
+  color: var(--text-secondary);
+}
+main #shops-section .s-container .breadcrumb-nav a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+main #shops-section .s-container .breadcrumb-nav a:hover {
+  color: var(--text-primary);
+}
+main #shops-section .s-container .breadcrumb-nav p {
+  color: var(--text-primary);
+  margin: 0;
+}
+main #shops-section .s-container .shops-header .page-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+}
+main #shops-section .s-container .shops-header .shops-controls .custom-dropdown {
+  position: relative;
+}
+main #shops-section .s-container .shops-header .shops-controls .custom-dropdown .custom-shop-select {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border: none;
+  border-radius: 40px;
+  padding: 12px 24px;
+  min-width: 160px;
+  font-weight: 500;
+  font-size: 15px;
+  box-shadow: none;
+}
+main #shops-section .s-container .shops-header .shops-controls .custom-dropdown .custom-shop-select::after {
+  display: none;
+}
+main #shops-section .s-container .shops-header .shops-controls .custom-dropdown .custom-shop-select .select-arrow {
+  color: #e31e24;
+  font-size: 14px;
+  margin-left: 20px;
+  transition: transform 0.3s ease;
+}
+main #shops-section .s-container .shops-header .shops-controls .custom-dropdown .custom-shop-select.show .select-arrow {
+  transform: rotate(180deg);
+}
+main #shops-section .s-container .shops-header .shops-controls .custom-dropdown .dropdown-menu {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 12px 0;
+  margin-top: 8px !important;
+  max-height: 300px;
+  overflow-y: auto;
+}
+main #shops-section .s-container .shops-header .shops-controls .custom-dropdown .dropdown-menu .dropdown-item {
+  color: var(--text-primary);
+  padding: 10px 24px;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+main #shops-section .s-container .shops-header .shops-controls .custom-dropdown .dropdown-menu .dropdown-item:hover, main #shops-section .s-container .shops-header .shops-controls .custom-dropdown .dropdown-menu .dropdown-item.active {
+  background-color: var(--bg-secondary);
+  color: #e31e24;
+  font-weight: 600;
+}
+main #shops-section .s-container .shops-header .shops-controls .map-action-btn {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border: none;
+  border-radius: 40px;
+  padding: 12px 24px;
+  font-weight: 500;
+  font-size: 15px;
+}
+main #shops-section .s-container .shops-header .shops-controls .map-action-btn .btn-icon {
+  color: #e31e24;
+  font-size: 12px;
+}
+main #shops-section .s-container .shops-grid {
+  margin-top: 10px;
+}
+main #shops-section .s-container .shops-grid .shop-card {
+  background-color: var(--bg-secondary);
+  border-radius: 24px;
+  padding: 40px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+main #shops-section .s-container .shops-grid .shop-card .card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+main #shops-section .s-container .shops-grid .shop-card .card-top .pin-icon {
+  color: #e31e24;
+  font-size: 32px;
+}
+main #shops-section .s-container .shops-grid .shop-card .card-top .map-link {
+  color: #4ab3f4;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  margin-top: 5px;
+  transition: opacity 0.3s ease;
+}
+main #shops-section .s-container .shops-grid .shop-card .shop-title {
+  font-size: 34px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 32px;
+  line-height: 1.2;
+}
+main #shops-section .s-container .shops-grid .shop-card .shop-details {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+main #shops-section .s-container .shops-grid .shop-card .shop-details .detail-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+main #shops-section .s-container .shops-grid .shop-card .shop-details .detail-group .label {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+}
+main #shops-section .s-container .shops-grid .shop-card .shop-details .detail-group .value {
+  font-size: 15px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}/*# sourceMappingURL=shops.css.map */

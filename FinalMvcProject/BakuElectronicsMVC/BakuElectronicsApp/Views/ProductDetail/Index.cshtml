@@ -1,0 +1,311 @@
+﻿@model ProductDetailVM
+
+@Html.AntiForgeryToken()
+
+<div class="product-details-container">
+    <nav class="breadcrumb-nav mb-4">
+        <a asp-controller="Home" asp-action="Index">Ana səhifə</a>
+        <span>»</span>
+        <a asp-controller="ProductPage" asp-action="Index" asp-route-categoryId="@Model.CategoryId">@Model.CategoryName</a>
+        <span>»</span>
+        <a asp-controller="ProductPage" asp-action="Index" asp-route-categoryId="@Model.CategoryId" asp-route-subCategoryId="@Model.SubCategoryId">
+            @Model.SubCategoryName
+        </a>
+        <span>»</span>
+        <span class="active-page">@Model.Name</span>
+    </nav>
+
+    <div class="row gx-5">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+            <div class="product-gallery">
+                <div class="gallery-badges">
+                    @if (Model.DiscountAmount > 0)
+                    {
+                        <span class="badge-discount">- @Model.DiscountAmount.ToString("0.##") ₼</span>
+                    }
+                </div>
+
+                <div class="main-image-wrapper">
+                    <img src="~/@Model.MainImage" alt="@Model.Name" id="mainProductImage">
+                </div>
+
+                <div class="thumbnails-track">
+                    @if (Model.Images is not null && Model.Images.Any())
+                    {
+                        for (int i = 0; i < Model.Images.Count; i++)
+                        {
+                            var image = Model.Images[i];
+                            <div class="thumb-item @(i == 0 ? "active" : "")" onclick="changeMainImage(this, '/@image.ImagePath')">
+                                <img src="~/@image.ImagePath" alt="@Model.Name">
+                            </div>
+                        }
+                    }
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="product-info-panel">
+                <div class="d-flex align-items-center justify-content-between mb-3 position-relative">
+                    <div class="rating-review-block" id="reviewTrigger">
+                        <div class="rating text-warning"><i class="fa-solid fa-star"></i> @Model.Rating</div>
+                        <div class="reviews text-secondary">
+                            <i class="fa-regular fa-comment-dots"></i> @Model.ReviewCount rəy
+                        </div>
+                    </div>
+
+                    <div class="mini-review-dropdown" id="reviewDropdown">
+                        <h6 class="fw-bold mb-3 border-bottom pb-2">Son Rəylər</h6>
+                        <div class="review-list-wrapper">
+                            @if (Model.Reviews is not null && Model.Reviews.Any())
+                            {
+                                foreach (var review in Model.Reviews.Take(5))
+                                {
+                                    <div class="review-item mb-2">
+                                        <div class="text-warning small">
+                                            @for (int i = 0; i < review.Rating; i++)
+                                            {
+                                                <i class="fa-solid fa-star"></i>
+                                            }
+                                        </div>
+                                        <span class="fw-bold small">@review.UserFullName</span>
+                                        <p class="text-secondary small mb-0">@review.Comment</p>
+                                    </div>
+                                }
+                            }
+                            else
+                            {
+                                <p class="text-muted small mb-0">Hələ rəy yoxdur.</p>
+                            }
+                        </div>
+                    </div>
+                </div>
+
+                <h1 class="product-title mb-4">@Model.Name</h1>
+
+                <div class="price-block mb-4">
+                    @if (Model.OldPrice.HasValue)
+                    {
+                        <div class="old-price">@Model.OldPrice.Value.ToString("0.##") ₼</div>
+                    }
+                    <div class="current-price">@Model.Price.ToString("0.##") ₼</div>
+                </div>
+
+                <div class="action-buttons d-flex gap-3 mb-5">
+                    @if (Model.StockQuantity > 0)
+                    {
+                        <button class="btn-add-cart flex-grow-1 js-add-basket" data-product-id="@Model.Id">
+                            <i class="fa-solid fa-cart-shopping me-2"></i> Səbətə əlavə et
+                        </button>
+                    }
+                    else
+                    {
+                        <button class="btn-add-cart flex-grow-1" type="button" disabled>
+                            <i class="fa-solid fa-ban"></i>
+                            <span>Stokda məhsul yoxdur</span>
+                        </button>
+                    }
+
+                    <button class="btn-favorite add-to-fav-btn js-toggle-wishlist @(Model.IsInWishlist ? "active" : "")" data-product-id="@Model.Id" title="Seçilmişlərə əlavə et">
+                        <i class="fa-@(Model.IsInWishlist ? "solid" : "regular") fa-heart"></i>
+                    </button>
+                </div>
+
+                <div class="features-section">
+                    <h3 class="section-title mb-4">Məhsulun xüsusiyyətləri</h3>
+
+                    <div class="text-collapse-wrapper specs-collapse mb-2">
+                        <div class="features-list">
+                            @if (Model.Specifications is not null && Model.Specifications.Any())
+                            {
+                                foreach (var spec in Model.Specifications)
+                                {
+                                    <div class="feature-item">
+                                        <span class="feat-name">@spec.Name:</span>
+                                        <span class="feat-val fw-medium">@spec.Value</span>
+                                    </div>
+                                }
+                            }
+                        </div>
+                    </div>
+
+                    <button type="button" class="read-more-btn bg-transparent border-0 p-0 d-flex align-items-center">
+                        <span class="btn-text">Daha çox oxu</span>
+                        <i class="fa-solid fa-chevron-down ms-2" style="font-size: 12px;"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-5 edit-style">
+        <h3 class="mb-4">Rəylər</h3>
+
+        @if (User.Identity?.IsAuthenticated == true)
+        {
+            @if (TempData["ReviewSuccess"] is not null)
+            {
+                <div class="alert alert-success">@TempData["ReviewSuccess"]</div>
+            }
+
+            @if (TempData["ReviewError"] is not null)
+            {
+                <div class="alert alert-danger">@TempData["ReviewError"]</div>
+            }
+
+            <form asp-controller="ProductReview" asp-action="Create" method="post" class="mb-5">
+                @Html.AntiForgeryToken()
+                <input type="hidden" name="ProductId" value="@Model.Id" />
+                <input type="hidden" name="slug" value="@Model.Slug" />
+
+                <div class="row">
+                    <div class="col-md-3 mb-3">
+                        <label class="form-label">Rating</label>
+                        <select name="Rating" class="form-select" required>
+                            <option value="">Seçin</option>
+                            <option value="5">5</option>
+                            <option value="4">4</option>
+                            <option value="3">3</option>
+                            <option value="2">2</option>
+                            <option value="1">1</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-9 mb-3">
+                        <label class="form-label">Şərh</label>
+                        <textarea name="Comment" class="form-control" rows="3" required></textarea>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-danger">Rəy göndər</button>
+            </form>
+        }
+
+        @if (Model.Reviews is not null && Model.Reviews.Any())
+        {
+            foreach (var review in Model.Reviews)
+            {
+                <div class="border rounded p-3 mb-3">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <strong>@review.UserFullName</strong>
+                        <small class="text-muted">@review.CreateDate.ToString("dd.MM.yyyy")</small>
+                    </div>
+
+                    <div class="text-warning mb-2">
+                        @for (int i = 0; i < review.Rating; i++)
+                        {
+                            <i class="fa-solid fa-star"></i>
+                        }
+                    </div>
+
+                    <p class="mb-0">@review.Comment</p>
+                </div>
+            }
+        }
+        else
+        {
+            <p class="text-muted p-text">Bu məhsul üçün hələ rəy yoxdur.</p>
+        }
+    </div>
+</div>
+
+<style>
+    .product-details-container .edit-style .p-text {
+        color: var(--text-primary) !important;
+    }
+
+    .product-details-container .features-section .text-collapse-wrapper {
+        overflow: hidden;
+        max-height: 230px;
+        transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+        .product-details-container .features-section .text-collapse-wrapper.expanded {
+            overflow: hidden;
+        }
+
+        .product-details-container .features-section .text-collapse-wrapper.no-toggle {
+            max-height: none !important;
+            overflow: visible;
+        }
+
+    .product-details-container .features-section .features-list {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .product-details-container .features-section .feature-item {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 16px;
+        padding-bottom: 12px;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+        .product-details-container .features-section .feature-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+    .product-details-container .features-section .feat-name {
+        flex: 0 0 42%;
+        color: var(--text-secondary);
+        font-weight: 500;
+        line-height: 1.6;
+    }
+
+    .product-details-container .features-section .feat-val {
+        flex: 1;
+        color: var(--text-primary);
+        text-align: right;
+        line-height: 1.6;
+        word-break: break-word;
+    }
+
+    .product-details-container .features-section .read-more-btn {
+        margin-top: 14px;
+        color: #e31e24 !important;
+        font-weight: 700;
+        font-size: 14px;
+        cursor: pointer;
+        transition: color 0.3s ease, opacity 0.3s ease;
+    }
+
+        .product-details-container .features-section .read-more-btn:hover {
+            color: #c81b20 !important;
+        }
+
+        .product-details-container .features-section .read-more-btn.hidden {
+            display: none !important;
+        }
+
+        .product-details-container .features-section .read-more-btn i {
+            transition: transform 0.3s ease;
+        }
+
+        .product-details-container .features-section .read-more-btn.less i {
+            transform: rotate(180deg);
+        }
+
+    @@media (max-width: 576px) {
+        .product-details-container .features-section .text-collapse-wrapper
+
+    {
+        max-height: 260px;
+    }
+
+    .product-details-container .features-section .feature-item {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .product-details-container .features-section .feat-name,
+    .product-details-container .features-section .feat-val {
+        flex: unset;
+        text-align: left;
+    }
+
+    }
+</style>

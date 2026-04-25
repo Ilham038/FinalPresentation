@@ -1,0 +1,434 @@
+﻿@model PaginatedResponse<ProductCardVM>
+
+@{
+    var filter = ViewBag.Filter as ProductFilterVM ?? new ProductFilterVM();
+}
+
+@Html.AntiForgeryToken()
+
+<section id="catalog-page" class="py-5">
+    <div class="catalog-container">
+        <nav class="breadcrumb-nav mb-5">
+            <a asp-controller="Home" asp-action="Index">Ana səhifə</a>
+            <span>»</span>
+            <span class="active-page">Məhsullar</span>
+        </nav>
+
+        <div class="catalog-header mb-5">
+            <div class="header-left">
+                <h1 class="page-title">Məhsullar</h1>
+                <span class="product-count text-secondary">@Model.TotalCount Məhsul</span>
+            </div>
+
+            <div class="header-right">
+                <button class="btn-mobile-filter d-lg-none" id="mobileFilterBtn">
+                    <i class="fa-solid fa-sliders me-2"></i> Filterlər
+                </button>
+            </div>
+        </div>
+
+        <div class="row gx-5">
+            <div class="col-lg-3">
+                <aside class="filter-sidebar" id="filterSidebar">
+                    <div class="sidebar-header d-lg-none">
+                        <h5 class="m-0 fw-bold">Filterlər</h5>
+                        <button class="btn-close-filter" id="closeFilterBtn">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                    </div>
+
+                    <div class="filter-box">
+                        <h6 class="filter-title">Kateqoriyalar</h6>
+                        <ul class="filter-list list-unstyled">
+                            @if (filter.Categories is not null && filter.Categories.Any())
+                            {
+                                foreach (var category in filter.Categories)
+                                {
+                                    <li class="mb-2">
+                                        <a asp-action="Index"
+                                           asp-route-categoryId="@category.Id"
+                                           class="@(filter.CategoryId == category.Id && filter.SubCategoryId is null ? "active" : "")">
+                                            @category.Name
+                                        </a>
+
+                                        @if (category.SubCategories is not null && category.SubCategories.Any())
+                                        {
+                                            <ul class="list-unstyled ms-3 mt-2">
+                                                @foreach (var subCategory in category.SubCategories)
+                                                {
+                                                    <li class="mb-1">
+                                                        <a asp-action="Index"
+                                                           asp-route-categoryId="@category.Id"
+                                                           asp-route-subCategoryId="@subCategory.Id"
+                                                           class="@(filter.SubCategoryId == subCategory.Id ? "active" : "")">
+                                                            @subCategory.Name
+                                                        </a>
+                                                    </li>
+                                                }
+                                            </ul>
+                                        }
+                                    </li>
+                                }
+                            }
+                        </ul>
+                    </div>
+
+                    <form method="get">
+                        <input type="hidden" name="CategoryId" value="@filter.CategoryId" />
+                        <input type="hidden" name="SubCategoryId" value="@filter.SubCategoryId" />
+                        <input type="hidden" name="Sort" value="@filter.Sort" />
+
+                        <div class="filter-box border-0 pb-0">
+                            <h6 class="filter-title">Qiymət (₼)</h6>
+                            <div class="price-inputs">
+                                <input type="number" name="MinPrice" placeholder="Min" min="0" value="@filter.MinPrice">
+                                <span class="divider">-</span>
+                                <input type="number" name="MaxPrice" placeholder="Max" min="0" value="@filter.MaxPrice">
+                            </div>
+                            <button class="btn-apply-price w-100 mt-3" type="submit">Tətbiq et</button>
+                        </div>
+                    </form>
+                </aside>
+            </div>
+
+            <div class="col-lg-9 pt-3 pt-lg-0">
+
+                <div class="mobile-sorting d-md-none mb-4">
+                    <form method="get">
+                        <input type="hidden" name="CategoryId" value="@filter.CategoryId" />
+                        <input type="hidden" name="SubCategoryId" value="@filter.SubCategoryId" />
+                        <input type="hidden" name="MinPrice" value="@filter.MinPrice" />
+                        <input type="hidden" name="MaxPrice" value="@filter.MaxPrice" />
+
+                        <select class="form-select custom-select" name="Sort" onchange="this.form.submit()">
+                            @if (filter.Sort == "discount")
+                            {
+                                <option value="new">Yeni</option>
+                                <option value="discount" selected>Endirim</option>
+                                <option value="price-asc">Ucuzdan bahaya</option>
+                                <option value="price-desc">Bahadan ucuza</option>
+                            }
+                            else if (filter.Sort == "price-asc")
+                            {
+                                <option value="new">Yeni</option>
+                                <option value="discount">Endirim</option>
+                                <option value="price-asc" selected>Ucuzdan bahaya</option>
+                                <option value="price-desc">Bahadan ucuza</option>
+                            }
+                            else if (filter.Sort == "price-desc")
+                            {
+                                <option value="new">Yeni</option>
+                                <option value="discount">Endirim</option>
+                                <option value="price-asc">Ucuzdan bahaya</option>
+                                <option value="price-desc" selected>Bahadan ucuza</option>
+                            }
+                            else
+                            {
+                                <option value="new" selected>Yeni</option>
+                                <option value="discount">Endirim</option>
+                                <option value="price-asc">Ucuzdan bahaya</option>
+                                <option value="price-desc">Bahadan ucuza</option>
+                            }
+                        </select>
+                    </form>
+                </div>
+
+                <div class="sorting-options d-none d-md-flex mb-4 flex-wrap gap-2">
+                    <a asp-action="Index"
+                       asp-route-CategoryId="@filter.CategoryId"
+                       asp-route-SubCategoryId="@filter.SubCategoryId"
+                       asp-route-MinPrice="@filter.MinPrice"
+                       asp-route-MaxPrice="@filter.MaxPrice"
+                       asp-route-Sort="new"
+                       class="sort-btn @(filter.Sort == "new" || string.IsNullOrWhiteSpace(filter.Sort) ? "active" : "")">
+                        Yeni
+                    </a>
+
+                    <a asp-action="Index"
+                       asp-route-CategoryId="@filter.CategoryId"
+                       asp-route-SubCategoryId="@filter.SubCategoryId"
+                       asp-route-MinPrice="@filter.MinPrice"
+                       asp-route-MaxPrice="@filter.MaxPrice"
+                       asp-route-Sort="discount"
+                       class="sort-btn @(filter.Sort == "discount" ? "active" : "")">
+                        Endirim
+                    </a>
+
+                    <a asp-action="Index"
+                       asp-route-CategoryId="@filter.CategoryId"
+                       asp-route-SubCategoryId="@filter.SubCategoryId"
+                       asp-route-MinPrice="@filter.MinPrice"
+                       asp-route-MaxPrice="@filter.MaxPrice"
+                       asp-route-Sort="price-asc"
+                       class="sort-btn @(filter.Sort == "price-asc" ? "active" : "")">
+                        Ucuzdan bahaya
+                    </a>
+
+                    <a asp-action="Index"
+                       asp-route-CategoryId="@filter.CategoryId"
+                       asp-route-SubCategoryId="@filter.SubCategoryId"
+                       asp-route-MinPrice="@filter.MinPrice"
+                       asp-route-MaxPrice="@filter.MaxPrice"
+                       asp-route-Sort="price-desc"
+                       class="sort-btn @(filter.Sort == "price-desc" ? "active" : "")">
+                        Bahadan ucuza
+                    </a>
+                </div>
+
+                <div class="catalog-products-grid mb-5">
+                    @if (Model.Items is not null && Model.Items.Any())
+                    {
+                        foreach (var item in Model.Items)
+                        {
+                            <div class="item-card">
+                                <div class="card-media">
+                                    @if (item.DiscountAmount > 0)
+                                    {
+                                        <div class="discount-label">- @item.DiscountAmount.ToString("0.##") ₼</div>
+                                    }
+
+                                    <a asp-controller="ProductDetail" asp-action="Index" asp-route-slug="@item.Slug" class="image-link">
+                                        <img src="~/@item.MainImage" alt="@item.Name" draggable="false">
+                                    </a>
+                                </div>
+
+                                <div class="card-info">
+                                    <div class="rating-row">
+                                        <span class="star-rating"><i class="fa-solid fa-star"></i> @item.Rating</span>
+                                        <span class="comment-count"><i class="fa-solid fa-comment-dots"></i> @item.ReviewCount rəy</span>
+                                    </div>
+
+                                    <a asp-controller="ProductDetail" asp-action="Index" asp-route-slug="@item.Slug" class="product-title">
+                                        @item.Name
+                                    </a>
+                                </div>
+
+                                <div class="card-footer">
+                                    <div class="price-container">
+                                        <div class="cash-price">
+                                            @if (item.OldPrice.HasValue)
+                                            {
+                                                <span class="old-price">@item.OldPrice.Value.ToString("0.##") ₼</span>
+                                            }
+                                            <span class="new-price">@item.Price.ToString("0.##") ₼</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="button-group">
+
+                                        @if (item.StockQuantity > 0)
+                                        {
+                                            <button class="add-to-cart-btn js-add-basket" data-product-id="@item.Id">
+                                                <i class="fa-solid fa-cart-shopping"></i>
+                                                <span>Səbətə əlavə et</span>
+                                            </button>
+                                        }
+                                        else
+                                        {
+                                            <button class="add-to-cart-btn out-of-stock-btn" type="button" disabled>
+                                                <i class="fa-solid fa-ban"></i>
+                                                <span>Stokda məhsul yoxdur</span>
+                                            </button>
+                                        }
+
+                                        <button class="add-to-fav-btn js-toggle-wishlist @(item.IsInWishlist ? "active" : "")" data-product-id="@item.Id">
+                                            <i class="fa-@(item.IsInWishlist ? "solid" : "regular") fa-heart"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        }
+                    }
+                    else
+                    {
+                        <div class="w-100 text-center py-5">
+                            <h4 class="mb-3">Məhsul tapılmadı</h4>
+                            <p class="text-muted">Filterləri dəyişib yenidən yoxlayın.</p>
+                        </div>
+                    }
+                </div>
+
+                @if (Model.TotalPages > 1)
+                {
+                    <nav aria-label="Page navigation" class="mb-5">
+                        <ul class="pagination justify-content-center custom-pagination">
+                            <li class="page-item @(Model.HasPrevious ? "" : "disabled")">
+                                <a class="page-link"
+                                   asp-action="Index"
+                                   asp-route-Page="@(Model.CurrentPage - 1)"
+                                   asp-route-CategoryId="@filter.CategoryId"
+                                   asp-route-SubCategoryId="@filter.SubCategoryId"
+                                   asp-route-MinPrice="@filter.MinPrice"
+                                   asp-route-MaxPrice="@filter.MaxPrice"
+                                   asp-route-Sort="@filter.Sort">
+                                    <i class="fa-solid fa-chevron-left"></i>
+                                </a>
+                            </li>
+
+                            @for (int i = 1; i <= Model.TotalPages; i++)
+                            {
+                                <li class="page-item @(i == Model.CurrentPage ? "active" : "")">
+                                    <a class="page-link"
+                                       asp-action="Index"
+                                       asp-route-Page="@i"
+                                       asp-route-CategoryId="@filter.CategoryId"
+                                       asp-route-SubCategoryId="@filter.SubCategoryId"
+                                       asp-route-MinPrice="@filter.MinPrice"
+                                       asp-route-MaxPrice="@filter.MaxPrice"
+                                       asp-route-Sort="@filter.Sort">
+                                        @i
+                                    </a>
+                                </li>
+                            }
+
+                            <li class="page-item @(Model.HasNext ? "" : "disabled")">
+                                <a class="page-link"
+                                   asp-action="Index"
+                                   asp-route-Page="@(Model.CurrentPage + 1)"
+                                   asp-route-CategoryId="@filter.CategoryId"
+                                   asp-route-SubCategoryId="@filter.SubCategoryId"
+                                   asp-route-MinPrice="@filter.MinPrice"
+                                   asp-route-MaxPrice="@filter.MaxPrice"
+                                   asp-route-Sort="@filter.Sort">
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                }
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    #catalog-page .catalog-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    #catalog-page .header-right {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+    }
+
+    #catalog-page .sorting-options {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    #catalog-page .sort-btn {
+        border: 0;
+        background: transparent;
+        color: #262626;
+        font-weight: 500;
+        text-decoration: none;
+        padding-bottom: 4px;
+        border-bottom: 2px solid transparent;
+        transition: .2s ease;
+    }
+
+        #catalog-page .sort-btn.active {
+            color: #111;
+            border-color: #ef3b3b;
+        }
+
+    #catalog-page .filter-sidebar {
+        padding: 28px;
+        border-radius: 28px;
+        background: #f8f8f8;
+    }
+
+    #catalog-page .filter-box {
+        border-bottom: 1px solid #e7e7e7;
+        padding-bottom: 24px;
+        margin-bottom: 24px;
+    }
+
+    #catalog-page .filter-title {
+        font-size: 30px;
+        font-weight: 700;
+        margin-bottom: 24px;
+    }
+
+    #catalog-page .filter-list li {
+        margin-bottom: 14px;
+    }
+
+    #catalog-page .filter-list a {
+        text-decoration: none;
+        color: #666;
+        font-size: 18px;
+        transition: .2s ease;
+    }
+
+        #catalog-page .filter-list a.active {
+            color: #ef3b3b;
+            font-weight: 600;
+        }
+
+    #catalog-page .filter-list .list-unstyled {
+        margin-top: 12px !important;
+        margin-left: 20px !important;
+    }
+
+    #catalog-page .price-inputs {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+        #catalog-page .price-inputs input {
+            width: 100%;
+            height: 54px;
+            border: 1px solid #ececec;
+            border-radius: 14px;
+            padding: 0 16px;
+            background: #fff;
+        }
+
+    #catalog-page .btn-apply-price {
+        height: 52px;
+        border: 0;
+        border-radius: 14px;
+        background: #fff;
+        font-weight: 600;
+    }
+
+    [data-theme="dark"] #catalog-page .filter-sidebar {
+        background: #1c1c1c;
+    }
+
+    [data-theme="dark"] #catalog-page .filter-list a {
+        color: #c7c7c7;
+    }
+
+    [data-theme="dark"] #catalog-page .filter-list a.active {
+        color: #ff5b5b;
+    }
+
+    [data-theme="dark"] #catalog-page .sort-btn {
+        color: #d8d8d8;
+    }
+
+    [data-theme="dark"] #catalog-page .sort-btn.active {
+        color: #fff;
+        border-color: #ff5b5b;
+    }
+
+    @@media (max-width: 991.98px){
+        #catalog-page .catalog-header {
+            align-items: stretch;
+        }
+
+        #catalog-page .header-right {
+            width: 100%;
+            justify-content: space-between;
+        }
+    }
+</style>

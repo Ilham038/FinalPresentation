@@ -1,0 +1,43 @@
+﻿@model YoutubeReviewDetailVM
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h4 class="fw-bold mb-0">Youtube Review Detail</h4>
+    <a asp-area="Admin"
+       asp-controller="YoutubeReview"
+       asp-action="Index"
+       class="btn btn-secondary">
+        Back
+    </a>
+</div>
+
+<div class="card shadow-sm border-0" style="border-radius:14px;">
+    <div class="card-body">
+
+        <div class="d-flex align-items-center gap-3 mb-4">
+            <img src="~/@Model.ThumbnailPath"
+                 style="width:220px;height:120px;object-fit:cover;border-radius:10px;" />
+
+            <div>
+                <h5 class="fw-bold mb-1">@Model.Title</h5>
+                <div class="text-muted small">
+                    Created: @Model.CreateDate.ToString("dd.MM.yyyy HH:mm")
+                </div>
+
+                <div class="text-muted small mt-2">Youtube Video</div>
+            </div>
+        </div>
+
+        <div class="mt-4">
+            @if (!string.IsNullOrWhiteSpace(Model.VideoUrl))
+            {
+                <div class="ratio ratio-16x9">
+                    <iframe src="@Model.VideoUrl"
+                            allow="autoplay; encrypted-media"
+                            allowfullscreen>
+                    </iframe>
+                </div>
+            }
+        </div>
+
+    </div>
+</div>

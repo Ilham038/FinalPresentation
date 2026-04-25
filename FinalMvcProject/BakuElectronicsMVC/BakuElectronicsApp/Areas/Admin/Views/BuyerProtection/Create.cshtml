@@ -1,0 +1,36 @@
+﻿@model BuyerProtectionCreateVM
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h4 class="fw-bold mb-0">Create Buyer Protection</h4>
+    <a asp-area="Admin" asp-controller="BuyerProtection" asp-action="Index" class="btn btn-secondary">Back</a>
+</div>
+
+<div class="card shadow-sm border-0" style="border-radius:14px;">
+    <div class="card-body">
+        <form method="post" enctype="multipart/form-data">
+            @Html.AntiForgeryToken()
+
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <div class="mb-3">
+                <label asp-for="Photo" class="form-label fw-semibold">Banner Image</label>
+                <input asp-for="Photo" type="file" class="form-control" accept="image/*" />
+                <span asp-validation-for="Photo" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Title" class="form-label fw-semibold">Title</label>
+                <input asp-for="Title" class="form-control" />
+                <span asp-validation-for="Title" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="ContentHtml" class="form-label fw-semibold">Content</label>
+                <textarea asp-for="ContentHtml" class="form-control" rows="20"></textarea>
+                <span asp-validation-for="ContentHtml" class="text-danger"></span>
+            </div>
+
+            <button class="btn btn-success" type="submit">Save</button>
+        </form>
+    </div>
+</div>

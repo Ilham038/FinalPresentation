@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baku Electronics</title>
+    <link rel="icon" href="../common/logo/baku-electronics-logo_QJeQcxF.svg" type="png/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="../common/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/login.css">
+</head>
+
+<body>
+
+    <nav class="auth-navbar">
+        <div class="container">
+            <a href="index.html" class="home-link">
+                Ana səhifə
+            </a>
+        </div>
+    </nav>
+
+    <main class="auth-wrapper">
+
+        <img src="./assets/images/reg-log pic.png" alt="Background" class="auth-bg-image">
+
+        <div class="auth-overlay"></div>
+
+        <div class="auth-container">
+            <div class="auth-card">
+
+                <div class="auth-header">
+                    <h2>Daxil ol</h2>
+                    <p>Hesabınıza daxil olaraq davam edin</p>
+                </div>
+
+                <form action="/login" method="POST" id="loginForm" class="auth-form">
+
+                    <div class="form-group">
+                        <input type="email" id="email" class="form-control" placeholder=" " required>
+                        <label for="email">E-poçt ünvanı</label>
+                        <i class="fa-regular fa-envelope input-icon"></i>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="password" id="password" class="form-control" placeholder=" " required>
+                        <label for="password">Şifrə</label>
+                        <i class="fa-regular fa-eye-slash input-icon toggle-password" id="togglePassword"></i>
+                    </div>
+
+                    <div class="forgot-pass-wrapper">
+                        <a target="_blank" href="forgot-password.html" class="forgot-link">Şifrəni unutmusan?</a>
+                    </div>
+
+                    <button type="submit" class="btn-submit">
+                        Daxil ol
+                    </button>
+
+                    <div class="auth-footer">
+                        <span>Hesabınız yoxdur? <a href="register.html">Qeydiyyatdan keçin</a></span>
+                    </div>
+                </form>
+
+            </div>
+        </div>
+    </main>
+
+    <script src="./assets/js/login-register.js"></script>
+</body>
+
+</html>

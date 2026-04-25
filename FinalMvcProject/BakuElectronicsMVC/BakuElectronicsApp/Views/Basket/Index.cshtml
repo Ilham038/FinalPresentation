@@ -1,0 +1,113 @@
+﻿@model BasketVM
+@Html.AntiForgeryToken()
+
+<main class="basket-page">
+    <div class="container-b">
+        <nav class="breadcrumb-nav">
+            <a asp-controller="Home" asp-action="Index">Ana səhifə</a>
+            <span>»</span>
+            <p>Səbət</p>
+        </nav>
+
+        @if (!Model.IsEmpty)
+        {
+            <div id="fullBasketContent" class="basket-full-wrapper">
+                <h2 class="page-title">Səbətim</h2>
+
+                <div class="basket-grid">
+                    <div class="basket-left">
+                        <div class="basket-items-container">
+                            @foreach (var item in Model.Items)
+                            {
+                                <div class="basket-card" data-product-id="@item.ProductId">
+                                    <div class="item-img">
+                                        <img src="~/@item.Image" alt="@item.ProductName" draggable="false">
+                                    </div>
+
+                                    <div class="item-details">
+                                        <h4 class="item-title">@item.ProductName</h4>
+                                        <div class="item-price-info">
+                                            @if (item.OldPrice.HasValue)
+                                            {
+                                                <span class="old-price">@item.OldPrice.Value.ToString("0.##") ₼</span>
+                                            }
+                                            <span class="current-price">@item.Price.ToString("0.##") ₼</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="item-controls">
+                                        <div class="counter">
+                                            <button type="button" class="cnt-btn minus js-basket-decrease" data-product-id="@item.ProductId">-</button>
+                                            <input type="number" value="@item.Count" readonly class="js-basket-count-input">
+                                            <button type="button" class="cnt-btn plus js-basket-increase" data-product-id="@item.ProductId">+</button>
+                                        </div>
+
+                                        <button type="button" class="remove-btn js-basket-remove" data-product-id="@item.ProductId">
+                                            <i class="fa-regular fa-trash-can"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+
+                        <div class="basket-actions-bottom">
+                            <a asp-controller="Checkout" asp-action="Index" class="btn-checkout-main">Sifarişi rəsmiləşdir</a>
+                        </div>
+                    </div>
+
+                    <div class="basket-right">
+                        <div class="summary-card">
+                            <h5>Ümumi baxış</h5>
+
+                            <div class="summary-list">
+                                @foreach (var item in Model.Items)
+                                {
+                                    <div class="summary-item">
+                                        <span>@item.ProductName</span>
+                                        <div class="prices">
+                                            <span class="now">@item.TotalPrice.ToString("0.##") ₼</span>
+                                        </div>
+                                    </div>
+                                }
+                            </div>
+
+                            <div class="summary-discount">
+                                <span>Ümumi endirim</span>
+                                <span class="discount-val js-basket-total-discount">- @Model.TotalDiscount.ToString("0.##") ₼</span>
+                            </div>
+
+                            <div class="total-section">
+                                <p>Cəmi məbləğ:</p>
+                                <h3 class="js-basket-total-amount">@Model.TotalAmount.ToString("0.##") ₼</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="emptyBasketContent" class="basket-empty-wrapper d-none">
+                <div class="empty-content">
+                    <div class="empty-icon">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                    <h2 class="empty-title">Səbətiniz hal-hazırda boşdur</h2>
+                    <p class="empty-text">Alış-verişə davam etmək üçün ana səhifəyə keçid edə bilərsiniz.</p>
+                    <a asp-controller="Home" asp-action="Index" class="btn-primary-baku">Alış-verişə davam et</a>
+                </div>
+            </div>
+        }
+        else
+        {
+            <div id="emptyBasketContent" class="basket-empty-wrapper">
+                <div class="empty-content">
+                    <div class="empty-icon">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                    <h2 class="empty-title">Səbətiniz hal-hazırda boşdur</h2>
+                    <p class="empty-text">Alış-verişə davam etmək üçün ana səhifəyə keçid edə bilərsiniz.</p>
+                    <a asp-controller="Home" asp-action="Index" class="btn-primary-baku">Alış-verişə davam et</a>
+                </div>
+            </div>
+        }
+    </div>
+</main>
